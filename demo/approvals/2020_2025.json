@@ -1,0 +1,17 @@
+{
+  "approved_for_provisional_demo": true,
+  "provisional": true,
+  "approved_for_change_analysis": false,
+  "authorization_basis": "User selected a working demonstration with clearly marked provisional results",
+  "before_epoch_date": "2020-02-16",
+  "after_epoch_date": "2025-02-26",
+  "epoch_date_method": "Median selected acquisition date; even-count midpoint rounded down to calendar day",
+  "before_sha256": "1c58ca315a3d60db86cd417db59e4610b1ae084f0d04d17c61797bc61bb58020",
+  "after_sha256": "313c17da23a8ee779b48bb14caa6be0c4a7fd8c5b8b41343123b447c353564cf",
+  "aoi_sha256": "0b1ffecefc2d4a39338d4e0b4a8ac43c8c3ec52b0ac16a7bd9aa500471f25ac4",
+  "taxonomy_sha256": "16195a1f653de85e3019645da85dd81d3106bc9ab142a947ca4e9f716c24f728",
+  "seasonal_compatibility_reviewed": false,
+  "sensor_consistency_reviewed": false,
+  "independent_validation": false,
+  "model_sha256": "0fd940bb57c0faae499f38e4924a9000970190d64d18587c44093f0f7ffef975"
+}

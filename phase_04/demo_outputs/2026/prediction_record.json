@@ -1,0 +1,70 @@
+{
+  "year": 2026,
+  "status": "provisional_demo_predictions_complete",
+  "training_epoch": 2020,
+  "model_sha256": "0fd940bb57c0faae499f38e4924a9000970190d64d18587c44093f0f7ffef975",
+  "feature_sha256": {
+    "surface_reflectance.tif": "11d887fe3139d2fdfb109ce51218f15c5d6f72e0b3a66af7dee69ddc7ea47de6",
+    "spectral_indices.tif": "234f791bea55215148a728f58235e756d14738cebdacba22ba72d679acb05f13"
+  },
+  "calibration_sha256": "e43bfa2f40f916f603a2f7aabc476689239887c7219adaed6174799bb3c298c7",
+  "provisional": true,
+  "independent_validation": false,
+  "source_provenance": {
+    "year": 2026,
+    "status": "sen2cor_candidate_pending_validation",
+    "full_selected_season": false,
+    "coverage_pct": 99.5446399907455,
+    "coverage_gate_pass": true,
+    "scene_count": 12,
+    "observations": 6,
+    "observation_dates": [
+      "2026-01-07",
+      "2026-01-22",
+      "2026-01-27",
+      "2026-02-01",
+      "2026-02-06",
+      "2026-02-11"
+    ],
+    "manifest_sha256": "19b6f9c827f492680b754dd7182b9a185b280e182620f9184a17bf8f31946d5c",
+    "method": "Same-date path/row scenes mosaicked by first valid pixel, then per-band seasonal median; minimum three independent dates; nearest grid alignment",
+    "cross_sensor_harmonization": "Not performed; do not use directly in historical change estimates",
+    "independent_validation": "Pending Phase 2 reference readiness",
+    "source": "Sentinel-2 Level-2A Sen2Cor",
+    "aot_threshold": 0.3,
+    "scaling": "(DN-1000)/10000; sample source metadata verified",
+    "resampling": "Nearest neighbor to frozen 30m grid; not area aggregation",
+    "selection": "Quality-selected subset of January-March dates"
+  },
+  "valid_pixels": 4784421,
+  "classification_coverage_pct": 99.5446399907455,
+  "predicted_class_pixel_counts": [
+    1012671,
+    722050,
+    1634636,
+    866905,
+    126864,
+    421295
+  ],
+  "low_vote_score_fraction": 0.42596962098444097,
+  "outside_training_feature_range_fraction": 0.0023482465276362594,
+  "quality_flags": {
+    "1": "uncalibrated vote scores",
+    "2": "maximum vote score below 0.55",
+    "4": "outside sampled training feature envelope",
+    "255": "nodata"
+  },
+  "output_sha256": {
+    "land_cover.tif": "b08aed6a831ea2b04b37323b69821792c75c0bd28d35f162390d8a0477616389",
+    "maximum_class_probability.tif": "51028791140ec1269a61a21023a6048bf2c4f318a30bf4de9c41110d394fbf63",
+    "quality_flags.tif": "75eff70a9620c8d854e63b61964e6b8d3529f15ae941707efcb04604d7a99f9c"
+  },
+  "limitations": [
+    "Training and evaluation labels are generated maps, not independent ground truth",
+    "2020/2021 mapped-label agreement does not prove unchanged cover or correct labels",
+    "2020 model is transferred to other epochs; their temporal-transfer accuracy is unmeasured",
+    "Older Landsat spectral differences and seasonal sampling differences may create apparent change",
+    "Sentinel-2 uses local empirical relative calibration, not independently validated physical harmonization",
+    "Probabilities are uncalibrated vote scores; no planning/publication acceptance claimed"
+  ]
+}

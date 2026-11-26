@@ -1,0 +1,672 @@
+[
+  {
+    "year": 2010,
+    "id": "LE07_L2SP_144051_20100107_20200911_02_T1_SR",
+    "date": "2010-01-07",
+    "platform": "LANDSAT_7",
+    "qa_pixel_file": "phase_02\\qa_cache\\LE07_L2SP_144051_20100107_20200911_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LE07_L2SP_144051_20100107_20200911_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 2363282,
+    "qa_radsat_bytes": 511860
+  },
+  {
+    "year": 2010,
+    "id": "LT05_L2SP_144051_20100115_20200825_02_T1_SR",
+    "date": "2010-01-15",
+    "platform": "LANDSAT_5",
+    "qa_pixel_file": "phase_02\\qa_cache\\LT05_L2SP_144051_20100115_20200825_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LT05_L2SP_144051_20100115_20200825_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 5477269,
+    "qa_radsat_bytes": 3532528
+  },
+  {
+    "year": 2010,
+    "id": "LE07_L2SP_143051_20100116_20200911_02_T1_SR",
+    "date": "2010-01-16",
+    "platform": "LANDSAT_7",
+    "qa_pixel_file": "phase_02\\qa_cache\\LE07_L2SP_143051_20100116_20200911_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LE07_L2SP_143051_20100116_20200911_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 4851005,
+    "qa_radsat_bytes": 1855323
+  },
+  {
+    "year": 2010,
+    "id": "LE07_L2SP_144051_20100123_20200911_02_T1_SR",
+    "date": "2010-01-23",
+    "platform": "LANDSAT_7",
+    "qa_pixel_file": "phase_02\\qa_cache\\LE07_L2SP_144051_20100123_20200911_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LE07_L2SP_144051_20100123_20200911_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 1319741,
+    "qa_radsat_bytes": 218262
+  },
+  {
+    "year": 2010,
+    "id": "LT05_L2SP_143051_20100124_20200825_02_T1_SR",
+    "date": "2010-01-24",
+    "platform": "LANDSAT_5",
+    "qa_pixel_file": "phase_02\\qa_cache\\LT05_L2SP_143051_20100124_20200825_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LT05_L2SP_143051_20100124_20200825_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 2377823,
+    "qa_radsat_bytes": 1159140
+  },
+  {
+    "year": 2010,
+    "id": "LT05_L2SP_144051_20100131_20200825_02_T1_SR",
+    "date": "2010-01-31",
+    "platform": "LANDSAT_5",
+    "qa_pixel_file": "phase_02\\qa_cache\\LT05_L2SP_144051_20100131_20200825_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LT05_L2SP_144051_20100131_20200825_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 1023179,
+    "qa_radsat_bytes": 205357
+  },
+  {
+    "year": 2010,
+    "id": "LE07_L2SP_144051_20100208_20200911_02_T1_SR",
+    "date": "2010-02-08",
+    "platform": "LANDSAT_7",
+    "qa_pixel_file": "phase_02\\qa_cache\\LE07_L2SP_144051_20100208_20200911_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LE07_L2SP_144051_20100208_20200911_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 1390166,
+    "qa_radsat_bytes": 222581
+  },
+  {
+    "year": 2010,
+    "id": "LT05_L2SP_143051_20100209_20200824_02_T1_SR",
+    "date": "2010-02-09",
+    "platform": "LANDSAT_5",
+    "qa_pixel_file": "phase_02\\qa_cache\\LT05_L2SP_143051_20100209_20200824_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LT05_L2SP_143051_20100209_20200824_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 462035,
+    "qa_radsat_bytes": 214718
+  },
+  {
+    "year": 2010,
+    "id": "LT05_L2SP_144051_20100216_20200824_02_T1_SR",
+    "date": "2010-02-16",
+    "platform": "LANDSAT_5",
+    "qa_pixel_file": "phase_02\\qa_cache\\LT05_L2SP_144051_20100216_20200824_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LT05_L2SP_144051_20100216_20200824_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 693456,
+    "qa_radsat_bytes": 234377
+  },
+  {
+    "year": 2010,
+    "id": "LE07_L2SP_143051_20100217_20200911_02_T1_SR",
+    "date": "2010-02-17",
+    "platform": "LANDSAT_7",
+    "qa_pixel_file": "phase_02\\qa_cache\\LE07_L2SP_143051_20100217_20200911_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LE07_L2SP_143051_20100217_20200911_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 2294717,
+    "qa_radsat_bytes": 480337
+  },
+  {
+    "year": 2010,
+    "id": "LE07_L2SP_144051_20100224_20200911_02_T1_SR",
+    "date": "2010-02-24",
+    "platform": "LANDSAT_7",
+    "qa_pixel_file": "phase_02\\qa_cache\\LE07_L2SP_144051_20100224_20200911_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LE07_L2SP_144051_20100224_20200911_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 2846140,
+    "qa_radsat_bytes": 683449
+  },
+  {
+    "year": 2010,
+    "id": "LT05_L2SP_143051_20100225_20200824_02_T1_SR",
+    "date": "2010-02-25",
+    "platform": "LANDSAT_5",
+    "qa_pixel_file": "phase_02\\qa_cache\\LT05_L2SP_143051_20100225_20200824_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LT05_L2SP_143051_20100225_20200824_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 1328835,
+    "qa_radsat_bytes": 289203
+  },
+  {
+    "year": 2010,
+    "id": "LE07_L2SP_143051_20100305_20200911_02_T1_SR",
+    "date": "2010-03-05",
+    "platform": "LANDSAT_7",
+    "qa_pixel_file": "phase_02\\qa_cache\\LE07_L2SP_143051_20100305_20200911_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LE07_L2SP_143051_20100305_20200911_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 1270679,
+    "qa_radsat_bytes": 217112
+  },
+  {
+    "year": 2010,
+    "id": "LE07_L2SP_143051_20100321_20200911_02_T1_SR",
+    "date": "2010-03-21",
+    "platform": "LANDSAT_7",
+    "qa_pixel_file": "phase_02\\qa_cache\\LE07_L2SP_143051_20100321_20200911_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LE07_L2SP_143051_20100321_20200911_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 1260652,
+    "qa_radsat_bytes": 216238
+  },
+  {
+    "year": 2010,
+    "id": "LT05_L2SP_143051_20100329_20200824_02_T1_SR",
+    "date": "2010-03-29",
+    "platform": "LANDSAT_5",
+    "qa_pixel_file": "phase_02\\qa_cache\\LT05_L2SP_143051_20100329_20200824_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LT05_L2SP_143051_20100329_20200824_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 3729096,
+    "qa_radsat_bytes": 1805288
+  },
+  {
+    "year": 2015,
+    "id": "LC08_L2SP_144051_20150113_20200910_02_T1_SR",
+    "date": "2015-01-13",
+    "platform": "LANDSAT_8",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20150113_20200910_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20150113_20200910_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 664616,
+    "qa_radsat_bytes": 223561
+  },
+  {
+    "year": 2015,
+    "id": "LC08_L2SP_144051_20150129_20200909_02_T1_SR",
+    "date": "2015-01-29",
+    "platform": "LANDSAT_8",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20150129_20200909_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20150129_20200909_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 3985806,
+    "qa_radsat_bytes": 223226
+  },
+  {
+    "year": 2015,
+    "id": "LC08_L2SP_144051_20150214_20200909_02_T1_SR",
+    "date": "2015-02-14",
+    "platform": "LANDSAT_8",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20150214_20200909_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20150214_20200909_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 1061774,
+    "qa_radsat_bytes": 223438
+  },
+  {
+    "year": 2015,
+    "id": "LC08_L2SP_143051_20150223_20200909_02_T1_SR",
+    "date": "2015-02-23",
+    "platform": "LANDSAT_8",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC08_L2SP_143051_20150223_20200909_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC08_L2SP_143051_20150223_20200909_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 368687,
+    "qa_radsat_bytes": 224850
+  },
+  {
+    "year": 2015,
+    "id": "LC08_L2SP_143051_20150311_20200909_02_T1_SR",
+    "date": "2015-03-11",
+    "platform": "LANDSAT_8",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC08_L2SP_143051_20150311_20200909_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC08_L2SP_143051_20150311_20200909_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 2790320,
+    "qa_radsat_bytes": 223363
+  },
+  {
+    "year": 2015,
+    "id": "LC08_L2SP_144051_20150318_20200909_02_T1_SR",
+    "date": "2015-03-18",
+    "platform": "LANDSAT_8",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20150318_20200909_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20150318_20200909_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 1208529,
+    "qa_radsat_bytes": 223951
+  },
+  {
+    "year": 2015,
+    "id": "LC08_L2SP_143051_20150327_20200909_02_T1_SR",
+    "date": "2015-03-27",
+    "platform": "LANDSAT_8",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC08_L2SP_143051_20150327_20200909_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC08_L2SP_143051_20150327_20200909_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 615143,
+    "qa_radsat_bytes": 223803
+  },
+  {
+    "year": 2020,
+    "id": "LC08_L2SP_144051_20200111_20200823_02_T1_SR",
+    "date": "2020-01-11",
+    "platform": "LANDSAT_8",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20200111_20200823_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20200111_20200823_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 1222857,
+    "qa_radsat_bytes": 223204
+  },
+  {
+    "year": 2020,
+    "id": "LC08_L2SP_143051_20200120_20200823_02_T1_SR",
+    "date": "2020-01-20",
+    "platform": "LANDSAT_8",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC08_L2SP_143051_20200120_20200823_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC08_L2SP_143051_20200120_20200823_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 636678,
+    "qa_radsat_bytes": 223205
+  },
+  {
+    "year": 2020,
+    "id": "LC08_L2SP_144051_20200127_20200823_02_T1_SR",
+    "date": "2020-01-27",
+    "platform": "LANDSAT_8",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20200127_20200823_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20200127_20200823_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 636782,
+    "qa_radsat_bytes": 223608
+  },
+  {
+    "year": 2020,
+    "id": "LC08_L2SP_143051_20200205_20200823_02_T1_SR",
+    "date": "2020-02-05",
+    "platform": "LANDSAT_8",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC08_L2SP_143051_20200205_20200823_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC08_L2SP_143051_20200205_20200823_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 4615704,
+    "qa_radsat_bytes": 223066
+  },
+  {
+    "year": 2020,
+    "id": "LC08_L2SP_144051_20200212_20200823_02_T1_SR",
+    "date": "2020-02-12",
+    "platform": "LANDSAT_8",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20200212_20200823_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20200212_20200823_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 2572358,
+    "qa_radsat_bytes": 223644
+  },
+  {
+    "year": 2020,
+    "id": "LC08_L2SP_143051_20200221_20200822_02_T1_SR",
+    "date": "2020-02-21",
+    "platform": "LANDSAT_8",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC08_L2SP_143051_20200221_20200822_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC08_L2SP_143051_20200221_20200822_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 586338,
+    "qa_radsat_bytes": 223726
+  },
+  {
+    "year": 2020,
+    "id": "LC08_L2SP_144051_20200228_20200822_02_T1_SR",
+    "date": "2020-02-28",
+    "platform": "LANDSAT_8",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20200228_20200822_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20200228_20200822_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 2211701,
+    "qa_radsat_bytes": 223614
+  },
+  {
+    "year": 2020,
+    "id": "LC08_L2SP_144051_20200315_20200822_02_T1_SR",
+    "date": "2020-03-15",
+    "platform": "LANDSAT_8",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20200315_20200822_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20200315_20200822_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 617942,
+    "qa_radsat_bytes": 224018
+  },
+  {
+    "year": 2020,
+    "id": "LC08_L2SP_143051_20200324_20200822_02_T1_SR",
+    "date": "2020-03-24",
+    "platform": "LANDSAT_8",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC08_L2SP_143051_20200324_20200822_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC08_L2SP_143051_20200324_20200822_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 581441,
+    "qa_radsat_bytes": 223814
+  },
+  {
+    "year": 2020,
+    "id": "LC08_L2SP_144051_20200331_20200822_02_T1_SR",
+    "date": "2020-03-31",
+    "platform": "LANDSAT_8",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20200331_20200822_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20200331_20200822_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 566602,
+    "qa_radsat_bytes": 226759
+  },
+  {
+    "year": 2025,
+    "id": "LC08_L2SP_143051_20250101_20250110_02_T1_SR",
+    "date": "2025-01-01",
+    "platform": "LANDSAT_8",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC08_L2SP_143051_20250101_20250110_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC08_L2SP_143051_20250101_20250110_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 4271013,
+    "qa_radsat_bytes": 222900
+  },
+  {
+    "year": 2025,
+    "id": "LC08_L2SP_144051_20250108_20250121_02_T1_SR",
+    "date": "2025-01-08",
+    "platform": "LANDSAT_8",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20250108_20250121_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20250108_20250121_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 2004836,
+    "qa_radsat_bytes": 223202
+  },
+  {
+    "year": 2025,
+    "id": "LC09_L2SP_144051_20250116_20250117_02_T1_SR",
+    "date": "2025-01-16",
+    "platform": "LANDSAT_9",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC09_L2SP_144051_20250116_20250117_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC09_L2SP_144051_20250116_20250117_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 3370782,
+    "qa_radsat_bytes": 223094
+  },
+  {
+    "year": 2025,
+    "id": "LC08_L2SP_144051_20250124_20250130_02_T1_SR",
+    "date": "2025-01-24",
+    "platform": "LANDSAT_8",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20250124_20250130_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20250124_20250130_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 2086514,
+    "qa_radsat_bytes": 223336
+  },
+  {
+    "year": 2025,
+    "id": "LC09_L2SP_143051_20250125_20250128_02_T1_SR",
+    "date": "2025-01-25",
+    "platform": "LANDSAT_9",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC09_L2SP_143051_20250125_20250128_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC09_L2SP_143051_20250125_20250128_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 5028681,
+    "qa_radsat_bytes": 222988
+  },
+  {
+    "year": 2025,
+    "id": "LC09_L2SP_144051_20250201_20250202_02_T1_SR",
+    "date": "2025-02-01",
+    "platform": "LANDSAT_9",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC09_L2SP_144051_20250201_20250202_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC09_L2SP_144051_20250201_20250202_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 5415192,
+    "qa_radsat_bytes": 223360
+  },
+  {
+    "year": 2025,
+    "id": "LC08_L2SP_143051_20250202_20250208_02_T1_SR",
+    "date": "2025-02-02",
+    "platform": "LANDSAT_8",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC08_L2SP_143051_20250202_20250208_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC08_L2SP_143051_20250202_20250208_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 1744035,
+    "qa_radsat_bytes": 223257
+  },
+  {
+    "year": 2025,
+    "id": "LC08_L2SP_144051_20250209_20250215_02_T1_SR",
+    "date": "2025-02-09",
+    "platform": "LANDSAT_8",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20250209_20250215_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20250209_20250215_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 1019605,
+    "qa_radsat_bytes": 224738
+  },
+  {
+    "year": 2025,
+    "id": "LC09_L2SP_143051_20250210_20250211_02_T1_SR",
+    "date": "2025-02-10",
+    "platform": "LANDSAT_9",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC09_L2SP_143051_20250210_20250211_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC09_L2SP_143051_20250210_20250211_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 6283892,
+    "qa_radsat_bytes": 223023
+  },
+  {
+    "year": 2025,
+    "id": "LC09_L2SP_144051_20250217_20250219_02_T1_SR",
+    "date": "2025-02-17",
+    "platform": "LANDSAT_9",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC09_L2SP_144051_20250217_20250219_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC09_L2SP_144051_20250217_20250219_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 749167,
+    "qa_radsat_bytes": 224687
+  },
+  {
+    "year": 2025,
+    "id": "LC08_L2SP_143051_20250218_20250226_02_T1_SR",
+    "date": "2025-02-18",
+    "platform": "LANDSAT_8",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC08_L2SP_143051_20250218_20250226_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC08_L2SP_143051_20250218_20250226_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 2383310,
+    "qa_radsat_bytes": 223755
+  },
+  {
+    "year": 2025,
+    "id": "LC08_L2SP_144051_20250225_20250304_02_T1_SR",
+    "date": "2025-02-25",
+    "platform": "LANDSAT_8",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20250225_20250304_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20250225_20250304_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 890296,
+    "qa_radsat_bytes": 225455
+  },
+  {
+    "year": 2025,
+    "id": "LC09_L2SP_143051_20250226_20250227_02_T1_SR",
+    "date": "2025-02-26",
+    "platform": "LANDSAT_9",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC09_L2SP_143051_20250226_20250227_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC09_L2SP_143051_20250226_20250227_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 2361979,
+    "qa_radsat_bytes": 224285
+  },
+  {
+    "year": 2025,
+    "id": "LC08_L2SP_143051_20250306_20250312_02_T1_SR",
+    "date": "2025-03-06",
+    "platform": "LANDSAT_8",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC08_L2SP_143051_20250306_20250312_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC08_L2SP_143051_20250306_20250312_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 635450,
+    "qa_radsat_bytes": 225313
+  },
+  {
+    "year": 2025,
+    "id": "LC08_L2SP_144051_20250313_20250325_02_T1_SR",
+    "date": "2025-03-13",
+    "platform": "LANDSAT_8",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20250313_20250325_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20250313_20250325_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 1130922,
+    "qa_radsat_bytes": 224684
+  },
+  {
+    "year": 2025,
+    "id": "LC09_L2SP_143051_20250314_20250315_02_T1_SR",
+    "date": "2025-03-14",
+    "platform": "LANDSAT_9",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC09_L2SP_143051_20250314_20250315_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC09_L2SP_143051_20250314_20250315_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 692341,
+    "qa_radsat_bytes": 225104
+  },
+  {
+    "year": 2025,
+    "id": "LC09_L2SP_144051_20250321_20250322_02_T1_SR",
+    "date": "2025-03-21",
+    "platform": "LANDSAT_9",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC09_L2SP_144051_20250321_20250322_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC09_L2SP_144051_20250321_20250322_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 4061935,
+    "qa_radsat_bytes": 224016
+  },
+  {
+    "year": 2025,
+    "id": "LC08_L2SP_144051_20250329_20250401_02_T1_SR",
+    "date": "2025-03-29",
+    "platform": "LANDSAT_8",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20250329_20250401_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20250329_20250401_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 849882,
+    "qa_radsat_bytes": 224926
+  },
+  {
+    "year": 2025,
+    "id": "LC09_L2SP_143051_20250330_20250331_02_T1_SR",
+    "date": "2025-03-30",
+    "platform": "LANDSAT_9",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC09_L2SP_143051_20250330_20250331_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC09_L2SP_143051_20250330_20250331_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 607845,
+    "qa_radsat_bytes": 228054
+  },
+  {
+    "year": 2026,
+    "id": "LC08_L2SP_143051_20260104_20260114_02_T1_SR",
+    "date": "2026-01-04",
+    "platform": "LANDSAT_8",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC08_L2SP_143051_20260104_20260114_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC08_L2SP_143051_20260104_20260114_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 3557739,
+    "qa_radsat_bytes": 223133
+  },
+  {
+    "year": 2026,
+    "id": "LC09_L2SP_144051_20260119_20260120_02_T1_SR",
+    "date": "2026-01-19",
+    "platform": "LANDSAT_9",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC09_L2SP_144051_20260119_20260120_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC09_L2SP_144051_20260119_20260120_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 1417951,
+    "qa_radsat_bytes": 223605
+  },
+  {
+    "year": 2026,
+    "id": "LC08_L2SP_143051_20260120_20260129_02_T1_SR",
+    "date": "2026-01-20",
+    "platform": "LANDSAT_8",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC08_L2SP_143051_20260120_20260129_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC08_L2SP_143051_20260120_20260129_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 2233754,
+    "qa_radsat_bytes": 223249
+  },
+  {
+    "year": 2026,
+    "id": "LC08_L2SP_144051_20260127_20260205_02_T1_SR",
+    "date": "2026-01-27",
+    "platform": "LANDSAT_8",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20260127_20260205_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20260127_20260205_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 1096834,
+    "qa_radsat_bytes": 223619
+  },
+  {
+    "year": 2026,
+    "id": "LC09_L2SP_143051_20260128_20260129_02_T1_SR",
+    "date": "2026-01-28",
+    "platform": "LANDSAT_9",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC09_L2SP_143051_20260128_20260129_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC09_L2SP_143051_20260128_20260129_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 2770633,
+    "qa_radsat_bytes": 223040
+  },
+  {
+    "year": 2026,
+    "id": "LC09_L2SP_144051_20260204_20260205_02_T1_SR",
+    "date": "2026-02-04",
+    "platform": "LANDSAT_9",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC09_L2SP_144051_20260204_20260205_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC09_L2SP_144051_20260204_20260205_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 867141,
+    "qa_radsat_bytes": 224540
+  },
+  {
+    "year": 2026,
+    "id": "LC08_L2SP_143051_20260205_20260217_02_T1_SR",
+    "date": "2026-02-05",
+    "platform": "LANDSAT_8",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC08_L2SP_143051_20260205_20260217_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC08_L2SP_143051_20260205_20260217_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 2361258,
+    "qa_radsat_bytes": 223298
+  },
+  {
+    "year": 2026,
+    "id": "LC08_L2SP_144051_20260212_20260220_02_T1_SR",
+    "date": "2026-02-12",
+    "platform": "LANDSAT_8",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20260212_20260220_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20260212_20260220_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 836240,
+    "qa_radsat_bytes": 224482
+  },
+  {
+    "year": 2026,
+    "id": "LC09_L2SP_143051_20260213_20260214_02_T1_SR",
+    "date": "2026-02-13",
+    "platform": "LANDSAT_9",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC09_L2SP_143051_20260213_20260214_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC09_L2SP_143051_20260213_20260214_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 1733040,
+    "qa_radsat_bytes": 224463
+  },
+  {
+    "year": 2026,
+    "id": "LC09_L2SP_144051_20260220_20260221_02_T1_SR",
+    "date": "2026-02-20",
+    "platform": "LANDSAT_9",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC09_L2SP_144051_20260220_20260221_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC09_L2SP_144051_20260220_20260221_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 1229533,
+    "qa_radsat_bytes": 224591
+  },
+  {
+    "year": 2026,
+    "id": "LC08_L2SP_144051_20260228_20260307_02_T1_SR",
+    "date": "2026-02-28",
+    "platform": "LANDSAT_8",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20260228_20260307_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20260228_20260307_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 3040969,
+    "qa_radsat_bytes": 224170
+  },
+  {
+    "year": 2026,
+    "id": "LC09_L2SP_143051_20260301_20260302_02_T1_SR",
+    "date": "2026-03-01",
+    "platform": "LANDSAT_9",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC09_L2SP_143051_20260301_20260302_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC09_L2SP_143051_20260301_20260302_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 812632,
+    "qa_radsat_bytes": 225190
+  },
+  {
+    "year": 2026,
+    "id": "LC09_L2SP_144051_20260308_20260309_02_T1_SR",
+    "date": "2026-03-08",
+    "platform": "LANDSAT_9",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC09_L2SP_144051_20260308_20260309_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC09_L2SP_144051_20260308_20260309_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 1179110,
+    "qa_radsat_bytes": 224324
+  },
+  {
+    "year": 2026,
+    "id": "LC08_L2SP_144051_20260316_20260328_02_T1_SR",
+    "date": "2026-03-16",
+    "platform": "LANDSAT_8",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20260316_20260328_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC08_L2SP_144051_20260316_20260328_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 2658453,
+    "qa_radsat_bytes": 223837
+  },
+  {
+    "year": 2026,
+    "id": "LC09_L2SP_144051_20260324_20260326_02_T1_SR",
+    "date": "2026-03-24",
+    "platform": "LANDSAT_9",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC09_L2SP_144051_20260324_20260326_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC09_L2SP_144051_20260324_20260326_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 1488795,
+    "qa_radsat_bytes": 224599
+  },
+  {
+    "year": 2026,
+    "id": "LC08_L2SP_143051_20260325_20260329_02_T1_SR",
+    "date": "2026-03-25",
+    "platform": "LANDSAT_8",
+    "qa_pixel_file": "phase_02\\qa_cache\\LC08_L2SP_143051_20260325_20260329_02_T1_SR_qa_pixel.tif",
+    "qa_radsat_file": "phase_02\\qa_cache\\LC08_L2SP_143051_20260325_20260329_02_T1_SR_qa_radsat.tif",
+    "qa_pixel_bytes": 716108,
+    "qa_radsat_bytes": 223693
+  }
+]

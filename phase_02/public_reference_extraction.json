@@ -1,0 +1,78 @@
+{
+  "source": "https://zenodo.org/records/14871660",
+  "source_md5": "fa3c8699d479d30bdd15d7ee229da563",
+  "license": {
+    "id": "cc-by-4.0"
+  },
+  "source_bytes_verified": 1974819745,
+  "source_rows_scanned": 16569600,
+  "reference_year": 2015,
+  "cities": {
+    "bengaluru": {
+      "points": 300,
+      "clusters": 3,
+      "class_counts": {
+        "fallow/shifting cultivation": 48,
+        "tree": 72,
+        "grassland": 23,
+        "urban/built-up": 33,
+        "crops": 91,
+        "bare": 23,
+        "shrub": 10
+      },
+      "file": "phase_02\\reference_cache\\geowiki_2015\\bengaluru_2015_candidates.csv"
+    },
+    "delhi": {
+      "points": 277,
+      "clusters": 4,
+      "class_counts": {
+        "urban/built-up": 106,
+        "grassland": 64,
+        "crops": 65,
+        "bare": 15,
+        "shrub": 14,
+        "water": 3,
+        "tree": 10
+      },
+      "file": "phase_02\\reference_cache\\geowiki_2015\\delhi_2015_candidates.csv"
+    },
+    "mumbai": {
+      "points": 200,
+      "clusters": 2,
+      "class_counts": {
+        "shrub": 64,
+        "bare": 66,
+        "urban/built-up": 70
+      },
+      "file": "phase_02\\reference_cache\\geowiki_2015\\mumbai_2015_candidates.csv"
+    },
+    "hyderabad": {
+      "points": 500,
+      "clusters": 5,
+      "class_counts": {
+        "bare": 61,
+        "crops": 115,
+        "grassland": 115,
+        "shrub": 76,
+        "water": 5,
+        "urban/built-up": 107,
+        "tree": 21
+      },
+      "file": "phase_02\\reference_cache\\geowiki_2015\\hyderabad_2015_candidates.csv"
+    },
+    "pune": {
+      "points": 200,
+      "clusters": 2,
+      "class_counts": {
+        "water": 55,
+        "urban/built-up": 2,
+        "tree": 43,
+        "grassland": 7,
+        "shrub": 21,
+        "crops": 72
+      },
+      "file": "phase_02\\reference_cache\\geowiki_2015\\pune_2015_candidates.csv"
+    }
+  },
+  "acceptance": "Unreviewed source candidates; annotation timestamp is not imagery acquisition date. Local class coverage, clustered sampling, 10m-to-30m footprints and seasonal evidence must be assessed. No training labels automatically accepted."
+}

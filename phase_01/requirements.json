@@ -1,0 +1,92 @@
+[
+  {
+    "id": "P1-01",
+    "business_requirement": "BR-01",
+    "capability": "Study selection",
+    "requirement": "Select a versioned AOI and two compatible epochs.",
+    "acceptance": "Boundary, grid, class schema and seasonal compatibility checked before comparison.",
+    "priority": "Must",
+    "status": "Baselined for implementation"
+  },
+  {
+    "id": "P1-02",
+    "business_requirement": "BR-02",
+    "capability": "Classification",
+    "requirement": "Classify the six approved observable land cover classes.",
+    "acceptance": "Each supported city and epoch has a classification and independent quality report.",
+    "priority": "Must",
+    "status": "Baselined for implementation"
+  },
+  {
+    "id": "P1-03",
+    "business_requirement": "BR-02",
+    "capability": "Change analytics",
+    "requirement": "Calculate built-up gain, loss, net growth, rates and class transitions.",
+    "acceptance": "Matrix totals equal common valid area; zero baseline yields undefined percentage growth.",
+    "priority": "Must",
+    "status": "Baselined for implementation"
+  },
+  {
+    "id": "P1-04",
+    "business_requirement": "BR-03",
+    "capability": "Quality visibility",
+    "requirement": "Display coverage, no-data, accuracy and limitations.",
+    "acceptance": "Cloud gaps are distinct from unchanged areas; low coverage is flagged.",
+    "priority": "Must",
+    "status": "Baselined for implementation"
+  },
+  {
+    "id": "P1-05",
+    "business_requirement": "BR-04",
+    "capability": "Map exploration",
+    "requirement": "Provide synchronized comparison maps, legends, filters and metrics.",
+    "acceptance": "Planner can complete one comparison and locate a growth area without assistance.",
+    "priority": "Must",
+    "status": "Baselined for implementation"
+  },
+  {
+    "id": "P1-06",
+    "business_requirement": "BR-04",
+    "capability": "Exports",
+    "requirement": "Export CSV, GeoTIFF, GeoJSON where relevant and a summary report.",
+    "acceptance": "Exported values match UI rounding and include sources, dates, units and release ID.",
+    "priority": "Must",
+    "status": "Baselined for implementation"
+  },
+  {
+    "id": "P1-07",
+    "business_requirement": "BR-05",
+    "capability": "Reproducibility",
+    "requirement": "Version inputs, boundaries, parameters, model, code and outputs.",
+    "acceptance": "A published result can be traced to its complete processing configuration.",
+    "priority": "Must",
+    "status": "Baselined for implementation"
+  },
+  {
+    "id": "P1-08",
+    "business_requirement": "BR-06",
+    "capability": "Review and access",
+    "requirement": "Protect drafts and publish only reviewed outputs.",
+    "acceptance": "Planner cannot retrieve drafts; approval and exceptions are recorded.",
+    "priority": "Must",
+    "status": "Baselined for implementation"
+  },
+  {
+    "id": "P1-09",
+    "business_requirement": "BR-06",
+    "capability": "Job controls",
+    "requirement": "Expose job states, retry, cancellation and cost limits.",
+    "acceptance": "Retries retain history and do not duplicate releases; oversize requests are controlled.",
+    "priority": "Must",
+    "status": "Baselined for implementation"
+  },
+  {
+    "id": "P1-10",
+    "business_requirement": "BR-07",
+    "capability": "Pilot expansion",
+    "requirement": "Reuse the validated workflow for five cities.",
+    "acceptance": "Each city independently passes release gates or has an approved visible exception.",
+    "priority": "Must",
+    "status": "Baselined for implementation"
+  }
+]

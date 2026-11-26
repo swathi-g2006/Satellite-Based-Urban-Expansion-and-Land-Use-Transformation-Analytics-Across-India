@@ -1,0 +1,125 @@
+{
+  "project": "Satellite-Based Urban Expansion and Land-Use Transformation Analytics Across India",
+  "phase": 1,
+  "status": "complete",
+  "baseline_status": "frozen_implementation_baseline",
+  "created_on": "2026-11-22",
+  "pilot": {
+    "city_count": 5,
+    "candidate_first_city": "Bengaluru",
+    "candidate_following_cities": [
+      "Delhi",
+      "Mumbai",
+      "Hyderabad",
+      "Pune"
+    ],
+    "city_selection_status": "confirmed_by_user",
+    "approved_cities": [
+      "Bengaluru",
+      "Delhi",
+      "Mumbai",
+      "Hyderabad",
+      "Pune"
+    ]
+  },
+  "epochs": {
+    "requested_years": [
+      2010,
+      2015,
+      2020,
+      2025,
+      2026
+    ],
+    "approved_years": [
+      2010,
+      2015,
+      2020,
+      2025,
+      2026
+    ],
+    "status": "in_scope_pixel_suitability_to_be_tested_in_phase_2",
+    "interpretation": "2025 and 2026 are separate epochs",
+    "seasonal_windows": {
+      "Bengaluru": {
+        "start_month_day": "01-01",
+        "end_month_day": "03-31",
+        "status": "baseline_january_march_subject_to_quality_gates"
+      }
+    },
+    "latest_allowed_acquisition_date": "2026-11-22",
+    "latest_epoch_rule": "Only completed comparable seasonal windows; otherwise label provisional or unavailable"
+  },
+  "geospatial": {
+    "comparison_grid_m": 30,
+    "boundary_source": "Project defined fixed rectangle in OGC CRS84",
+    "boundary_version": "1.0",
+    "aoi_files": [
+      "phase_01/bengaluru_study_aoi_v1.geojson"
+    ],
+    "area_method": "Geodesic WGS84 pixel areas; reporting km2",
+    "screening_aoi": {
+      "file": "phase_02/bengaluru_screening_aoi.geojson",
+      "bbox_crs84": [
+        77.3,
+        12.7,
+        77.9,
+        13.3
+      ],
+      "status": "provisional_metadata_screening_only"
+    },
+    "boundary_sha256": "0b1ffecefc2d4a39338d4e0b4a8ac43c8c3ec52b0ac16a7bd9aa500471f25ac4",
+    "grid_crs": "EPSG:32643",
+    "grid_resolution_m": 30,
+    "grid_alignment": "Pixel edges at integer multiples of 30 metres in EPSG:32643; snap all epochs to one frozen extent"
+  },
+  "classes": [
+    "built_up",
+    "cropland",
+    "woody_vegetation",
+    "other_vegetation",
+    "water",
+    "bare_ground"
+  ],
+  "proposed_sources": {
+    "historical": "Landsat Collection 2 Level-2 surface reflectance; Landsat 5 preferred for 2010 with Landsat 7 supplemental subject to gap masks; Landsat 8 and 9 for later years as available",
+    "recent_detail": "Sentinel-2 Level-2A",
+    "reference_labels": null
+  },
+  "processing_provider": "Local metadata-first development; raster platform decision after access and cost benchmark",
+  "budget": {
+    "phase_1_external_spend": 0,
+    "paid_services_authorized": false,
+    "phase_2_rule": "No paid provider or requester-pays raster access without explicit budget authorization"
+  },
+  "named_owners": {
+    "sponsor_and_product_owner": "Project requester",
+    "implementation_and_data_steward": "Codex in this project workspace",
+    "acceptance_owner": "Project requester",
+    "validation_accountability": "Project requester; arrange independent reference review before publication"
+  },
+  "phase_2_handoff": [
+    "Verify raster access without billable requests",
+    "Measure January to March pixel coverage and valid observations on frozen AOI",
+    "Prepare dated independent reference evidence and probability sampling plan",
+    "Benchmark runtime storage and cost before expanding to other cities",
+    "Define remaining city AOIs under the same fixed geometry policy"
+  ],
+  "feasibility_evidence": "phase_02/bengaluru_feasibility.json",
+  "baseline_version": "1.0",
+  "completed_on": "2026-11-22",
+  "acceptance": {
+    "basis": "User instructed completion of remaining Phase 1 work; implementation choices finalized under that delegation",
+    "type": "project planning baseline",
+    "does_not_imply": "Independent scientific validation, institutional signoff, procurement approval or accepted model performance"
+  },
+  "quality_gates": {
+    "overall_accuracy_min": 0.85,
+    "built_up_precision_min": 0.85,
+    "built_up_recall_min": 0.85,
+    "gain_precision_min": 0.8,
+    "gain_recall_min": 0.8,
+    "valid_coverage_min": 0.9,
+    "min_valid_observations_per_pixel": 3,
+    "gate_scope": "Per city and epoch; pairwise common footprint for changes. Any failure blocks ordinary release."
+  }
+}

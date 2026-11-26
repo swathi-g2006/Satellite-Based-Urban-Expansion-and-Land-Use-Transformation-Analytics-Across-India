@@ -1,0 +1,118 @@
+{
+  "year": 2025,
+  "method": "Per-band Huber regression from Sen2Cor to near-date Landsat; at most three calendar days offset; approximate 240 m systematic grid; NDVI agreement within 0.1; spatial 64-pixel blocks with one-block training buffer around holdout blocks",
+  "training_samples": 6402,
+  "spatial_holdout_samples": 11744,
+  "pairs": [
+    {
+      "s2_date": "2025-01-27",
+      "landsat_date": "2025-01-25",
+      "offset_days": 2,
+      "qualified_samples": 16
+    },
+    {
+      "s2_date": "2025-02-06",
+      "landsat_date": "2025-02-09",
+      "offset_days": 3,
+      "qualified_samples": 3388
+    },
+    {
+      "s2_date": "2025-02-11",
+      "landsat_date": "2025-02-10",
+      "offset_days": 1,
+      "qualified_samples": 2
+    },
+    {
+      "s2_date": "2025-03-13",
+      "landsat_date": "2025-03-13",
+      "offset_days": 0,
+      "qualified_samples": 41132
+    },
+    {
+      "s2_date": "2025-03-15",
+      "landsat_date": "2025-03-14",
+      "offset_days": 1,
+      "qualified_samples": 598
+    },
+    {
+      "s2_date": "2025-03-18",
+      "landsat_date": "2025-03-21",
+      "offset_days": 3,
+      "qualified_samples": 11356
+    }
+  ],
+  "bands": [
+    {
+      "band": "blue",
+      "slope": 0.5598969696497494,
+      "intercept": 0.01362949757089267,
+      "holdout_median_bias": -0.0007748042047397291,
+      "holdout_median_absolute_error": 0.006367242529630418,
+      "uncorrected_median_absolute_error": 0.014674998819828033,
+      "holdout_p95_absolute_error": 0.022945966928433426,
+      "proposed_technical_tolerance_pass": true
+    },
+    {
+      "band": "green",
+      "slope": 0.6856013157873081,
+      "intercept": 0.019198036281272157,
+      "holdout_median_bias": 0.00014138317552789964,
+      "holdout_median_absolute_error": 0.007580963570049615,
+      "uncorrected_median_absolute_error": 0.01293250173330307,
+      "holdout_p95_absolute_error": 0.028275324684286784,
+      "proposed_technical_tolerance_pass": true
+    },
+    {
+      "band": "red",
+      "slope": 0.7267690575526303,
+      "intercept": 0.018503223639331004,
+      "holdout_median_bias": 0.0009723446135495653,
+      "holdout_median_absolute_error": 0.010581026515922812,
+      "uncorrected_median_absolute_error": 0.019299983978271484,
+      "holdout_p95_absolute_error": 0.03803948754344988,
+      "proposed_technical_tolerance_pass": true
+    },
+    {
+      "band": "nir08",
+      "slope": 0.784424057869246,
+      "intercept": 0.03168372071339481,
+      "holdout_median_bias": 0.0013535320497130021,
+      "holdout_median_absolute_error": 0.013216052546185339,
+      "uncorrected_median_absolute_error": 0.028667472302913666,
+      "holdout_p95_absolute_error": 0.0539488999197983,
+      "proposed_technical_tolerance_pass": true
+    },
+    {
+      "band": "swir16",
+      "slope": 0.9029210008328595,
+      "intercept": -0.010914635166759019,
+      "holdout_median_bias": 0.0007353163693836762,
+      "holdout_median_absolute_error": 0.01550550260118487,
+      "uncorrected_median_absolute_error": 0.043860018253326416,
+      "holdout_p95_absolute_error": 0.06480086835433345,
+      "proposed_technical_tolerance_pass": true
+    },
+    {
+      "band": "swir22",
+      "slope": 0.8561784776694671,
+      "intercept": -0.004007512573425085,
+      "holdout_median_bias": -0.0001727479551823924,
+      "holdout_median_absolute_error": 0.011742321974344425,
+      "uncorrected_median_absolute_error": 0.03813249617815018,
+      "holdout_p95_absolute_error": 0.04935651428229119,
+      "proposed_technical_tolerance_pass": true
+    }
+  ],
+  "all_proposed_tolerances_pass": true,
+  "source_manifest_sha256": {
+    "s2": "82a40a8f8a868d4a423c4d12ef0bafdf8d365faa6adb0522765b354b65637a54",
+    "landsat": "ae773bec6a84264488d504b2ff04e7f4021ef8a5ad695d806906b11fc2d08a72"
+  },
+  "method_sha256": "6b5144fb5d0d5f89e86251a10a83f35feb3a0df1c54a8c9e56f78fca96e9f611",
+  "limitations": [
+    "Relative agreement with Landsat is not independent surface-reflectance truth or classification accuracy",
+    "Stability filter and available clear pixels constrain the calibration population",
+    "Tolerances are proposed technical criteria, not approved scientific release gates",
+    "No human or independent scientific acceptance is recorded"
+  ]
+}

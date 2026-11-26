@@ -1,0 +1,57 @@
+[
+  {
+    "label": "2010_usgs_qa",
+    "requested_url": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100209_20200824_02_T1/LT05_L2SP_143051_20100209_20200824_02_T1_QA_PIXEL.TIF",
+    "final_url": "https://ers.cr.usgs.gov/login?redirectUrl=https://ers.cr.usgs.gov/?redirect_url%3Dhttps%253A%252F%252Flandsatlook.usgs.gov%252Fdata%252Fcollection02%252Flevel-2%252Fstandard%252Ftm%252F2010%252F143%252F051%252FLT05_L2SP_143051_20100209_20200824_02_T1%252FLT05_L2SP_143051_20100209_20200824_02_T1_QA_PIXEL.TIF",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "content_range": null,
+    "is_tiff": false,
+    "prefix_hex": "3c21444f43545950"
+  },
+  {
+    "label": "2015_usgs_qa",
+    "requested_url": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/oli-tirs/2015/143/051/LC08_L2SP_143051_20150223_20200909_02_T1/LC08_L2SP_143051_20150223_20200909_02_T1_QA_PIXEL.TIF",
+    "final_url": "https://ers.cr.usgs.gov/login?redirectUrl=https://ers.cr.usgs.gov/?redirect_url%3Dhttps%253A%252F%252Flandsatlook.usgs.gov%252Fdata%252Fcollection02%252Flevel-2%252Fstandard%252Foli-tirs%252F2015%252F143%252F051%252FLC08_L2SP_143051_20150223_20200909_02_T1%252FLC08_L2SP_143051_20150223_20200909_02_T1_QA_PIXEL.TIF",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "content_range": null,
+    "is_tiff": false,
+    "prefix_hex": "3c21444f43545950"
+  },
+  {
+    "label": "2020_usgs_qa",
+    "requested_url": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200127_20200823_02_T1/LC08_L2SP_144051_20200127_20200823_02_T1_QA_PIXEL.TIF",
+    "final_url": "https://ers.cr.usgs.gov/login?redirectUrl=https://ers.cr.usgs.gov/?redirect_url%3Dhttps%253A%252F%252Flandsatlook.usgs.gov%252Fdata%252Fcollection02%252Flevel-2%252Fstandard%252Foli-tirs%252F2020%252F144%252F051%252FLC08_L2SP_144051_20200127_20200823_02_T1%252FLC08_L2SP_144051_20200127_20200823_02_T1_QA_PIXEL.TIF",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "content_range": null,
+    "is_tiff": false,
+    "prefix_hex": "3c21444f43545950"
+  },
+  {
+    "label": "2025_usgs_qa",
+    "requested_url": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/oli-tirs/2025/144/051/LC09_L2SP_144051_20250217_20250219_02_T1/LC09_L2SP_144051_20250217_20250219_02_T1_QA_PIXEL.TIF",
+    "final_url": "https://ers.cr.usgs.gov/login?redirectUrl=https://ers.cr.usgs.gov/?redirect_url%3Dhttps%253A%252F%252Flandsatlook.usgs.gov%252Fdata%252Fcollection02%252Flevel-2%252Fstandard%252Foli-tirs%252F2025%252F144%252F051%252FLC09_L2SP_144051_20250217_20250219_02_T1%252FLC09_L2SP_144051_20250217_20250219_02_T1_QA_PIXEL.TIF",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "content_range": null,
+    "is_tiff": false,
+    "prefix_hex": "3c21444f43545950"
+  },
+  {
+    "label": "2026_usgs_qa",
+    "requested_url": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/oli-tirs/2026/144/051/LC08_L2SP_144051_20260212_20260220_02_T1/LC08_L2SP_144051_20260212_20260220_02_T1_QA_PIXEL.TIF",
+    "final_url": "https://ers.cr.usgs.gov/login?redirectUrl=https://ers.cr.usgs.gov/?redirect_url%3Dhttps%253A%252F%252Flandsatlook.usgs.gov%252Fdata%252Fcollection02%252Flevel-2%252Fstandard%252Foli-tirs%252F2026%252F144%252F051%252FLC08_L2SP_144051_20260212_20260220_02_T1%252FLC08_L2SP_144051_20260212_20260220_02_T1_QA_PIXEL.TIF",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "content_range": null,
+    "is_tiff": false,
+    "prefix_hex": "3c21444f43545950"
+  },
+  {
+    "label": "planetary_computer_collection",
+    "requested_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2",
+    "error": "HTTP Error 502: Bad Gateway"
+  }
+]

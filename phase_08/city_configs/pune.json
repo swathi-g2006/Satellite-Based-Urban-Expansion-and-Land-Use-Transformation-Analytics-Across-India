@@ -1,0 +1,38 @@
+{
+  "city_id": "pune",
+  "aoi_file": "phase_08/aois/pune.geojson",
+  "aoi_sha256": "10095a1cfba3c5477b5db720cabfe09609aeb95834d2d59ece3e02bb8a8a4e57",
+  "bbox_crs84": [
+    73.55,
+    18.25,
+    74.15,
+    18.85
+  ],
+  "grid": {
+    "crs": "EPSG:32643",
+    "resolution_m": 30,
+    "bounds": [
+      346680,
+      2018040,
+      410460,
+      2084880
+    ],
+    "width": 2126,
+    "height": 2228
+  },
+  "epochs": [
+    2010,
+    2015,
+    2020,
+    2025,
+    2026
+  ],
+  "season": {
+    "start": "01-01",
+    "end": "03-31",
+    "status": "candidate_requires_city_specific_feasibility"
+  },
+  "status": "prepared_grid_requires_city_acceptance",
+  "processing_authorized": false,
+  "note": "Configuration artifact only. Existing pilot processing scripts require explicit AOI/grid parameterization before use for another city."
+}

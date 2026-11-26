@@ -1,0 +1,7 @@
+numpy
+rasterio
+pyproj
+scikit-learn
+joblib
+Pillow
+python-docx

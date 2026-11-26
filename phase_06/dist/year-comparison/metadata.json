@@ -1,0 +1,56 @@
+{
+  "2015": {
+    "year": 2015,
+    "coverage": 99.75862965058204,
+    "dates": [
+      "2015-01-05",
+      "2015-01-13",
+      "2015-01-14",
+      "2015-01-21",
+      "2015-01-29",
+      "2015-01-30",
+      "2015-02-06",
+      "2015-02-14",
+      "2015-02-15",
+      "2015-02-22",
+      "2015-02-23",
+      "2015-03-03",
+      "2015-03-10",
+      "2015-03-11",
+      "2015-03-18",
+      "2015-03-19",
+      "2015-03-27"
+    ],
+    "source": "Landsat Collection 2 surface reflectance",
+    "image": "year-comparison/2015.png"
+  },
+  "2026": {
+    "year": 2026,
+    "coverage": 73.29357030252125,
+    "dates": [
+      "2026-01-03",
+      "2026-01-04",
+      "2026-01-19",
+      "2026-01-20",
+      "2026-01-27",
+      "2026-01-28",
+      "2026-02-04",
+      "2026-02-05",
+      "2026-02-12",
+      "2026-02-13",
+      "2026-02-20",
+      "2026-02-21",
+      "2026-02-28",
+      "2026-03-01",
+      "2026-03-08",
+      "2026-03-09",
+      "2026-03-16",
+      "2026-03-17",
+      "2026-03-24",
+      "2026-03-25"
+    ],
+    "source": "Landsat Collection 2 surface reflectance",
+    "image": "year-comparison/2026.png"
+  },
+  "note": "Both images use the identical grid, extent, RGB band order and display stretch (0.02\u20130.30 reflectance; gamma 0.9). Unavailable pixels remain transparent. Appearance differences alone do not establish land-cover change."
+}

@@ -1,0 +1,119 @@
+{
+  "scope": "Bengaluru pilot only",
+  "status": "release_blocked",
+  "checks": [
+    {
+      "id": "classification_files_2010",
+      "pass": false,
+      "detail": "Classification rasters and training provenance required"
+    },
+    {
+      "id": "independent_quality_2010",
+      "pass": false,
+      "detail": "Awaiting classified outputs and independent quality report"
+    },
+    {
+      "id": "classification_files_2015",
+      "pass": false,
+      "detail": "Classification rasters and training provenance required"
+    },
+    {
+      "id": "independent_quality_2015",
+      "pass": false,
+      "detail": "Awaiting classified outputs and independent quality report"
+    },
+    {
+      "id": "classification_files_2020",
+      "pass": false,
+      "detail": "Classification rasters and training provenance required"
+    },
+    {
+      "id": "independent_quality_2020",
+      "pass": false,
+      "detail": "Awaiting classified outputs and independent quality report"
+    },
+    {
+      "id": "classification_files_2025",
+      "pass": false,
+      "detail": "Classification rasters and training provenance required"
+    },
+    {
+      "id": "independent_quality_2025",
+      "pass": false,
+      "detail": "Awaiting classified outputs and independent quality report"
+    },
+    {
+      "id": "classification_files_2026",
+      "pass": false,
+      "detail": "Classification rasters and training provenance required"
+    },
+    {
+      "id": "independent_quality_2026",
+      "pass": false,
+      "detail": "Awaiting classified outputs and independent quality report"
+    },
+    {
+      "id": "comparison_files_2010_2015",
+      "pass": false,
+      "detail": "Transition raster, matrix and summary required"
+    },
+    {
+      "id": "comparison_files_2015_2020",
+      "pass": false,
+      "detail": "Transition raster, matrix and summary required"
+    },
+    {
+      "id": "comparison_files_2020_2025",
+      "pass": false,
+      "detail": "Transition raster, matrix and summary required"
+    },
+    {
+      "id": "comparison_files_2025_2026",
+      "pass": false,
+      "detail": "Transition raster, matrix and summary required"
+    },
+    {
+      "id": "comparison_files_2010_2026",
+      "pass": false,
+      "detail": "Transition raster, matrix and summary required"
+    },
+    {
+      "id": "operational_access_control",
+      "pass": false,
+      "detail": "Accepted operational review with checksum-bound evidence required"
+    },
+    {
+      "id": "operational_review_permissions",
+      "pass": false,
+      "detail": "Accepted operational review with checksum-bound evidence required"
+    },
+    {
+      "id": "operational_restore_drill",
+      "pass": false,
+      "detail": "Accepted operational review with checksum-bound evidence required"
+    },
+    {
+      "id": "operational_performance_20_sessions",
+      "pass": false,
+      "detail": "Accepted operational review with checksum-bound evidence required"
+    },
+    {
+      "id": "operational_planning_uat",
+      "pass": false,
+      "detail": "Accepted operational review with checksum-bound evidence required"
+    },
+    {
+      "id": "operational_source_rights_review",
+      "pass": false,
+      "detail": "Accepted operational review with checksum-bound evidence required"
+    },
+    {
+      "id": "operational_publisher_authorization",
+      "pass": false,
+      "detail": "Accepted operational review with checksum-bound evidence required"
+    }
+  ],
+  "passed": 0,
+  "total": 22,
+  "note": "Offline evidence validation cannot verify reviewer identity or replace server-side publisher authorization."
+}

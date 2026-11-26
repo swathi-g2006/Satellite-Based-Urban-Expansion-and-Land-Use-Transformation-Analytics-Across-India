@@ -1,0 +1,21 @@
+{
+  "source_points": 300,
+  "unique_10m_centers": 300,
+  "conflicting_centers": 0,
+  "candidate_30m_units": 61,
+  "dominant_30m_candidate_class_counts": {
+    "6": 1,
+    "2": 5,
+    "3": 5,
+    "1": 1
+  },
+  "accepted_labels": 0,
+  "all_six_classes_have_50_candidates": false,
+  "limitations": [
+    "Source provides reference year, not acquisition dates; January-March suitability unresolved",
+    "10m footprints assumed aligned to local Sentinel-2 UTM grid as described by source; geometry needs review",
+    "Clustered source points are not independent evaluation samples",
+    "No dataset split or inclusion probabilities fabricated",
+    "Training-reference CSV remains unchanged"
+  ]
+}

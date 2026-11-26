@@ -1,0 +1,245 @@
+{
+  "year": 2010,
+  "scenes": [
+    {
+      "date": "2010-01-15",
+      "platform": "LANDSAT_5",
+      "source_id": "LT05_L2SP_144051_20100115_20200825_02_T1_SR",
+      "files": {
+        "blue": "phase_03\\staged\\LT05_L2SP_144051_20100115_20200825_02_T1_SR\\blue.tif",
+        "green": "phase_03\\staged\\LT05_L2SP_144051_20100115_20200825_02_T1_SR\\green.tif",
+        "red": "phase_03\\staged\\LT05_L2SP_144051_20100115_20200825_02_T1_SR\\red.tif",
+        "nir08": "phase_03\\staged\\LT05_L2SP_144051_20100115_20200825_02_T1_SR\\nir08.tif",
+        "swir16": "phase_03\\staged\\LT05_L2SP_144051_20100115_20200825_02_T1_SR\\swir16.tif",
+        "swir22": "phase_03\\staged\\LT05_L2SP_144051_20100115_20200825_02_T1_SR\\swir22.tif",
+        "atmospheric": "phase_03\\staged\\LT05_L2SP_144051_20100115_20200825_02_T1_SR\\atmospheric.tif",
+        "qa_pixel": "phase_02\\qa_cache\\LT05_L2SP_144051_20100115_20200825_02_T1_SR_qa_pixel.tif",
+        "qa_radsat": "phase_02\\qa_cache\\LT05_L2SP_144051_20100115_20200825_02_T1_SR_qa_radsat.tif"
+      }
+    },
+    {
+      "date": "2010-01-16",
+      "platform": "LANDSAT_7",
+      "source_id": "LE07_L2SP_143051_20100116_20200911_02_T1_SR",
+      "files": {
+        "blue": "phase_03\\staged\\LE07_L2SP_143051_20100116_20200911_02_T1_SR\\blue.tif",
+        "green": "phase_03\\staged\\LE07_L2SP_143051_20100116_20200911_02_T1_SR\\green.tif",
+        "red": "phase_03\\staged\\LE07_L2SP_143051_20100116_20200911_02_T1_SR\\red.tif",
+        "nir08": "phase_03\\staged\\LE07_L2SP_143051_20100116_20200911_02_T1_SR\\nir08.tif",
+        "swir16": "phase_03\\staged\\LE07_L2SP_143051_20100116_20200911_02_T1_SR\\swir16.tif",
+        "swir22": "phase_03\\staged\\LE07_L2SP_143051_20100116_20200911_02_T1_SR\\swir22.tif",
+        "atmospheric": "phase_03\\staged\\LE07_L2SP_143051_20100116_20200911_02_T1_SR\\atmospheric.tif",
+        "qa_pixel": "phase_02\\qa_cache\\LE07_L2SP_143051_20100116_20200911_02_T1_SR_qa_pixel.tif",
+        "qa_radsat": "phase_02\\qa_cache\\LE07_L2SP_143051_20100116_20200911_02_T1_SR_qa_radsat.tif"
+      }
+    },
+    {
+      "date": "2010-01-07",
+      "platform": "LANDSAT_7",
+      "source_id": "LE07_L2SP_144051_20100107_20200911_02_T1_SR",
+      "files": {
+        "blue": "phase_03\\staged\\LE07_L2SP_144051_20100107_20200911_02_T1_SR\\blue.tif",
+        "green": "phase_03\\staged\\LE07_L2SP_144051_20100107_20200911_02_T1_SR\\green.tif",
+        "red": "phase_03\\staged\\LE07_L2SP_144051_20100107_20200911_02_T1_SR\\red.tif",
+        "nir08": "phase_03\\staged\\LE07_L2SP_144051_20100107_20200911_02_T1_SR\\nir08.tif",
+        "swir16": "phase_03\\staged\\LE07_L2SP_144051_20100107_20200911_02_T1_SR\\swir16.tif",
+        "swir22": "phase_03\\staged\\LE07_L2SP_144051_20100107_20200911_02_T1_SR\\swir22.tif",
+        "atmospheric": "phase_03\\staged\\LE07_L2SP_144051_20100107_20200911_02_T1_SR\\atmospheric.tif",
+        "qa_pixel": "phase_02\\qa_cache\\LE07_L2SP_144051_20100107_20200911_02_T1_SR_qa_pixel.tif",
+        "qa_radsat": "phase_02\\qa_cache\\LE07_L2SP_144051_20100107_20200911_02_T1_SR_qa_radsat.tif"
+      }
+    },
+    {
+      "date": "2010-01-23",
+      "platform": "LANDSAT_7",
+      "source_id": "LE07_L2SP_144051_20100123_20200911_02_T1_SR",
+      "files": {
+        "blue": "phase_03\\staged\\LE07_L2SP_144051_20100123_20200911_02_T1_SR\\blue.tif",
+        "green": "phase_03\\staged\\LE07_L2SP_144051_20100123_20200911_02_T1_SR\\green.tif",
+        "red": "phase_03\\staged\\LE07_L2SP_144051_20100123_20200911_02_T1_SR\\red.tif",
+        "nir08": "phase_03\\staged\\LE07_L2SP_144051_20100123_20200911_02_T1_SR\\nir08.tif",
+        "swir16": "phase_03\\staged\\LE07_L2SP_144051_20100123_20200911_02_T1_SR\\swir16.tif",
+        "swir22": "phase_03\\staged\\LE07_L2SP_144051_20100123_20200911_02_T1_SR\\swir22.tif",
+        "atmospheric": "phase_03\\staged\\LE07_L2SP_144051_20100123_20200911_02_T1_SR\\atmospheric.tif",
+        "qa_pixel": "phase_02\\qa_cache\\LE07_L2SP_144051_20100123_20200911_02_T1_SR_qa_pixel.tif",
+        "qa_radsat": "phase_02\\qa_cache\\LE07_L2SP_144051_20100123_20200911_02_T1_SR_qa_radsat.tif"
+      }
+    },
+    {
+      "date": "2010-01-24",
+      "platform": "LANDSAT_5",
+      "source_id": "LT05_L2SP_143051_20100124_20200825_02_T1_SR",
+      "files": {
+        "blue": "phase_03\\staged\\LT05_L2SP_143051_20100124_20200825_02_T1_SR\\blue.tif",
+        "green": "phase_03\\staged\\LT05_L2SP_143051_20100124_20200825_02_T1_SR\\green.tif",
+        "red": "phase_03\\staged\\LT05_L2SP_143051_20100124_20200825_02_T1_SR\\red.tif",
+        "nir08": "phase_03\\staged\\LT05_L2SP_143051_20100124_20200825_02_T1_SR\\nir08.tif",
+        "swir16": "phase_03\\staged\\LT05_L2SP_143051_20100124_20200825_02_T1_SR\\swir16.tif",
+        "swir22": "phase_03\\staged\\LT05_L2SP_143051_20100124_20200825_02_T1_SR\\swir22.tif",
+        "atmospheric": "phase_03\\staged\\LT05_L2SP_143051_20100124_20200825_02_T1_SR\\atmospheric.tif",
+        "qa_pixel": "phase_02\\qa_cache\\LT05_L2SP_143051_20100124_20200825_02_T1_SR_qa_pixel.tif",
+        "qa_radsat": "phase_02\\qa_cache\\LT05_L2SP_143051_20100124_20200825_02_T1_SR_qa_radsat.tif"
+      }
+    },
+    {
+      "date": "2010-02-08",
+      "platform": "LANDSAT_7",
+      "source_id": "LE07_L2SP_144051_20100208_20200911_02_T1_SR",
+      "files": {
+        "blue": "phase_03\\staged\\LE07_L2SP_144051_20100208_20200911_02_T1_SR\\blue.tif",
+        "green": "phase_03\\staged\\LE07_L2SP_144051_20100208_20200911_02_T1_SR\\green.tif",
+        "red": "phase_03\\staged\\LE07_L2SP_144051_20100208_20200911_02_T1_SR\\red.tif",
+        "nir08": "phase_03\\staged\\LE07_L2SP_144051_20100208_20200911_02_T1_SR\\nir08.tif",
+        "swir16": "phase_03\\staged\\LE07_L2SP_144051_20100208_20200911_02_T1_SR\\swir16.tif",
+        "swir22": "phase_03\\staged\\LE07_L2SP_144051_20100208_20200911_02_T1_SR\\swir22.tif",
+        "atmospheric": "phase_03\\staged\\LE07_L2SP_144051_20100208_20200911_02_T1_SR\\atmospheric.tif",
+        "qa_pixel": "phase_02\\qa_cache\\LE07_L2SP_144051_20100208_20200911_02_T1_SR_qa_pixel.tif",
+        "qa_radsat": "phase_02\\qa_cache\\LE07_L2SP_144051_20100208_20200911_02_T1_SR_qa_radsat.tif"
+      }
+    },
+    {
+      "date": "2010-01-31",
+      "platform": "LANDSAT_5",
+      "source_id": "LT05_L2SP_144051_20100131_20200825_02_T1_SR",
+      "files": {
+        "blue": "phase_03\\staged\\LT05_L2SP_144051_20100131_20200825_02_T1_SR\\blue.tif",
+        "green": "phase_03\\staged\\LT05_L2SP_144051_20100131_20200825_02_T1_SR\\green.tif",
+        "red": "phase_03\\staged\\LT05_L2SP_144051_20100131_20200825_02_T1_SR\\red.tif",
+        "nir08": "phase_03\\staged\\LT05_L2SP_144051_20100131_20200825_02_T1_SR\\nir08.tif",
+        "swir16": "phase_03\\staged\\LT05_L2SP_144051_20100131_20200825_02_T1_SR\\swir16.tif",
+        "swir22": "phase_03\\staged\\LT05_L2SP_144051_20100131_20200825_02_T1_SR\\swir22.tif",
+        "atmospheric": "phase_03\\staged\\LT05_L2SP_144051_20100131_20200825_02_T1_SR\\atmospheric.tif",
+        "qa_pixel": "phase_02\\qa_cache\\LT05_L2SP_144051_20100131_20200825_02_T1_SR_qa_pixel.tif",
+        "qa_radsat": "phase_02\\qa_cache\\LT05_L2SP_144051_20100131_20200825_02_T1_SR_qa_radsat.tif"
+      }
+    },
+    {
+      "date": "2010-02-09",
+      "platform": "LANDSAT_5",
+      "source_id": "LT05_L2SP_143051_20100209_20200824_02_T1_SR",
+      "files": {
+        "blue": "phase_03\\staged\\LT05_L2SP_143051_20100209_20200824_02_T1_SR\\blue.tif",
+        "green": "phase_03\\staged\\LT05_L2SP_143051_20100209_20200824_02_T1_SR\\green.tif",
+        "red": "phase_03\\staged\\LT05_L2SP_143051_20100209_20200824_02_T1_SR\\red.tif",
+        "nir08": "phase_03\\staged\\LT05_L2SP_143051_20100209_20200824_02_T1_SR\\nir08.tif",
+        "swir16": "phase_03\\staged\\LT05_L2SP_143051_20100209_20200824_02_T1_SR\\swir16.tif",
+        "swir22": "phase_03\\staged\\LT05_L2SP_143051_20100209_20200824_02_T1_SR\\swir22.tif",
+        "atmospheric": "phase_03\\staged\\LT05_L2SP_143051_20100209_20200824_02_T1_SR\\atmospheric.tif",
+        "qa_pixel": "phase_02\\qa_cache\\LT05_L2SP_143051_20100209_20200824_02_T1_SR_qa_pixel.tif",
+        "qa_radsat": "phase_02\\qa_cache\\LT05_L2SP_143051_20100209_20200824_02_T1_SR_qa_radsat.tif"
+      }
+    },
+    {
+      "date": "2010-02-16",
+      "platform": "LANDSAT_5",
+      "source_id": "LT05_L2SP_144051_20100216_20200824_02_T1_SR",
+      "files": {
+        "blue": "phase_03\\staged\\LT05_L2SP_144051_20100216_20200824_02_T1_SR\\blue.tif",
+        "green": "phase_03\\staged\\LT05_L2SP_144051_20100216_20200824_02_T1_SR\\green.tif",
+        "red": "phase_03\\staged\\LT05_L2SP_144051_20100216_20200824_02_T1_SR\\red.tif",
+        "nir08": "phase_03\\staged\\LT05_L2SP_144051_20100216_20200824_02_T1_SR\\nir08.tif",
+        "swir16": "phase_03\\staged\\LT05_L2SP_144051_20100216_20200824_02_T1_SR\\swir16.tif",
+        "swir22": "phase_03\\staged\\LT05_L2SP_144051_20100216_20200824_02_T1_SR\\swir22.tif",
+        "atmospheric": "phase_03\\staged\\LT05_L2SP_144051_20100216_20200824_02_T1_SR\\atmospheric.tif",
+        "qa_pixel": "phase_02\\qa_cache\\LT05_L2SP_144051_20100216_20200824_02_T1_SR_qa_pixel.tif",
+        "qa_radsat": "phase_02\\qa_cache\\LT05_L2SP_144051_20100216_20200824_02_T1_SR_qa_radsat.tif"
+      }
+    },
+    {
+      "date": "2010-02-17",
+      "platform": "LANDSAT_7",
+      "source_id": "LE07_L2SP_143051_20100217_20200911_02_T1_SR",
+      "files": {
+        "blue": "phase_03\\staged\\LE07_L2SP_143051_20100217_20200911_02_T1_SR\\blue.tif",
+        "green": "phase_03\\staged\\LE07_L2SP_143051_20100217_20200911_02_T1_SR\\green.tif",
+        "red": "phase_03\\staged\\LE07_L2SP_143051_20100217_20200911_02_T1_SR\\red.tif",
+        "nir08": "phase_03\\staged\\LE07_L2SP_143051_20100217_20200911_02_T1_SR\\nir08.tif",
+        "swir16": "phase_03\\staged\\LE07_L2SP_143051_20100217_20200911_02_T1_SR\\swir16.tif",
+        "swir22": "phase_03\\staged\\LE07_L2SP_143051_20100217_20200911_02_T1_SR\\swir22.tif",
+        "atmospheric": "phase_03\\staged\\LE07_L2SP_143051_20100217_20200911_02_T1_SR\\atmospheric.tif",
+        "qa_pixel": "phase_02\\qa_cache\\LE07_L2SP_143051_20100217_20200911_02_T1_SR_qa_pixel.tif",
+        "qa_radsat": "phase_02\\qa_cache\\LE07_L2SP_143051_20100217_20200911_02_T1_SR_qa_radsat.tif"
+      }
+    },
+    {
+      "date": "2010-02-25",
+      "platform": "LANDSAT_5",
+      "source_id": "LT05_L2SP_143051_20100225_20200824_02_T1_SR",
+      "files": {
+        "blue": "phase_03\\staged\\LT05_L2SP_143051_20100225_20200824_02_T1_SR\\blue.tif",
+        "green": "phase_03\\staged\\LT05_L2SP_143051_20100225_20200824_02_T1_SR\\green.tif",
+        "red": "phase_03\\staged\\LT05_L2SP_143051_20100225_20200824_02_T1_SR\\red.tif",
+        "nir08": "phase_03\\staged\\LT05_L2SP_143051_20100225_20200824_02_T1_SR\\nir08.tif",
+        "swir16": "phase_03\\staged\\LT05_L2SP_143051_20100225_20200824_02_T1_SR\\swir16.tif",
+        "swir22": "phase_03\\staged\\LT05_L2SP_143051_20100225_20200824_02_T1_SR\\swir22.tif",
+        "atmospheric": "phase_03\\staged\\LT05_L2SP_143051_20100225_20200824_02_T1_SR\\atmospheric.tif",
+        "qa_pixel": "phase_02\\qa_cache\\LT05_L2SP_143051_20100225_20200824_02_T1_SR_qa_pixel.tif",
+        "qa_radsat": "phase_02\\qa_cache\\LT05_L2SP_143051_20100225_20200824_02_T1_SR_qa_radsat.tif"
+      }
+    },
+    {
+      "date": "2010-02-24",
+      "platform": "LANDSAT_7",
+      "source_id": "LE07_L2SP_144051_20100224_20200911_02_T1_SR",
+      "files": {
+        "blue": "phase_03\\staged\\LE07_L2SP_144051_20100224_20200911_02_T1_SR\\blue.tif",
+        "green": "phase_03\\staged\\LE07_L2SP_144051_20100224_20200911_02_T1_SR\\green.tif",
+        "red": "phase_03\\staged\\LE07_L2SP_144051_20100224_20200911_02_T1_SR\\red.tif",
+        "nir08": "phase_03\\staged\\LE07_L2SP_144051_20100224_20200911_02_T1_SR\\nir08.tif",
+        "swir16": "phase_03\\staged\\LE07_L2SP_144051_20100224_20200911_02_T1_SR\\swir16.tif",
+        "swir22": "phase_03\\staged\\LE07_L2SP_144051_20100224_20200911_02_T1_SR\\swir22.tif",
+        "atmospheric": "phase_03\\staged\\LE07_L2SP_144051_20100224_20200911_02_T1_SR\\atmospheric.tif",
+        "qa_pixel": "phase_02\\qa_cache\\LE07_L2SP_144051_20100224_20200911_02_T1_SR_qa_pixel.tif",
+        "qa_radsat": "phase_02\\qa_cache\\LE07_L2SP_144051_20100224_20200911_02_T1_SR_qa_radsat.tif"
+      }
+    },
+    {
+      "date": "2010-03-05",
+      "platform": "LANDSAT_7",
+      "source_id": "LE07_L2SP_143051_20100305_20200911_02_T1_SR",
+      "files": {
+        "blue": "phase_03\\staged\\LE07_L2SP_143051_20100305_20200911_02_T1_SR\\blue.tif",
+        "green": "phase_03\\staged\\LE07_L2SP_143051_20100305_20200911_02_T1_SR\\green.tif",
+        "red": "phase_03\\staged\\LE07_L2SP_143051_20100305_20200911_02_T1_SR\\red.tif",
+        "nir08": "phase_03\\staged\\LE07_L2SP_143051_20100305_20200911_02_T1_SR\\nir08.tif",
+        "swir16": "phase_03\\staged\\LE07_L2SP_143051_20100305_20200911_02_T1_SR\\swir16.tif",
+        "swir22": "phase_03\\staged\\LE07_L2SP_143051_20100305_20200911_02_T1_SR\\swir22.tif",
+        "atmospheric": "phase_03\\staged\\LE07_L2SP_143051_20100305_20200911_02_T1_SR\\atmospheric.tif",
+        "qa_pixel": "phase_02\\qa_cache\\LE07_L2SP_143051_20100305_20200911_02_T1_SR_qa_pixel.tif",
+        "qa_radsat": "phase_02\\qa_cache\\LE07_L2SP_143051_20100305_20200911_02_T1_SR_qa_radsat.tif"
+      }
+    },
+    {
+      "date": "2010-03-21",
+      "platform": "LANDSAT_7",
+      "source_id": "LE07_L2SP_143051_20100321_20200911_02_T1_SR",
+      "files": {
+        "blue": "phase_03\\staged\\LE07_L2SP_143051_20100321_20200911_02_T1_SR\\blue.tif",
+        "green": "phase_03\\staged\\LE07_L2SP_143051_20100321_20200911_02_T1_SR\\green.tif",
+        "red": "phase_03\\staged\\LE07_L2SP_143051_20100321_20200911_02_T1_SR\\red.tif",
+        "nir08": "phase_03\\staged\\LE07_L2SP_143051_20100321_20200911_02_T1_SR\\nir08.tif",
+        "swir16": "phase_03\\staged\\LE07_L2SP_143051_20100321_20200911_02_T1_SR\\swir16.tif",
+        "swir22": "phase_03\\staged\\LE07_L2SP_143051_20100321_20200911_02_T1_SR\\swir22.tif",
+        "atmospheric": "phase_03\\staged\\LE07_L2SP_143051_20100321_20200911_02_T1_SR\\atmospheric.tif",
+        "qa_pixel": "phase_02\\qa_cache\\LE07_L2SP_143051_20100321_20200911_02_T1_SR_qa_pixel.tif",
+        "qa_radsat": "phase_02\\qa_cache\\LE07_L2SP_143051_20100321_20200911_02_T1_SR_qa_radsat.tif"
+      }
+    },
+    {
+      "date": "2010-03-29",
+      "platform": "LANDSAT_5",
+      "source_id": "LT05_L2SP_143051_20100329_20200824_02_T1_SR",
+      "files": {
+        "blue": "phase_03\\staged\\LT05_L2SP_143051_20100329_20200824_02_T1_SR\\blue.tif",
+        "green": "phase_03\\staged\\LT05_L2SP_143051_20100329_20200824_02_T1_SR\\green.tif",
+        "red": "phase_03\\staged\\LT05_L2SP_143051_20100329_20200824_02_T1_SR\\red.tif",
+        "nir08": "phase_03\\staged\\LT05_L2SP_143051_20100329_20200824_02_T1_SR\\nir08.tif",
+        "swir16": "phase_03\\staged\\LT05_L2SP_143051_20100329_20200824_02_T1_SR\\swir16.tif",
+        "swir22": "phase_03\\staged\\LT05_L2SP_143051_20100329_20200824_02_T1_SR\\swir22.tif",
+        "atmospheric": "phase_03\\staged\\LT05_L2SP_143051_20100329_20200824_02_T1_SR\\atmospheric.tif",
+        "qa_pixel": "phase_02\\qa_cache\\LT05_L2SP_143051_20100329_20200824_02_T1_SR_qa_pixel.tif",
+        "qa_radsat": "phase_02\\qa_cache\\LT05_L2SP_143051_20100329_20200824_02_T1_SR_qa_radsat.tif"
+      }
+    }
+  ]
+}

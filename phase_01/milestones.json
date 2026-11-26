@@ -1,0 +1,26 @@
+[
+  {
+    "id": "M1",
+    "relative_timing": "Day 1",
+    "outcome": "Establish requirements and scope",
+    "status": "Complete as planning deliverable"
+  },
+  {
+    "id": "M2",
+    "relative_timing": "Days 2 to 3",
+    "outcome": "Confirm cities, years, boundary approach and owners",
+    "status": "Complete as planning deliverable"
+  },
+  {
+    "id": "M3",
+    "relative_timing": "Days 3 to 4",
+    "outcome": "Review class definitions, quality targets and validation approach",
+    "status": "Complete as planning deliverable"
+  },
+  {
+    "id": "M4",
+    "relative_timing": "Day 5",
+    "outcome": "Accept Phase 1 baseline and hand off dataset inventory tasks",
+    "status": "Complete as planning deliverable"
+  }
+]

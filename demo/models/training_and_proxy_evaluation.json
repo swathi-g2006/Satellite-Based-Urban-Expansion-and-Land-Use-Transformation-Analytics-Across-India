@@ -1,0 +1,290 @@
+{
+  "status": "provisional_demo_model_trained",
+  "input_identity": {
+    "proxy_sha256": "e5ea244e387d5d9a40373b72993011222a256296fc65c4689786bfe4c9b8f228",
+    "training_surface_reflectance_sha256": "b657f4c3ae1abc4ead55012f045568c2bf80dd721044a057bc71e76daa1bb147",
+    "training_indices_sha256": "86cfbd1bceb90bb8e2bd1a55b474c3031a10423bf806ef39b589bbfa5294635d",
+    "method_sha256": "fa332f35c917f2d44a2ff0ff606f37d9906287925447f0412be1ecddfc2bebf0"
+  },
+  "model_sha256": "0fd940bb57c0faae499f38e4924a9000970190d64d18587c44093f0f7ffef975",
+  "training_epoch": 2020,
+  "training_label_source": {
+    "source": "ESA WorldCover 2020 v100 and 2021 v200",
+    "license": "CC-BY-4.0",
+    "attribution": "ESA WorldCover project 2020/2021; contains modified Copernicus Sentinel data processed by ESA WorldCover consortium",
+    "url": "https://esa-worldcover.org/en/data-access",
+    "mapping": {
+      "10": 3,
+      "20": 3,
+      "30": 4,
+      "40": 2,
+      "50": 1,
+      "60": 6,
+      "80": 5
+    },
+    "class_counts": {
+      "1": 823704,
+      "2": 1646589,
+      "3": 1021950,
+      "4": 106639,
+      "5": 21391,
+      "6": 33337
+    },
+    "interpretation": "Agreement after six-class crosswalk is used as machine-generated training labels, not verified unchanged land or independent reference truth",
+    "exclusions": "Snow/ice, wetlands, mangroves, moss/lichen, nodata and disagreeing classes excluded",
+    "resampling": "Server-side mode aggregation (2048px crop cap, approximately 32m), followed by nearest categorical alignment to the frozen 30m grid; no added spatial detail",
+    "proxy_sha256": "e5ea244e387d5d9a40373b72993011222a256296fc65c4689786bfe4c9b8f228"
+  },
+  "sampling": {
+    "1": {
+      "training_population_pixels": 57291,
+      "holdout_population_pixels": 103217,
+      "training_samples": 2000,
+      "holdout_samples": 1500
+    },
+    "2": {
+      "training_population_pixels": 193121,
+      "holdout_population_pixels": 337444,
+      "training_samples": 2000,
+      "holdout_samples": 1500
+    },
+    "3": {
+      "training_population_pixels": 105701,
+      "holdout_population_pixels": 203047,
+      "training_samples": 2000,
+      "holdout_samples": 1500
+    },
+    "4": {
+      "training_population_pixels": 11516,
+      "holdout_population_pixels": 20459,
+      "training_samples": 2000,
+      "holdout_samples": 1500
+    },
+    "5": {
+      "training_population_pixels": 2375,
+      "holdout_population_pixels": 3986,
+      "training_samples": 2000,
+      "holdout_samples": 1500
+    },
+    "6": {
+      "training_population_pixels": 2694,
+      "holdout_population_pixels": 4913,
+      "training_samples": 2000,
+      "holdout_samples": 1500
+    }
+  },
+  "spatial_split": "32-pixel blocks; holdout fold 0; training excludes holdout blocks and their eight neighbors",
+  "model_parameters": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "class_weight": "balanced_subsample",
+    "criterion": "gini",
+    "max_depth": 18,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 3,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 100,
+    "n_jobs": 2,
+    "oob_score": false,
+    "random_state": 42,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "training_sample_count": 12000,
+  "heldout_sample_count": 9000,
+  "sample_proxy_agreement": 0.6801111111111111,
+  "stratum_weighted_holdout_proxy_agreement": 0.6299261023436019,
+  "confusion_matrix_against_proxy_map": [
+    [
+      1177,
+      72,
+      77,
+      30,
+      13,
+      131
+    ],
+    [
+      54,
+      852,
+      207,
+      293,
+      3,
+      91
+    ],
+    [
+      86,
+      157,
+      986,
+      240,
+      19,
+      12
+    ],
+    [
+      53,
+      299,
+      250,
+      822,
+      14,
+      62
+    ],
+    [
+      51,
+      6,
+      31,
+      13,
+      1358,
+      41
+    ],
+    [
+      233,
+      202,
+      39,
+      74,
+      26,
+      926
+    ]
+  ],
+  "weighted_confusion_matrix_against_proxy_map": [
+    [
+      80990.93933333224,
+      4954.416000000004,
+      5298.472666666669,
+      2064.34,
+      894.5473333333333,
+      9014.284666666657
+    ],
+    [
+      12147.983999999991,
+      191668.1919999999,
+      46567.271999999946,
+      65914.06133333326,
+      674.888,
+      20471.602666666648
+    ],
+    [
+      11641.36133333332,
+      21252.252666666696,
+      133469.561333331,
+      32487.520000000157,
+      2571.9286666666667,
+      1624.3759999999995
+    ],
+    [
+      722.8846666666664,
+      4078.160666666691,
+      3409.8333333333485,
+      11211.531999999923,
+      190.9506666666666,
+      845.638666666666
+    ],
+    [
+      135.52399999999983,
+      15.944,
+      82.3773333333333,
+      34.54533333333333,
+      3608.6586666667913,
+      108.95066666666656
+    ],
+    [
+      763.1526666666689,
+      661.6173333333342,
+      127.73800000000007,
+      242.37466666666634,
+      85.1586666666667,
+      3032.9586666666987
+    ]
+  ],
+  "per_class_proxy_agreement": {
+    "1": {
+      "precision": 0.711608222490931,
+      "recall": 0.7846666666666666,
+      "f1-score": 0.7463538363982245,
+      "support": 1500.0
+    },
+    "2": {
+      "precision": 0.5365239294710328,
+      "recall": 0.568,
+      "f1-score": 0.5518134715025906,
+      "support": 1500.0
+    },
+    "3": {
+      "precision": 0.620125786163522,
+      "recall": 0.6573333333333333,
+      "f1-score": 0.6381877022653721,
+      "support": 1500.0
+    },
+    "4": {
+      "precision": 0.5584239130434783,
+      "recall": 0.548,
+      "f1-score": 0.5531628532974427,
+      "support": 1500.0
+    },
+    "5": {
+      "precision": 0.947662247034194,
+      "recall": 0.9053333333333333,
+      "f1-score": 0.9260143198090692,
+      "support": 1500.0
+    },
+    "6": {
+      "precision": 0.733174980205859,
+      "recall": 0.6173333333333333,
+      "f1-score": 0.6702859211002533,
+      "support": 1500.0
+    },
+    "accuracy": 0.6801111111111111,
+    "macro avg": {
+      "precision": 0.6845865130681695,
+      "recall": 0.680111111111111,
+      "f1-score": 0.6809696840621587,
+      "support": 9000.0
+    },
+    "weighted avg": {
+      "precision": 0.6845865130681695,
+      "recall": 0.6801111111111111,
+      "f1-score": 0.6809696840621589,
+      "support": 9000.0
+    }
+  },
+  "feature_min": [
+    0.0045724958181381226,
+    0.013510003685951233,
+    0.012299999594688416,
+    0.012685000896453857,
+    0.007019996643066406,
+    0.005232498049736023,
+    -0.5819790959358215,
+    -0.7011041045188904,
+    -0.7292149662971497
+  ],
+  "feature_max": [
+    0.49324750900268555,
+    0.5610350370407104,
+    0.6051725149154663,
+    0.5960699915885925,
+    0.9464200139045715,
+    0.987945020198822,
+    0.8948335647583008,
+    0.292137086391449,
+    0.8388534188270569
+  ],
+  "runtime": {
+    "numpy": "2.5.5",
+    "sklearn": "1.9.1",
+    "rasterio": "1.5.2"
+  },
+  "independent_ground_truth_accuracy": null,
+  "provisional": true,
+  "limitations": [
+    "Training and evaluation labels are generated maps, not independent ground truth",
+    "2020/2021 mapped-label agreement does not prove unchanged cover or correct labels",
+    "2020 model is transferred to other epochs; their temporal-transfer accuracy is unmeasured",
+    "Older Landsat spectral differences and seasonal sampling differences may create apparent change",
+    "Sentinel-2 uses local empirical relative calibration, not independently validated physical harmonization",
+    "Probabilities are uncalibrated vote scores; no planning/publication acceptance claimed"
+  ]
+}

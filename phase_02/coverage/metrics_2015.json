@@ -1,0 +1,15 @@
+{
+  "year": 2015,
+  "selected_scenes": 7,
+  "processed_scenes": 7,
+  "unique_acquisition_dates": 7,
+  "aoi_grid_pixels": 4806307,
+  "at_least_one_QA_valid_observation_pct": 99.99979194004878,
+  "at_least_three_QA_valid_observations_pct": 94.5452090347121,
+  "minimum_observations_inside_aoi": 0,
+  "median_observations_inside_aoi": 4.0,
+  "qa_coverage_gate_pass": true,
+  "elapsed_seconds": 14.86,
+  "errors": [],
+  "spectral_and_aerosol_checks": "not_yet_assessed"
+}

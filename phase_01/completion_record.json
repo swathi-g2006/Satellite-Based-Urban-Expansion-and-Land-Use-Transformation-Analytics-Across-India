@@ -1,0 +1,21 @@
+{
+  "phase": 1,
+  "status": "complete",
+  "date": "2026-11-22",
+  "scope": "Requirements and planning baseline only",
+  "authority": {
+    "basis": "User instructed completion of remaining Phase 1 work; implementation choices finalized under that delegation",
+    "type": "project planning baseline",
+    "does_not_imply": "Independent scientific validation, institutional signoff, procurement approval or accepted model performance"
+  },
+  "checks": {
+    "boundary_frozen": true,
+    "classes_defined": true,
+    "quality_gates_defined": true,
+    "working_responsibilities_assigned": true,
+    "decisions_resolved_or_assigned_to_next_phase": true
+  },
+  "boundary_sha256": "0b1ffecefc2d4a39338d4e0b4a8ac43c8c3ec52b0ac16a7bd9aa500471f25ac4",
+  "handoff": "phase_01/phase_02_handoff.json",
+  "supersedes": "Earlier draft scope assumptions including the three-epoch BRD and PRD baseline"
+}

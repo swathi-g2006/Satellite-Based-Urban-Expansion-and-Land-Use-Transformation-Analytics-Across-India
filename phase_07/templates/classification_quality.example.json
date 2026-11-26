@@ -1,0 +1,144 @@
+{
+  "city": "bengaluru",
+  "sampling_method": null,
+  "evaluation_split": "independent",
+  "sample_count": null,
+  "analyst_id": null,
+  "reviewer_id": null,
+  "review_decision": "pending",
+  "confidence_interval_method": null,
+  "weighted_confusion_matrix": [],
+  "artifact_sha256": {},
+  "aoi_sha256": null,
+  "taxonomy_sha256": null,
+  "sampling_design": {
+    "path": null,
+    "sha256": null
+  },
+  "independent_reference": {
+    "path": null,
+    "sha256": null
+  },
+  "epoch": null,
+  "metrics": {
+    "overall_accuracy": {
+      "value": null,
+      "ci95": [
+        null,
+        null
+      ]
+    },
+    "built_up_precision": {
+      "value": null,
+      "ci95": [
+        null,
+        null
+      ]
+    },
+    "built_up_recall": {
+      "value": null,
+      "ci95": [
+        null,
+        null
+      ]
+    }
+  },
+  "class_metrics": {
+    "1": {
+      "precision": {
+        "value": null,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "recall": {
+        "value": null,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    },
+    "2": {
+      "precision": {
+        "value": null,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "recall": {
+        "value": null,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    },
+    "3": {
+      "precision": {
+        "value": null,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "recall": {
+        "value": null,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    },
+    "4": {
+      "precision": {
+        "value": null,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "recall": {
+        "value": null,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    },
+    "5": {
+      "precision": {
+        "value": null,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "recall": {
+        "value": null,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    },
+    "6": {
+      "precision": {
+        "value": null,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "recall": {
+        "value": null,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    }
+  }
+}

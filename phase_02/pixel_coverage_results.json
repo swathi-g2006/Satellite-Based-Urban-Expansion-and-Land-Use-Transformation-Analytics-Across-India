@@ -1,0 +1,142 @@
+{
+  "status": "QA_coverage_measured",
+  "method": "Nearest-neighbor QA masks on frozen 30m grid; valid observations unioned by acquisition date; percentage of AOI pixel centers",
+  "aoi_sha256": "0b1ffecefc2d4a39338d4e0b4a8ac43c8c3ec52b0ac16a7bd9aa500471f25ac4",
+  "grid": {
+    "crs": "EPSG:32643",
+    "resolution_m": 30,
+    "width": 2194,
+    "height": 2237,
+    "bounds": [
+      749160,
+      1405050,
+      814980,
+      1472160
+    ]
+  },
+  "selection": "Tier 1 January to March; 2010 uses all Landsat 5 and supplemental Landsat 7 scenes with pixel gap masking; later years use preferred sensors with scene cloud at most 20 percent",
+  "invalid_conditions": [
+    "fill",
+    "dilated cloud",
+    "cloud",
+    "cloud shadow",
+    "snow",
+    "cirrus for Landsat 8 and 9",
+    "any radiometric saturation or sensor-quality flag"
+  ],
+  "epochs": [
+    {
+      "year": 2010,
+      "selected_scenes": 15,
+      "processed_scenes": 15,
+      "unique_acquisition_dates": 15,
+      "aoi_grid_pixels": 4806307,
+      "at_least_one_QA_valid_observation_pct": 99.99140712401434,
+      "at_least_three_QA_valid_observations_pct": 99.95378988483257,
+      "minimum_observations_inside_aoi": 0,
+      "median_observations_inside_aoi": 5.0,
+      "qa_coverage_gate_pass": true,
+      "elapsed_seconds": 55.48,
+      "errors": [],
+      "spectral_and_aerosol_checks": "not_yet_assessed"
+    },
+    {
+      "year": 2015,
+      "selected_scenes": 7,
+      "processed_scenes": 7,
+      "unique_acquisition_dates": 7,
+      "aoi_grid_pixels": 4806307,
+      "at_least_one_QA_valid_observation_pct": 99.99979194004878,
+      "at_least_three_QA_valid_observations_pct": 94.5452090347121,
+      "minimum_observations_inside_aoi": 0,
+      "median_observations_inside_aoi": 4.0,
+      "qa_coverage_gate_pass": true,
+      "elapsed_seconds": 14.86,
+      "errors": [],
+      "spectral_and_aerosol_checks": "not_yet_assessed"
+    },
+    {
+      "year": 2020,
+      "selected_scenes": 10,
+      "processed_scenes": 10,
+      "unique_acquisition_dates": 10,
+      "aoi_grid_pixels": 4806307,
+      "at_least_one_QA_valid_observation_pct": 99.9997295220634,
+      "at_least_three_QA_valid_observations_pct": 99.97963093077492,
+      "minimum_observations_inside_aoi": 0,
+      "median_observations_inside_aoi": 6.0,
+      "qa_coverage_gate_pass": true,
+      "elapsed_seconds": 21.03,
+      "errors": [],
+      "spectral_and_aerosol_checks": "not_yet_assessed"
+    },
+    {
+      "year": 2025,
+      "selected_scenes": 19,
+      "processed_scenes": 19,
+      "unique_acquisition_dates": 19,
+      "aoi_grid_pixels": 4806307,
+      "at_least_one_QA_valid_observation_pct": 100.0,
+      "at_least_three_QA_valid_observations_pct": 99.997794564517,
+      "minimum_observations_inside_aoi": 1,
+      "median_observations_inside_aoi": 9.0,
+      "qa_coverage_gate_pass": true,
+      "elapsed_seconds": 39.64,
+      "errors": [],
+      "spectral_and_aerosol_checks": "not_yet_assessed"
+    },
+    {
+      "year": 2026,
+      "selected_scenes": 16,
+      "processed_scenes": 16,
+      "unique_acquisition_dates": 16,
+      "aoi_grid_pixels": 4806307,
+      "at_least_one_QA_valid_observation_pct": 100.0,
+      "at_least_three_QA_valid_observations_pct": 99.99544348706814,
+      "minimum_observations_inside_aoi": 1,
+      "median_observations_inside_aoi": 9.0,
+      "qa_coverage_gate_pass": true,
+      "elapsed_seconds": 33.03,
+      "errors": [],
+      "spectral_and_aerosol_checks": "not_yet_assessed"
+    }
+  ],
+  "pairs": [
+    {
+      "first": 2010,
+      "last": 2015,
+      "common_three_observation_QA_valid_coverage_pct": 94.52284258995525,
+      "qa_coverage_gate_pass": true
+    },
+    {
+      "first": 2015,
+      "last": 2020,
+      "common_three_observation_QA_valid_coverage_pct": 94.52999985227744,
+      "qa_coverage_gate_pass": true
+    },
+    {
+      "first": 2020,
+      "last": 2025,
+      "common_three_observation_QA_valid_coverage_pct": 99.97742549529191,
+      "qa_coverage_gate_pass": true
+    },
+    {
+      "first": 2025,
+      "last": 2026,
+      "common_three_observation_QA_valid_coverage_pct": 99.99325885758026,
+      "qa_coverage_gate_pass": true
+    },
+    {
+      "first": 2010,
+      "last": 2026,
+      "common_three_observation_QA_valid_coverage_pct": 99.94929578988608,
+      "qa_coverage_gate_pass": true
+    }
+  ],
+  "limitations": [
+    "QA coverage is not classification accuracy.",
+    "Surface reflectance band fill and atmospheric quality need additional checks before production composites.",
+    "Pixel-count coverage is not a geodesic area estimate."
+  ],
+  "download_bytes": 154713853
+}

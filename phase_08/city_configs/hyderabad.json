@@ -1,0 +1,38 @@
+{
+  "city_id": "hyderabad",
+  "aoi_file": "phase_08/aois/hyderabad.geojson",
+  "aoi_sha256": "9be37c4934766790af000a1e4ac8a5e5a286a25b41f2aac664623f466182f389",
+  "bbox_crs84": [
+    78.1,
+    17.1,
+    78.8,
+    17.8
+  ],
+  "grid": {
+    "crs": "EPSG:32644",
+    "resolution_m": 30,
+    "bounds": [
+      191340,
+      1891920,
+      266820,
+      1970460
+    ],
+    "width": 2516,
+    "height": 2618
+  },
+  "epochs": [
+    2010,
+    2015,
+    2020,
+    2025,
+    2026
+  ],
+  "season": {
+    "start": "01-01",
+    "end": "03-31",
+    "status": "candidate_requires_city_specific_feasibility"
+  },
+  "status": "prepared_grid_requires_city_acceptance",
+  "processing_authorized": false,
+  "note": "Configuration artifact only. Existing pilot processing scripts require explicit AOI/grid parameterization before use for another city."
+}

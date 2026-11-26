@@ -1,0 +1,44 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Delhi",
+        "status": "frozen_project_study_envelope",
+        "official_boundary": false,
+        "purpose": "Fixed expansion study envelope for all five years; not a municipal jurisdiction",
+        "aoi_version": "1.0",
+        "selection_authority": "User instructed completion of Phase 2; project-defined envelope selected under implementation delegation",
+        "geodesic_envelope_area_km2": 3902.533292082428
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.9,
+              28.3
+            ],
+            [
+              77.5,
+              28.3
+            ],
+            [
+              77.5,
+              28.9
+            ],
+            [
+              76.9,
+              28.9
+            ],
+            [
+              76.9,
+              28.3
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

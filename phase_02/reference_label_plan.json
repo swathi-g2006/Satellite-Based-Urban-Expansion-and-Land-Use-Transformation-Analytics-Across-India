@@ -1,0 +1,53 @@
+{
+  "status": "protocol_prepared_reference_data_not_acquired",
+  "taxonomy": "phase_01/class_taxonomy.json",
+  "reference_unit": "Frozen 30m pixel footprint; label dominant cover with dated contextual evidence",
+  "target_epochs": [
+    2010,
+    2015,
+    2020,
+    2025,
+    2026
+  ],
+  "workflow": [
+    "Inventory date-specific reference evidence and record rights",
+    "Create spatially separated training, tuning and independent evaluation zones",
+    "Prepare exploratory labels without using evaluation samples for tuning",
+    "After candidate classification, define class and change strata",
+    "Draw stratified probability sample with known inclusion probabilities",
+    "Have interpreters label without viewing model predictions where practicable",
+    "Adjudicate disagreement and uncertain units; preserve all sampled units and reasons",
+    "Freeze reference version, evaluate confusion matrix with weights and intervals"
+  ],
+  "sample_sizing": {
+    "initial_floor_per_class_city_epoch": 50,
+    "six_class_planning_floor_per_city_epoch": 300,
+    "five_epoch_bengaluru_floor": 1500,
+    "five_city_five_epoch_floor": 7500,
+    "note": "Planning floors only; final sizes depend on class prevalence, confidence interval precision, clustering and rare-change needs. Samples for change assessment require separate allocation."
+  },
+  "date_rules": "Prefer evidence in the January to March observation window; record offsets and reject unsupported temporal matches, especially 2025 versus 2026.",
+  "required_fields": [
+    "sample_id",
+    "aoi_id",
+    "epoch",
+    "grid_row",
+    "grid_col",
+    "geometry",
+    "sampling_stratum",
+    "inclusion_probability",
+    "reference_class_code",
+    "evidence_source",
+    "evidence_acquisition_date",
+    "rights_reference",
+    "interpreter_id",
+    "label_date",
+    "confidence",
+    "mixed_cover_fraction",
+    "adjudicator_id",
+    "adjudication_status",
+    "dataset_split",
+    "reference_version"
+  ],
+  "release_dependency": "Requester arranges independent reviewer before publication. Prepared protocol is not completed validation."
+}

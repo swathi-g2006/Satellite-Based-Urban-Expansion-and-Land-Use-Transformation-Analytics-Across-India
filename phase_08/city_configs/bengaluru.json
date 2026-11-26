@@ -1,0 +1,38 @@
+{
+  "city_id": "bengaluru",
+  "aoi_file": "phase_01/bengaluru_study_aoi_v1.geojson",
+  "aoi_sha256": "0b1ffecefc2d4a39338d4e0b4a8ac43c8c3ec52b0ac16a7bd9aa500471f25ac4",
+  "bbox_crs84": [
+    77.3,
+    12.7,
+    77.9,
+    13.3
+  ],
+  "grid": {
+    "crs": "EPSG:32643",
+    "resolution_m": 30,
+    "bounds": [
+      749160,
+      1405050,
+      814980,
+      1472160
+    ],
+    "width": 2194,
+    "height": 2237
+  },
+  "epochs": [
+    2010,
+    2015,
+    2020,
+    2025,
+    2026
+  ],
+  "season": {
+    "start": "01-01",
+    "end": "03-31",
+    "status": "baseline_under_quality_review"
+  },
+  "status": "frozen_pilot_grid_reproduced",
+  "processing_authorized": false,
+  "note": "Configuration artifact only. Existing pilot processing scripts require explicit AOI/grid parameterization before use for another city."
+}

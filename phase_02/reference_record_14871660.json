@@ -1,0 +1,206 @@
+{
+  "created": "2025-02-17T08:25:50.783794+00:00",
+  "modified": "2025-08-21T13:40:30.623514+00:00",
+  "id": 14871660,
+  "conceptrecid": "14871659",
+  "doi": "10.5281/zenodo.14871660",
+  "conceptdoi": "10.5281/zenodo.14871659",
+  "doi_url": "https://doi.org/10.5281/zenodo.14871660",
+  "metadata": {
+    "title": "Global land cover data set at 10m for 2015 (Geo-Wiki)",
+    "doi": "10.5281/zenodo.14871660",
+    "publication_date": "2025-02-14",
+    "description": "<p>This data set was created to support the C-GLOPS (Copernicus Global Land Operational Services) and WorldCover projects during the time period 2017-2022.</p>\n<p>Method employed: visual interpretation of very high resolution images and other sources of information using the Geo-Wiki tools.</p>\n<p>More than 15 interpreters were involved in the data collection exercise.</p>\n<p>Temporal resolution: 2015.</p>\n<p>Spatial resolution: 10m x 10m, aligned with Sentinel-2 pixels.</p>\n<p>Number of records: 16,569,600.</p>\n<p>Thematic resolution:&nbsp; Bare,&nbsp; Burnt,&nbsp; Crops, Fallow land/shifting cultivation, Grassland, Lichen and moss, Not sure, Shrub, Snow and ice, Trees, Urban/built-up, Water, and Wetland (herbaceous).</p>\n<p>Fields:</p>\n<ul>\n<li>validation_id - unique annotation id for a cluster of 100 pixels, each 10m x 10m in size;</li>\n<li>submission_item_id - unique annotation pixel id, each 10m x 10m in size;</li>\n<li>sampleid - unique cluster id (cluster of 100 pixels, each 10m x 10m);&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</li>\n<li>timestamp - actual annotation time;</li>\n<li>class_id - unique class id;</li>\n<li>class_name - land cover class name (see thematic resolution above);</li>\n<li>reference_year - reference year for each annotation (2015);</li>\n<li>center_x, center_y - centroids of each 10m x 10m pixel in lon/lat (WGS84).</li>\n</ul>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Lesiv, Myroslava",
+        "affiliation": null
+      }
+    ],
+    "contributors": [
+      {
+        "name": "Bun, Halyna",
+        "affiliation": null,
+        "type": "DataCollector"
+      },
+      {
+        "name": "Duerauer, Martina",
+        "affiliation": "International Institute for Applied Systems Analysis",
+        "type": "DataManager"
+      },
+      {
+        "name": "Georgieva, Ivelina",
+        "affiliation": null,
+        "type": "DataCollector"
+      },
+      {
+        "name": "Matsala, Maksym",
+        "affiliation": null,
+        "type": "DataCollector"
+      },
+      {
+        "name": "Bilous, Andrii",
+        "affiliation": null,
+        "type": "DataCollector"
+      },
+      {
+        "name": "Zadorozhniuk, Roman",
+        "affiliation": null,
+        "type": "DataCollector"
+      },
+      {
+        "name": "Sorochych, Maria",
+        "affiliation": null,
+        "type": "DataCollector"
+      },
+      {
+        "name": "Bun, Nadiya",
+        "affiliation": null,
+        "type": "DataCollector"
+      },
+      {
+        "name": "Bilous, Valentyn",
+        "affiliation": null,
+        "type": "DataCollector"
+      },
+      {
+        "name": "Makarevych, Antolii",
+        "affiliation": null,
+        "type": "DataCollector"
+      },
+      {
+        "name": "Schepaschenko, Dmitry",
+        "affiliation": null,
+        "type": "DataCollector"
+      },
+      {
+        "name": "Kinakh, Vitalii",
+        "affiliation": null,
+        "type": "DataCollector"
+      },
+      {
+        "name": "Krylova, Ekaterina",
+        "affiliation": null,
+        "type": "DataCollector"
+      },
+      {
+        "name": "Baranenkova, Anastasiya",
+        "affiliation": null,
+        "type": "DataCollector"
+      },
+      {
+        "name": "Karminov, Viktor",
+        "affiliation": null,
+        "type": "DataCollector"
+      },
+      {
+        "name": "Martynenko, Alexey",
+        "affiliation": null,
+        "type": "DataCollector"
+      },
+      {
+        "name": "Noll, Isabella",
+        "affiliation": null,
+        "type": "DataCollector"
+      },
+      {
+        "name": "Martinsons, Elvijs",
+        "affiliation": null,
+        "type": "DataCollector"
+      },
+      {
+        "name": "Fritz, Steffen",
+        "affiliation": "International Institute for Applied Systems Analysis",
+        "type": "Supervisor"
+      }
+    ],
+    "language": "eng",
+    "resource_type": {
+      "title": "Data paper",
+      "type": "publication",
+      "subtype": "datapaper"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "14871659"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Global land cover data set at 10m for 2015 (Geo-Wiki)",
+  "links": {
+    "self": "https://zenodo.org/api/records/14871660",
+    "self_html": "https://zenodo.org/records/14871660",
+    "preview_html": "https://zenodo.org/records/14871660?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.14871660",
+    "self_doi": "https://doi.org/10.5281/zenodo.14871660",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.14871660",
+    "reserve_doi": "https://zenodo.org/api/records/14871660/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/14871659",
+    "parent_html": "https://zenodo.org/records/14871659",
+    "parent_doi": "https://doi.org/10.5281/zenodo.14871659",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.14871659",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:14871660/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:14871660/sequence/default",
+    "files": "https://zenodo.org/api/records/14871660/files",
+    "media_files": "https://zenodo.org/api/records/14871660/media-files",
+    "latest": "https://zenodo.org/api/records/14871660/versions/latest",
+    "latest_html": "https://zenodo.org/records/14871660/latest",
+    "versions": "https://zenodo.org/api/records/14871660/versions",
+    "draft": "https://zenodo.org/api/records/14871660/draft",
+    "access_links": "https://zenodo.org/api/records/14871660/access/links",
+    "access_grants": "https://zenodo.org/api/records/14871660/access/grants",
+    "access_users": "https://zenodo.org/api/records/14871660/access/users",
+    "access_request": "https://zenodo.org/api/records/14871660/access/request",
+    "access": "https://zenodo.org/api/records/14871660/access",
+    "communities": "https://zenodo.org/api/records/14871660/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/14871660/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/14871660/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/14871660/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/14871660/quota-increase",
+    "requests": "https://zenodo.org/api/records/14871660/requests"
+  },
+  "updated": "2025-08-21T13:40:30.623514+00:00",
+  "recid": "14871660",
+  "revision": 12,
+  "files": [
+    {
+      "id": "3a2223e6-273d-4e2a-a2b6-3a7472a37300",
+      "key": "final_reference_data.csv",
+      "size": 1974819745,
+      "checksum": "md5:fa3c8699d479d30bdd15d7ee229da563",
+      "links": {
+        "self": "https://zenodo.org/api/records/14871660/files/final_reference_data.csv/content"
+      }
+    }
+  ],
+  "swh": {},
+  "owners": [
+    {
+      "id": "73523"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 1391,
+    "unique_downloads": 558,
+    "views": 2152,
+    "unique_views": 1910,
+    "version_downloads": 1391,
+    "version_unique_downloads": 558,
+    "version_unique_views": 1910,
+    "version_views": 2152
+  },
+  "state": "done",
+  "submitted": true
+}

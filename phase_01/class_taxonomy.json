@@ -1,0 +1,40 @@
+{
+  "version": "1.0",
+  "classes": [
+    {
+      "code": 1,
+      "id": "built_up",
+      "definition": "Constructed or impervious cover including buildings, paved roads and paved yards; exclude unbuilt exposed construction soil."
+    },
+    {
+      "code": 2,
+      "id": "cropland",
+      "definition": "Cultivated or managed crop land supported by dated seasonal evidence; include fallow cropland only with documented cultivation history."
+    },
+    {
+      "code": 3,
+      "id": "woody_vegetation",
+      "definition": "Tree or shrub dominated cover; include woody plantations consistently across epochs."
+    },
+    {
+      "code": 4,
+      "id": "other_vegetation",
+      "definition": "Non-woody vegetation not identified as cropland, including grass and herbaceous cover."
+    },
+    {
+      "code": 5,
+      "id": "water",
+      "definition": "Observable open surface water during the composite window; exclude cloud shadow and use the same seasonal rule each year."
+    },
+    {
+      "code": 6,
+      "id": "bare_ground",
+      "definition": "Exposed soil, sand or rock not supported as fallow cropland; include unbuilt construction earth."
+    }
+  ],
+  "nodata_code": 0,
+  "uncertain_reference_label": null,
+  "mixed_pixel_rule": "Use a class only when at least 60 percent of the reference unit supports it; otherwise label reference uncertain, retain its frequency and adjudicate or report separately without silently discarding it. Model pixels retain predicted class and a separate quality flag.",
+  "reference_label_precedence": "water; built_up; evidence-supported cropland; woody vegetation; other vegetation; bare ground, subject to dominant cover and evidence",
+  "unknown_or_out_of_taxonomy_rule": "Flag for adjudication; never force snow, ice or unsupported cover into a class."
+}

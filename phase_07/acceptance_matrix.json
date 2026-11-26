@@ -1,0 +1,34 @@
+[
+  {
+    "id": "AT-01",
+    "status": "blocked_real_analysis_unavailable"
+  },
+  {
+    "id": "AT-02",
+    "status": "passed_synthetic_transition_fixture"
+  },
+  {
+    "id": "AT-03",
+    "status": "partial_software_nodata_accounting_verified_real_inputs_missing"
+  },
+  {
+    "id": "AT-04",
+    "status": "implemented_input_compatibility_checks_not_full_acceptance"
+  },
+  {
+    "id": "AT-05",
+    "status": "passed_software_gate_fixtures_independent_scientific_assessment_missing"
+  },
+  {
+    "id": "AT-06",
+    "status": "partial_checksums_and_restore_verified_full_pipeline_reproduction_missing"
+  },
+  {
+    "id": "AT-07",
+    "status": "blocked_multi_user_access_and_job_acceptance_missing"
+  },
+  {
+    "id": "AT-08",
+    "status": "partial_synthetic_archives_verified_real_GIS_export_acceptance_missing"
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "city": "Bengaluru",
+  "year": 2025,
+  "width": 1177,
+  "height": 1200,
+  "extent_utm_km": [
+    749.16,
+    814.98,
+    1405.05,
+    1472.16
+  ],
+  "classes": [
+    "Water-like",
+    "High vegetation",
+    "Mixed vegetation",
+    "Dark built / soil mix",
+    "Bright built / soil mix"
+  ],
+  "colors": [
+    "#2786dc",
+    "#176838",
+    "#97cd56",
+    "#c16c70",
+    "#eac578"
+  ],
+  "probability": "Uncalibrated spectral-cluster membership",
+  "native_project_grid_m": 30
+}

@@ -1,0 +1,161 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Delhi",
+        "status": "frozen_project_study_envelope",
+        "official_boundary": false,
+        "purpose": "Fixed expansion study envelope for all five years; not a municipal jurisdiction",
+        "aoi_version": "1.0",
+        "selection_authority": "User instructed completion of Phase 2; project-defined envelope selected under implementation delegation",
+        "geodesic_envelope_area_km2": 3902.533292082428
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.9,
+              28.3
+            ],
+            [
+              77.5,
+              28.3
+            ],
+            [
+              77.5,
+              28.9
+            ],
+            [
+              76.9,
+              28.9
+            ],
+            [
+              76.9,
+              28.3
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Mumbai",
+        "status": "frozen_project_study_envelope",
+        "official_boundary": false,
+        "purpose": "Fixed expansion study envelope for all five years; not a municipal jurisdiction",
+        "aoi_version": "1.0",
+        "selection_authority": "User instructed completion of Phase 2; project-defined envelope selected under implementation delegation",
+        "geodesic_envelope_area_km2": 4075.63646057988
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.7,
+              18.8
+            ],
+            [
+              73.2,
+              18.8
+            ],
+            [
+              73.2,
+              19.5
+            ],
+            [
+              72.7,
+              19.5
+            ],
+            [
+              72.7,
+              18.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Hyderabad",
+        "status": "frozen_project_study_envelope",
+        "official_boundary": false,
+        "purpose": "Fixed expansion study envelope for all five years; not a municipal jurisdiction",
+        "aoi_version": "1.0",
+        "selection_authority": "User instructed completion of Phase 2; project-defined envelope selected under implementation delegation",
+        "geodesic_envelope_area_km2": 5760.823464246551
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.1,
+              17.1
+            ],
+            [
+              78.8,
+              17.1
+            ],
+            [
+              78.8,
+              17.8
+            ],
+            [
+              78.1,
+              17.8
+            ],
+            [
+              78.1,
+              17.1
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Pune",
+        "status": "frozen_project_study_envelope",
+        "official_boundary": false,
+        "purpose": "Fixed expansion study envelope for all five years; not a municipal jurisdiction",
+        "aoi_version": "1.0",
+        "selection_authority": "User instructed completion of Phase 2; project-defined envelope selected under implementation delegation",
+        "geodesic_envelope_area_km2": 4206.752186043716
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.55,
+              18.25
+            ],
+            [
+              74.15,
+              18.25
+            ],
+            [
+              74.15,
+              18.85
+            ],
+            [
+              73.55,
+              18.85
+            ],
+            [
+              73.55,
+              18.25
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

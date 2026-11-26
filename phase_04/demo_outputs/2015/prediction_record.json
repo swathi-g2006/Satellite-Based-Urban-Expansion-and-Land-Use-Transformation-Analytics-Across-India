@@ -1,0 +1,76 @@
+{
+  "year": 2015,
+  "status": "provisional_demo_predictions_complete",
+  "training_epoch": 2020,
+  "model_sha256": "0fd940bb57c0faae499f38e4924a9000970190d64d18587c44093f0f7ffef975",
+  "feature_sha256": {
+    "surface_reflectance.tif": "ec69a6d5d38cf9fcacfacb8e76bcf4a463617db349620f5011d9671ea516072f",
+    "spectral_indices.tif": "0d67be3575e817dfcd14b5dd8fc8a7a1be11953b2098d283c7ace0191647acd9"
+  },
+  "calibration_sha256": null,
+  "provisional": true,
+  "independent_validation": false,
+  "source_provenance": {
+    "year": 2015,
+    "status": "full_season_candidate_pending_review",
+    "full_selected_season": true,
+    "coverage_pct": 99.75862965058204,
+    "coverage_gate_pass": true,
+    "scene_count": 17,
+    "observations": 17,
+    "observation_dates": [
+      "2015-01-05",
+      "2015-01-13",
+      "2015-01-14",
+      "2015-01-21",
+      "2015-01-29",
+      "2015-01-30",
+      "2015-02-06",
+      "2015-02-14",
+      "2015-02-15",
+      "2015-02-22",
+      "2015-02-23",
+      "2015-03-03",
+      "2015-03-10",
+      "2015-03-11",
+      "2015-03-18",
+      "2015-03-19",
+      "2015-03-27"
+    ],
+    "manifest_sha256": "592ed0e4813170f8c0cdbbb00607a8c1db67e3c40417523f1f92e4521a838253",
+    "method": "Same-date path/row scenes mosaicked by first valid pixel, then per-band seasonal median; minimum three independent dates; nearest grid alignment",
+    "cross_sensor_harmonization": "Not validated; required before historical change interpretation",
+    "independent_validation": "Pending Phase 2 reference readiness"
+  },
+  "valid_pixels": 4794706,
+  "classification_coverage_pct": 99.75862965058204,
+  "predicted_class_pixel_counts": [
+    1015372,
+    1169786,
+    1008702,
+    1216551,
+    57644,
+    326651
+  ],
+  "low_vote_score_fraction": 0.5110010916206332,
+  "outside_training_feature_range_fraction": 0.00031701630923773014,
+  "quality_flags": {
+    "1": "uncalibrated vote scores",
+    "2": "maximum vote score below 0.55",
+    "4": "outside sampled training feature envelope",
+    "255": "nodata"
+  },
+  "output_sha256": {
+    "land_cover.tif": "b64701e61371a66403f696f9973beb733b1a3216680c9182eaf3726e5d2383ad",
+    "maximum_class_probability.tif": "2d02d8cddd6f1c2077b9cf010014f57db51a2b4bf290d0add28d75dc9cfb0839",
+    "quality_flags.tif": "e368b7c898a232a4ad7af4c66e44333879f1a89a6e1f4ab33e883802f6c541bf"
+  },
+  "limitations": [
+    "Training and evaluation labels are generated maps, not independent ground truth",
+    "2020/2021 mapped-label agreement does not prove unchanged cover or correct labels",
+    "2020 model is transferred to other epochs; their temporal-transfer accuracy is unmeasured",
+    "Older Landsat spectral differences and seasonal sampling differences may create apparent change",
+    "Sentinel-2 uses local empirical relative calibration, not independently validated physical harmonization",
+    "Probabilities are uncalibrated vote scores; no planning/publication acceptance claimed"
+  ]
+}

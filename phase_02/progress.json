@@ -1,0 +1,22 @@
+{
+  "as_of": "2026-11-22",
+  "phase_2_status": "in_progress_not_complete",
+  "completed": [
+    "Dataset inventory and candidate scene manifests",
+    "Public QA raster access established",
+    "QA coverage measured on frozen grid",
+    "Reference-label protocol and schema",
+    "Expansion candidate envelopes",
+    "Frozen expansion study envelopes for all four additional cities",
+    "All 20 additional city-year catalog inventories",
+    "Public 2015 expert reference dataset metadata and source assessment"
+  ],
+  "remaining": [
+    "Reflectance fill and atmospheric feasibility checks",
+    "Acquire and assess dated independent reference evidence by city and epoch",
+    "Measure other-city pixel coverage",
+    "Full processing runtime and storage benchmark"
+  ],
+  "qa_gate_all_epochs_pass": true,
+  "coverage_checks_verified": true
+}

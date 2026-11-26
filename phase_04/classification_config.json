@@ -1,0 +1,75 @@
+{
+  "pilot": "Bengaluru",
+  "epochs": [
+    2010,
+    2015,
+    2020,
+    2025,
+    2026
+  ],
+  "classes": [
+    {
+      "code": 1,
+      "id": "built_up",
+      "definition": "Constructed or impervious cover including buildings, paved roads and paved yards; exclude unbuilt exposed construction soil."
+    },
+    {
+      "code": 2,
+      "id": "cropland",
+      "definition": "Cultivated or managed crop land supported by dated seasonal evidence; include fallow cropland only with documented cultivation history."
+    },
+    {
+      "code": 3,
+      "id": "woody_vegetation",
+      "definition": "Tree or shrub dominated cover; include woody plantations consistently across epochs."
+    },
+    {
+      "code": 4,
+      "id": "other_vegetation",
+      "definition": "Non-woody vegetation not identified as cropland, including grass and herbaceous cover."
+    },
+    {
+      "code": 5,
+      "id": "water",
+      "definition": "Observable open surface water during the composite window; exclude cloud shadow and use the same seasonal rule each year."
+    },
+    {
+      "code": 6,
+      "id": "bare_ground",
+      "definition": "Exposed soil, sand or rock not supported as fallow cropland; include unbuilt construction earth."
+    }
+  ],
+  "nodata_code": 0,
+  "features": [
+    "blue",
+    "green",
+    "red",
+    "nir08",
+    "swir16",
+    "swir22",
+    "NDVI",
+    "NDBI",
+    "MNDWI"
+  ],
+  "candidate_model": {
+    "algorithm": "RandomForestClassifier",
+    "n_estimators": 300,
+    "class_weight": "balanced_subsample",
+    "random_state": 42,
+    "n_jobs": -1
+  },
+  "split_policy": "Separate spatial blocks for training, tuning and independent evaluation; retain block identifiers and prohibit overlap across splits.",
+  "label_policy": "Only dated, evidenced, adjudicated labels; public land-cover products are supporting evidence and must not be treated as independent truth.",
+  "prediction_outputs": [
+    "land_cover.tif",
+    "maximum_class_probability.tif",
+    "quality_flags.tif"
+  ],
+  "uncertainty_policy": "Keep predicted class and separate uncertainty flag; calibrate probability threshold using tuning data only.",
+  "release_requirements": [
+    "Accepted full-season composite provenance for every epoch",
+    "Dated training and tuning labels with spatial separation",
+    "Independent weighted accuracy assessment with uncertainty intervals",
+    "Cross-sensor harmonization assessment"
+  ]
+}

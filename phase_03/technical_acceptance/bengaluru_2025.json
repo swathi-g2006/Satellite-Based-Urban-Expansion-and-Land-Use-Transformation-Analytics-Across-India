@@ -1,0 +1,117 @@
+{
+  "year": 2025,
+  "source": "outputs_sen2cor",
+  "coverage_all_nine_features_pct": 99.69598279926771,
+  "grid_and_finite_checks_pass": true,
+  "manifest_hash_matches": true,
+  "approved_for_classification": true,
+  "approval_scope": "Exploratory per-epoch model development only; not independent scientific acceptance, seasonal acceptance or publication authorization",
+  "reviewer": "automated_file_coverage_and_integrity_checks",
+  "provenance_sha256": "1d5ec074ba3b8d02f4c79c6450e46b4aeb13fcb0df0091c89722fda6c530aa24",
+  "raster_sha256": {
+    "surface_reflectance.tif": "f87d5ecfafe3d8ba37b4afbde10f81169f6a67bc73c34cfcc6bf0fbf38c57f34",
+    "spectral_indices.tif": "5894f3e596653d92f32efa84353c2a68c359ad424278ebc8a7f933758300ebc4",
+    "valid_observation_count.tif": "04c0db88b196b9aecb1a1e23f4bc61c3759aff99754f367c0d5d4e9b60faa221"
+  },
+  "observation_dates": [
+    "2025-01-27",
+    "2025-02-06",
+    "2025-02-11",
+    "2025-03-13",
+    "2025-03-15",
+    "2025-03-18"
+  ],
+  "months_represented": [
+    1,
+    2,
+    3
+  ],
+  "limitations_reviewed": [
+    "No reference-based classification accuracy established",
+    "Different sensors and sampling dates require evaluation through independently validated per-epoch classifiers before change release",
+    "Local cross-sensor calibration is diagnostic; correction not applied to these features"
+  ],
+  "band_stats": [
+    {
+      "file": "surface_reflectance.tif",
+      "band": "blue",
+      "finite": true,
+      "minimum": -0.018700003623962402,
+      "maximum": 0.8215999603271484,
+      "sample_p01": 0.024999994784593582,
+      "sample_p99": 0.2215999960899353
+    },
+    {
+      "file": "surface_reflectance.tif",
+      "band": "green",
+      "finite": true,
+      "minimum": -0.01730000227689743,
+      "maximum": 0.8975499868392944,
+      "sample_p01": 0.03874999284744263,
+      "sample_p99": 0.2606000006198883
+    },
+    {
+      "file": "surface_reflectance.tif",
+      "band": "red",
+      "finite": true,
+      "minimum": -0.01860000193119049,
+      "maximum": 0.9719999432563782,
+      "sample_p01": 0.028099991381168365,
+      "sample_p99": 0.31130796670913696
+    },
+    {
+      "file": "surface_reflectance.tif",
+      "band": "nir08",
+      "finite": true,
+      "minimum": -0.01470000296831131,
+      "maximum": 1.3102998733520508,
+      "sample_p01": 0.045841991901397705,
+      "sample_p99": 0.39605799317359924
+    },
+    {
+      "file": "surface_reflectance.tif",
+      "band": "swir16",
+      "finite": true,
+      "minimum": 0.004799999296665192,
+      "maximum": 1.2906999588012695,
+      "sample_p01": 0.041217997670173645,
+      "sample_p99": 0.4709499776363373
+    },
+    {
+      "file": "surface_reflectance.tif",
+      "band": "swir22",
+      "finite": true,
+      "minimum": 0.004199996590614319,
+      "maximum": 1.386449933052063,
+      "sample_p01": 0.02854999154806137,
+      "sample_p99": 0.39135798811912537
+    },
+    {
+      "file": "spectral_indices.tif",
+      "band": "NDVI",
+      "finite": true,
+      "minimum": -10.333415985107422,
+      "maximum": 5.666567325592041,
+      "sample_p01": -0.08873186260461807,
+      "sample_p99": 0.7921290993690491
+    },
+    {
+      "file": "spectral_indices.tif",
+      "band": "NDBI",
+      "finite": true,
+      "minimum": -0.8112798929214478,
+      "maximum": 8.17074203491211,
+      "sample_p01": -0.30390939116477966,
+      "sample_p99": 0.23076140880584717
+    },
+    {
+      "file": "spectral_indices.tif",
+      "band": "MNDWI",
+      "finite": true,
+      "minimum": -1.3386584520339966,
+      "maximum": 0.8993940353393555,
+      "sample_p01": -0.6815272569656372,
+      "sample_p99": 0.12096374481916428
+    }
+  ]
+}

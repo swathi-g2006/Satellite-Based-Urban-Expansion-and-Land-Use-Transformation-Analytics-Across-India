@@ -1,0 +1,37 @@
+[
+  {
+    "id": "P2-01",
+    "task": "Raster access and cost",
+    "owner": "Codex",
+    "exit_condition": "Verify read access and avoid billable access until budget exists.",
+    "status": "QA raster access verified; reflectance and full benchmark pending"
+  },
+  {
+    "id": "P2-02",
+    "task": "Pixel QA feasibility",
+    "owner": "Codex",
+    "exit_condition": "Measure clear AOI coverage and counts for every epoch; no gap-filling presented as observed data.",
+    "status": "QA coverage measured; reflectance checks pending"
+  },
+  {
+    "id": "P2-03",
+    "task": "Reference evidence",
+    "owner": "Requester accountable; Codex prepares",
+    "exit_condition": "Identify dated independent labels, adjudication approach and sample sizes.",
+    "status": "Protocol prepared; reference evidence acquisition pending"
+  },
+  {
+    "id": "P2-04",
+    "task": "Independent release review",
+    "owner": "Requester",
+    "exit_condition": "Arrange independent reviewer before product publication; no self-certified independent accuracy.",
+    "status": "Not complete"
+  },
+  {
+    "id": "P2-05",
+    "task": "Expansion geometries and schedule",
+    "owner": "Codex with requester acceptance",
+    "exit_condition": "Freeze four remaining city AOIs and revise estimate for 25 city-epoch outputs.",
+    "status": "Candidate AOIs prepared; review and benchmark pending"
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bengaluru catalog screening envelope",
+        "version": "screening-v1",
+        "status": "provisional",
+        "boundary_type": "analyst_defined_rectangle",
+        "official_boundary": false,
+        "purpose": "metadata feasibility only",
+        "coordinate_reference": "OGC CRS84 longitude latitude"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.3,
+              12.7
+            ],
+            [
+              77.9,
+              12.7
+            ],
+            [
+              77.9,
+              13.3
+            ],
+            [
+              77.3,
+              13.3
+            ],
+            [
+              77.3,
+              12.7
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

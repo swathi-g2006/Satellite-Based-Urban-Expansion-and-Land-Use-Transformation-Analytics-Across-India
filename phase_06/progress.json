@@ -1,0 +1,52 @@
+{
+  "phase": 6,
+  "status": "provisional_demonstration_complete_scientific_acceptance_unestablished",
+  "date": "2026-11-26",
+  "completed": [
+    "Read-only dashboard with real imagery previews for five benchmark epochs",
+    "City and valid epoch selection",
+    "Before/after swipe with georeferenced common-grid imagery",
+    "Source dates and imagery coverage visibility",
+    "Unavailable-data states and disabled unapproved analysis exports",
+    "Comparison-specific browser-local review notes",
+    "Project status JSON export",
+    "Local-only server and evidence snapshot builder"
+  ],
+  "verified": [
+    "JavaScript syntax",
+    "Evidence snapshot generation",
+    "Successful localhost HTTP response",
+    "Imagery loaded in browser",
+    "Unavailable-city state",
+    "Epoch ordering",
+    "Keyboard swipe control",
+    "Pair-specific note persistence after reload",
+    "Status JSON download",
+    "Unapproved analytical export disabled",
+    "Current browser viewport visual inspection"
+  ],
+  "limitations": [
+    "Browser notes do not constitute analytical approval",
+    "No server-backed authentication, reviewer roles or immutable approval audit",
+    "No public deployment",
+    "No desktop breakpoint, accessibility or concurrency/performance acceptance testing",
+    "Provisional predictions and exports are available; independent accuracy and true city growth are unestablished"
+  ],
+  "artifacts": [
+    "phase_06/dist/index.html",
+    "phase_06/serve_dashboard.py",
+    "phase_06/build_dashboard.py",
+    "phase_06/Phase_06_Dashboard_Guide.html",
+    "phase_06/dashboard-preview.jpg"
+  ],
+  "demo": {
+    "complete": true,
+    "classified_epochs": 5,
+    "comparisons": 5,
+    "model_count": 1,
+    "independent_validation": false,
+    "scope": "demo/scope.json"
+  },
+  "scientific_remaining": [],
+  "note": "Working demonstration completed using proxy labels. Independent scientific acceptance is not established."
+}

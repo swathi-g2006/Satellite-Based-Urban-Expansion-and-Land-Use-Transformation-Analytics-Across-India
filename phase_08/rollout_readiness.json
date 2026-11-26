@@ -1,0 +1,537 @@
+{
+  "scope": "Five-city pilot only; national rollout requires a separate sponsor decision",
+  "mode": "read_only_evidence_inventory",
+  "bengaluru_pilot_evidence_passed": false,
+  "pilot_gate_passed": 0,
+  "pilot_gate_total": 22,
+  "cities": [
+    {
+      "city_id": "bengaluru",
+      "name": "Bengaluru",
+      "wave": 0,
+      "status": "pilot_validation_required",
+      "aoi_hash_matches_registry": true,
+      "aoi_source_hash_matches": true,
+      "metadata_inventory_epochs": "pilot inventory stored separately",
+      "epochs": [
+        {
+          "year": 2010,
+          "composite_available": true,
+          "measured_coverage_pct": 99.94852596806655,
+          "coverage_gate_pass": true,
+          "classification_exists": false,
+          "classification_hash_matches_record": false,
+          "classification_independently_validated": null,
+          "validation_status": "Not assessed by this inventory"
+        },
+        {
+          "year": 2015,
+          "composite_available": true,
+          "measured_coverage_pct": 99.75862965058204,
+          "coverage_gate_pass": true,
+          "classification_exists": false,
+          "classification_hash_matches_record": false,
+          "classification_independently_validated": null,
+          "validation_status": "Not assessed by this inventory"
+        },
+        {
+          "year": 2020,
+          "composite_available": true,
+          "measured_coverage_pct": 90.84862868726447,
+          "coverage_gate_pass": true,
+          "classification_exists": false,
+          "classification_hash_matches_record": false,
+          "classification_independently_validated": null,
+          "validation_status": "Not assessed by this inventory"
+        },
+        {
+          "year": 2025,
+          "composite_available": true,
+          "measured_coverage_pct": 99.69598279926771,
+          "coverage_gate_pass": true,
+          "classification_exists": false,
+          "classification_hash_matches_record": false,
+          "classification_independently_validated": null,
+          "validation_status": "Not assessed by this inventory"
+        },
+        {
+          "year": 2026,
+          "composite_available": true,
+          "measured_coverage_pct": 73.29357030252125,
+          "coverage_gate_pass": false,
+          "classification_exists": false,
+          "classification_hash_matches_record": false,
+          "classification_independently_validated": null,
+          "validation_status": "Not assessed by this inventory"
+        }
+      ],
+      "comparisons": [
+        {
+          "epochs": [
+            2010,
+            2015
+          ],
+          "candidate_change_summary_exists": false
+        },
+        {
+          "epochs": [
+            2015,
+            2020
+          ],
+          "candidate_change_summary_exists": false
+        },
+        {
+          "epochs": [
+            2020,
+            2025
+          ],
+          "candidate_change_summary_exists": false
+        },
+        {
+          "epochs": [
+            2025,
+            2026
+          ],
+          "candidate_change_summary_exists": false
+        },
+        {
+          "epochs": [
+            2010,
+            2026
+          ],
+          "candidate_change_summary_exists": false
+        }
+      ],
+      "deployment_enabled": false,
+      "blockers": [
+        "Independent city/epoch validation and release review required",
+        "Production identity, permissions and operational acceptance not implemented"
+      ]
+    },
+    {
+      "city_id": "delhi",
+      "name": "Delhi",
+      "wave": 1,
+      "status": "waiting_for_validated_bengaluru_pilot",
+      "aoi_hash_matches_registry": true,
+      "aoi_source_hash_matches": true,
+      "metadata_inventory_epochs": 5,
+      "epochs": [
+        {
+          "year": 2010,
+          "composite_available": false,
+          "measured_coverage_pct": null,
+          "coverage_gate_pass": false,
+          "classification_exists": false,
+          "classification_hash_matches_record": false,
+          "classification_independently_validated": null,
+          "validation_status": "Not assessed by this inventory"
+        },
+        {
+          "year": 2015,
+          "composite_available": false,
+          "measured_coverage_pct": null,
+          "coverage_gate_pass": false,
+          "classification_exists": false,
+          "classification_hash_matches_record": false,
+          "classification_independently_validated": null,
+          "validation_status": "Not assessed by this inventory"
+        },
+        {
+          "year": 2020,
+          "composite_available": false,
+          "measured_coverage_pct": null,
+          "coverage_gate_pass": false,
+          "classification_exists": false,
+          "classification_hash_matches_record": false,
+          "classification_independently_validated": null,
+          "validation_status": "Not assessed by this inventory"
+        },
+        {
+          "year": 2025,
+          "composite_available": false,
+          "measured_coverage_pct": null,
+          "coverage_gate_pass": false,
+          "classification_exists": false,
+          "classification_hash_matches_record": false,
+          "classification_independently_validated": null,
+          "validation_status": "Not assessed by this inventory"
+        },
+        {
+          "year": 2026,
+          "composite_available": false,
+          "measured_coverage_pct": null,
+          "coverage_gate_pass": false,
+          "classification_exists": false,
+          "classification_hash_matches_record": false,
+          "classification_independently_validated": null,
+          "validation_status": "Not assessed by this inventory"
+        }
+      ],
+      "comparisons": [
+        {
+          "epochs": [
+            2010,
+            2015
+          ],
+          "candidate_change_summary_exists": false
+        },
+        {
+          "epochs": [
+            2015,
+            2020
+          ],
+          "candidate_change_summary_exists": false
+        },
+        {
+          "epochs": [
+            2020,
+            2025
+          ],
+          "candidate_change_summary_exists": false
+        },
+        {
+          "epochs": [
+            2025,
+            2026
+          ],
+          "candidate_change_summary_exists": false
+        },
+        {
+          "epochs": [
+            2010,
+            2026
+          ],
+          "candidate_change_summary_exists": false
+        }
+      ],
+      "deployment_enabled": false,
+      "blockers": [
+        "Independent city/epoch validation and release review required",
+        "Production identity, permissions and operational acceptance not implemented",
+        "Validated Bengaluru pilot prerequisite unmet"
+      ]
+    },
+    {
+      "city_id": "mumbai",
+      "name": "Mumbai",
+      "wave": 1,
+      "status": "waiting_for_validated_bengaluru_pilot",
+      "aoi_hash_matches_registry": true,
+      "aoi_source_hash_matches": true,
+      "metadata_inventory_epochs": 5,
+      "epochs": [
+        {
+          "year": 2010,
+          "composite_available": false,
+          "measured_coverage_pct": null,
+          "coverage_gate_pass": false,
+          "classification_exists": false,
+          "classification_hash_matches_record": false,
+          "classification_independently_validated": null,
+          "validation_status": "Not assessed by this inventory"
+        },
+        {
+          "year": 2015,
+          "composite_available": false,
+          "measured_coverage_pct": null,
+          "coverage_gate_pass": false,
+          "classification_exists": false,
+          "classification_hash_matches_record": false,
+          "classification_independently_validated": null,
+          "validation_status": "Not assessed by this inventory"
+        },
+        {
+          "year": 2020,
+          "composite_available": false,
+          "measured_coverage_pct": null,
+          "coverage_gate_pass": false,
+          "classification_exists": false,
+          "classification_hash_matches_record": false,
+          "classification_independently_validated": null,
+          "validation_status": "Not assessed by this inventory"
+        },
+        {
+          "year": 2025,
+          "composite_available": false,
+          "measured_coverage_pct": null,
+          "coverage_gate_pass": false,
+          "classification_exists": false,
+          "classification_hash_matches_record": false,
+          "classification_independently_validated": null,
+          "validation_status": "Not assessed by this inventory"
+        },
+        {
+          "year": 2026,
+          "composite_available": false,
+          "measured_coverage_pct": null,
+          "coverage_gate_pass": false,
+          "classification_exists": false,
+          "classification_hash_matches_record": false,
+          "classification_independently_validated": null,
+          "validation_status": "Not assessed by this inventory"
+        }
+      ],
+      "comparisons": [
+        {
+          "epochs": [
+            2010,
+            2015
+          ],
+          "candidate_change_summary_exists": false
+        },
+        {
+          "epochs": [
+            2015,
+            2020
+          ],
+          "candidate_change_summary_exists": false
+        },
+        {
+          "epochs": [
+            2020,
+            2025
+          ],
+          "candidate_change_summary_exists": false
+        },
+        {
+          "epochs": [
+            2025,
+            2026
+          ],
+          "candidate_change_summary_exists": false
+        },
+        {
+          "epochs": [
+            2010,
+            2026
+          ],
+          "candidate_change_summary_exists": false
+        }
+      ],
+      "deployment_enabled": false,
+      "blockers": [
+        "Independent city/epoch validation and release review required",
+        "Production identity, permissions and operational acceptance not implemented",
+        "Validated Bengaluru pilot prerequisite unmet"
+      ]
+    },
+    {
+      "city_id": "hyderabad",
+      "name": "Hyderabad",
+      "wave": 1,
+      "status": "waiting_for_validated_bengaluru_pilot",
+      "aoi_hash_matches_registry": true,
+      "aoi_source_hash_matches": true,
+      "metadata_inventory_epochs": 5,
+      "epochs": [
+        {
+          "year": 2010,
+          "composite_available": false,
+          "measured_coverage_pct": null,
+          "coverage_gate_pass": false,
+          "classification_exists": false,
+          "classification_hash_matches_record": false,
+          "classification_independently_validated": null,
+          "validation_status": "Not assessed by this inventory"
+        },
+        {
+          "year": 2015,
+          "composite_available": false,
+          "measured_coverage_pct": null,
+          "coverage_gate_pass": false,
+          "classification_exists": false,
+          "classification_hash_matches_record": false,
+          "classification_independently_validated": null,
+          "validation_status": "Not assessed by this inventory"
+        },
+        {
+          "year": 2020,
+          "composite_available": false,
+          "measured_coverage_pct": null,
+          "coverage_gate_pass": false,
+          "classification_exists": false,
+          "classification_hash_matches_record": false,
+          "classification_independently_validated": null,
+          "validation_status": "Not assessed by this inventory"
+        },
+        {
+          "year": 2025,
+          "composite_available": false,
+          "measured_coverage_pct": null,
+          "coverage_gate_pass": false,
+          "classification_exists": false,
+          "classification_hash_matches_record": false,
+          "classification_independently_validated": null,
+          "validation_status": "Not assessed by this inventory"
+        },
+        {
+          "year": 2026,
+          "composite_available": false,
+          "measured_coverage_pct": null,
+          "coverage_gate_pass": false,
+          "classification_exists": false,
+          "classification_hash_matches_record": false,
+          "classification_independently_validated": null,
+          "validation_status": "Not assessed by this inventory"
+        }
+      ],
+      "comparisons": [
+        {
+          "epochs": [
+            2010,
+            2015
+          ],
+          "candidate_change_summary_exists": false
+        },
+        {
+          "epochs": [
+            2015,
+            2020
+          ],
+          "candidate_change_summary_exists": false
+        },
+        {
+          "epochs": [
+            2020,
+            2025
+          ],
+          "candidate_change_summary_exists": false
+        },
+        {
+          "epochs": [
+            2025,
+            2026
+          ],
+          "candidate_change_summary_exists": false
+        },
+        {
+          "epochs": [
+            2010,
+            2026
+          ],
+          "candidate_change_summary_exists": false
+        }
+      ],
+      "deployment_enabled": false,
+      "blockers": [
+        "Independent city/epoch validation and release review required",
+        "Production identity, permissions and operational acceptance not implemented",
+        "Validated Bengaluru pilot prerequisite unmet"
+      ]
+    },
+    {
+      "city_id": "pune",
+      "name": "Pune",
+      "wave": 1,
+      "status": "waiting_for_validated_bengaluru_pilot",
+      "aoi_hash_matches_registry": true,
+      "aoi_source_hash_matches": true,
+      "metadata_inventory_epochs": 5,
+      "epochs": [
+        {
+          "year": 2010,
+          "composite_available": false,
+          "measured_coverage_pct": null,
+          "coverage_gate_pass": false,
+          "classification_exists": false,
+          "classification_hash_matches_record": false,
+          "classification_independently_validated": null,
+          "validation_status": "Not assessed by this inventory"
+        },
+        {
+          "year": 2015,
+          "composite_available": false,
+          "measured_coverage_pct": null,
+          "coverage_gate_pass": false,
+          "classification_exists": false,
+          "classification_hash_matches_record": false,
+          "classification_independently_validated": null,
+          "validation_status": "Not assessed by this inventory"
+        },
+        {
+          "year": 2020,
+          "composite_available": false,
+          "measured_coverage_pct": null,
+          "coverage_gate_pass": false,
+          "classification_exists": false,
+          "classification_hash_matches_record": false,
+          "classification_independently_validated": null,
+          "validation_status": "Not assessed by this inventory"
+        },
+        {
+          "year": 2025,
+          "composite_available": false,
+          "measured_coverage_pct": null,
+          "coverage_gate_pass": false,
+          "classification_exists": false,
+          "classification_hash_matches_record": false,
+          "classification_independently_validated": null,
+          "validation_status": "Not assessed by this inventory"
+        },
+        {
+          "year": 2026,
+          "composite_available": false,
+          "measured_coverage_pct": null,
+          "coverage_gate_pass": false,
+          "classification_exists": false,
+          "classification_hash_matches_record": false,
+          "classification_independently_validated": null,
+          "validation_status": "Not assessed by this inventory"
+        }
+      ],
+      "comparisons": [
+        {
+          "epochs": [
+            2010,
+            2015
+          ],
+          "candidate_change_summary_exists": false
+        },
+        {
+          "epochs": [
+            2015,
+            2020
+          ],
+          "candidate_change_summary_exists": false
+        },
+        {
+          "epochs": [
+            2020,
+            2025
+          ],
+          "candidate_change_summary_exists": false
+        },
+        {
+          "epochs": [
+            2025,
+            2026
+          ],
+          "candidate_change_summary_exists": false
+        },
+        {
+          "epochs": [
+            2010,
+            2026
+          ],
+          "candidate_change_summary_exists": false
+        }
+      ],
+      "deployment_enabled": false,
+      "blockers": [
+        "Independent city/epoch validation and release review required",
+        "Production identity, permissions and operational acceptance not implemented",
+        "Validated Bengaluru pilot prerequisite unmet"
+      ]
+    }
+  ],
+  "deployment_authorized": false,
+  "automatic_processing_started": false,
+  "paid_requests_made": false,
+  "note": "Coverage metadata and output existence do not establish scientific acceptance. Expansion readiness cannot be inherited from another city.",
+  "dashboard_health": {
+    "reachable": true,
+    "http_status": 200,
+    "scope": "One HTTP health observation; not availability or load-test acceptance"
+  }
+}

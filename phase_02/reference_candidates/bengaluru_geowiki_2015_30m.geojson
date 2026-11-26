@@ -1,0 +1,3314 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.49931901539559,
+              13.125797528859948
+            ],
+            [
+              77.49959553775112,
+              13.125794842269606
+            ],
+            [
+              77.49959827907563,
+              13.126065861458065
+            ],
+            [
+              77.49932175641759,
+              13.126068548105795
+            ],
+            [
+              77.49931901539559,
+              13.125797528859948
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r658-c727",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 658,
+        "grid_col": 727,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.00011100000010327332,
+        "dominant_cover_fraction": 0.00011100000010327332,
+        "source_cluster_ids": [
+          "999248"
+        ],
+        "source_class_names": [
+          "tree"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.49959553775112,
+              13.125794842269606
+            ],
+            [
+              77.49987206004502,
+              13.125792155382763
+            ],
+            [
+              77.49987480167201,
+              13.126063174513826
+            ],
+            [
+              77.49959827907563,
+              13.126065861458065
+            ],
+            [
+              77.49959553775112,
+              13.125794842269606
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r658-c728",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 658,
+        "grid_col": 728,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.3330445200005075,
+        "dominant_cover_fraction": 0.22215552000071426,
+        "source_cluster_ids": [
+          "999248"
+        ],
+        "source_class_names": [
+          "tree",
+          "urban/built-up"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.49987206004502,
+              13.125792155382763
+            ],
+            [
+              77.5001485822773,
+              13.125789468199422
+            ],
+            [
+              77.50015132420678,
+              13.126060487273087
+            ],
+            [
+              77.49987480167201,
+              13.126063174513826
+            ],
+            [
+              77.49987206004502,
+              13.125792155382763
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r658-c729",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 658,
+        "grid_col": 729,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.3332556022211152,
+        "dominant_cover_fraction": 0.33325559111000363,
+        "source_cluster_ids": [
+          "999248"
+        ],
+        "source_class_names": [
+          "tree",
+          "urban/built-up"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.5001485822773,
+              13.125789468199422
+            ],
+            [
+              77.50042510444796,
+              13.12578678071958
+            ],
+            [
+              77.50042784667994,
+              13.126057799735838
+            ],
+            [
+              77.50015132420678,
+              13.126060487273087
+            ],
+            [
+              77.5001485822773,
+              13.125789468199422
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r658-c730",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 658,
+        "grid_col": 730,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.3334444600013964,
+        "dominant_cover_fraction": 0.22214444444463072,
+        "source_cluster_ids": [
+          "999248"
+        ],
+        "source_class_names": [
+          "crops",
+          "tree",
+          "urban/built-up"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.50042510444796,
+              13.12578678071958
+            ],
+            [
+              77.50070162655697,
+              13.125784092943233
+            ],
+            [
+              77.50070436909145,
+              13.126055111902083
+            ],
+            [
+              77.50042784667994,
+              13.126057799735838
+            ],
+            [
+              77.50042510444796,
+              13.12578678071958
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r658-c731",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 658,
+        "grid_col": 731,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.11114441777677407,
+        "dominant_cover_fraction": 0.11114441777677407,
+        "source_cluster_ids": [
+          "999248"
+        ],
+        "source_class_names": [
+          "crops"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.49931627443519,
+              13.125526509607846
+            ],
+            [
+              77.49959279648822,
+              13.125523823074891
+            ],
+            [
+              77.49959553775112,
+              13.125794842269606
+            ],
+            [
+              77.49931901539559,
+              13.125797528859948
+            ],
+            [
+              77.49931627443519,
+              13.125526509607846
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r659-c727",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 659,
+        "grid_col": 727,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.00016673777793250978,
+        "dominant_cover_fraction": 0.00016673777793250978,
+        "source_cluster_ids": [
+          "999248"
+        ],
+        "source_class_names": [
+          "tree"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.49959279648822,
+              13.125523823074891
+            ],
+            [
+              77.49986931847964,
+              13.12552113624544
+            ],
+            [
+              77.49987206004502,
+              13.125792155382763
+            ],
+            [
+              77.49959553775112,
+              13.125794842269606
+            ],
+            [
+              77.49959279648822,
+              13.125523823074891
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r659-c728",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 659,
+        "grid_col": 728,
+        "proposed_class_code": 6,
+        "reference_coverage_fraction": 0.9999221755531554,
+        "dominant_cover_fraction": 0.6665555444430478,
+        "source_cluster_ids": [
+          "999248"
+        ],
+        "source_class_names": [
+          "bare",
+          "tree",
+          "urban/built-up"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.49986931847964,
+              13.12552113624544
+            ],
+            [
+              77.50014584040944,
+              13.125518449119497
+            ],
+            [
+              77.5001485822773,
+              13.125789468199422
+            ],
+            [
+              77.49987206004502,
+              13.125792155382763
+            ],
+            [
+              77.49986931847964,
+              13.12552113624544
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r659-c729",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 659,
+        "grid_col": 729,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.9999221866694391,
+        "dominant_cover_fraction": 0.5554000111127768,
+        "source_cluster_ids": [
+          "999248"
+        ],
+        "source_class_names": [
+          "bare",
+          "tree",
+          "urban/built-up"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.50014584040944,
+              13.125518449119497
+            ],
+            [
+              77.5004223622776,
+              13.125515761697057
+            ],
+            [
+              77.50042510444796,
+              13.12578678071958
+            ],
+            [
+              77.5001485822773,
+              13.125789468199422
+            ],
+            [
+              77.50014584040944,
+              13.125518449119497
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r659-c730",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 659,
+        "grid_col": 730,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.9999110788859611,
+        "dominant_cover_fraction": 0.444522205554076,
+        "source_cluster_ids": [
+          "999248"
+        ],
+        "source_class_names": [
+          "bare",
+          "crops",
+          "tree",
+          "urban/built-up"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.5004223622776,
+              13.125515761697057
+            ],
+            [
+              77.50069888408413,
+              13.125513073978128
+            ],
+            [
+              77.50070162655697,
+              13.125784092943233
+            ],
+            [
+              77.50042510444796,
+              13.12578678071958
+            ],
+            [
+              77.5004223622776,
+              13.125515761697057
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r659-c731",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 659,
+        "grid_col": 731,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.33328893222269795,
+        "dominant_cover_fraction": 0.22208891555569002,
+        "source_cluster_ids": [
+          "999248"
+        ],
+        "source_class_names": [
+          "crops",
+          "urban/built-up"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.4993135335364,
+              13.12525549034949
+            ],
+            [
+              77.49959005528696,
+              13.125252803873918
+            ],
+            [
+              77.49959279648822,
+              13.125523823074891
+            ],
+            [
+              77.49931627443519,
+              13.125526509607846
+            ],
+            [
+              77.4993135335364,
+              13.12525549034949
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r660-c727",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 660,
+        "grid_col": 727,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 1.1151111639555956e-05,
+        "dominant_cover_fraction": 1.1151111639555956e-05,
+        "source_cluster_ids": [
+          "999248"
+        ],
+        "source_class_names": [
+          "tree"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.49959005528696,
+              13.125252803873918
+            ],
+            [
+              77.49986657697589,
+              13.125250117101858
+            ],
+            [
+              77.49986931847964,
+              13.12552113624544
+            ],
+            [
+              77.49959279648822,
+              13.125523823074891
+            ],
+            [
+              77.49959005528696,
+              13.125252803873918
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r660-c728",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 660,
+        "grid_col": 728,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.999866666668094,
+        "dominant_cover_fraction": 0.44439996000047527,
+        "source_cluster_ids": [
+          "999248"
+        ],
+        "source_class_names": [
+          "bare",
+          "crops",
+          "grassland",
+          "tree"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.49986657697589,
+              13.125250117101858
+            ],
+            [
+              77.5001430986032,
+              13.125247430033314
+            ],
+            [
+              77.50014584040944,
+              13.125518449119497
+            ],
+            [
+              77.49986931847964,
+              13.12552113624544
+            ],
+            [
+              77.49986657697589,
+              13.125250117101858
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r660-c729",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 660,
+        "grid_col": 729,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.9998888577750882,
+        "dominant_cover_fraction": 0.4444888777760086,
+        "source_cluster_ids": [
+          "999248"
+        ],
+        "source_class_names": [
+          "bare",
+          "crops",
+          "grassland",
+          "tree",
+          "urban/built-up"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.5001430986032,
+              13.125247430033314
+            ],
+            [
+              77.5004196201689,
+              13.12524474266828
+            ],
+            [
+              77.5004223622776,
+              13.125515761697057
+            ],
+            [
+              77.50014584040944,
+              13.125518449119497
+            ],
+            [
+              77.5001430986032,
+              13.125247430033314
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r660-c730",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 660,
+        "grid_col": 730,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.9998888555580384,
+        "dominant_cover_fraction": 0.44426668333394365,
+        "source_cluster_ids": [
+          "999248"
+        ],
+        "source_class_names": [
+          "bare",
+          "crops",
+          "grassland",
+          "urban/built-up"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.5004196201689,
+              13.12524474266828
+            ],
+            [
+              77.50069614167295,
+              13.125242055006764
+            ],
+            [
+              77.50069888408413,
+              13.125513073978128
+            ],
+            [
+              77.5004223622776,
+              13.125515761697057
+            ],
+            [
+              77.5004196201689,
+              13.12524474266828
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r660-c731",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 660,
+        "grid_col": 731,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.3334889022231436,
+        "dominant_cover_fraction": 0.22223331666719465,
+        "source_cluster_ids": [
+          "999248"
+        ],
+        "source_class_names": [
+          "crops",
+          "urban/built-up"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.4995873141473,
+              13.124981784666689
+            ],
+            [
+              77.49986383553376,
+              13.124979097952021
+            ],
+            [
+              77.49986657697589,
+              13.125250117101858
+            ],
+            [
+              77.49959005528696,
+              13.125252803873918
+            ],
+            [
+              77.4995873141473,
+              13.124981784666689
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r661-c728",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 661,
+        "grid_col": 728,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.9996778488891065,
+        "dominant_cover_fraction": 0.5551889999994001,
+        "source_cluster_ids": [
+          "999248"
+        ],
+        "source_class_names": [
+          "crops",
+          "grassland",
+          "tree"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.49986383553376,
+              13.124979097952021
+            ],
+            [
+              77.5001403568586,
+              13.124976410940874
+            ],
+            [
+              77.5001430986032,
+              13.125247430033314
+            ],
+            [
+              77.49986657697589,
+              13.125250117101858
+            ],
+            [
+              77.49986383553376,
+              13.124979097952021
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r661-c729",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 661,
+        "grid_col": 729,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.9998999622226452,
+        "dominant_cover_fraction": 0.5555333866681975,
+        "source_cluster_ids": [
+          "999248"
+        ],
+        "source_class_names": [
+          "crops",
+          "grassland",
+          "tree"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.5001403568586,
+              13.124976410940874
+            ],
+            [
+              77.50041687812181,
+              13.124973723633245
+            ],
+            [
+              77.5004196201689,
+              13.12524474266828
+            ],
+            [
+              77.5001430986032,
+              13.125247430033314
+            ],
+            [
+              77.5001403568586,
+              13.124976410940874
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r661-c730",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 661,
+        "grid_col": 730,
+        "proposed_class_code": 2,
+        "reference_coverage_fraction": 0.9998999966657985,
+        "dominant_cover_fraction": 0.7776889388898414,
+        "source_cluster_ids": [
+          "999248"
+        ],
+        "source_class_names": [
+          "crops",
+          "tree"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.50041687812181,
+              13.124973723633245
+            ],
+            [
+              77.5006933993234,
+              13.12497103602914
+            ],
+            [
+              77.50069614167295,
+              13.125242055006764
+            ],
+            [
+              77.5004196201689,
+              13.12524474266828
+            ],
+            [
+              77.50041687812181,
+              13.124973723633245
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r661-c731",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 661,
+        "grid_col": 731,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.3336333033333539,
+        "dominant_cover_fraction": 0.3335110811105005,
+        "source_cluster_ids": [
+          "999248"
+        ],
+        "source_class_names": [
+          "crops",
+          "tree"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.49958457306926,
+              13.124710765453196
+            ],
+            [
+              77.49986109415326,
+              13.124708078795923
+            ],
+            [
+              77.49986383553376,
+              13.124979097952021
+            ],
+            [
+              77.4995873141473,
+              13.124981784666689
+            ],
+            [
+              77.49958457306926,
+              13.124710765453196
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r662-c728",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 662,
+        "grid_col": 728,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.00042211111046932637,
+        "dominant_cover_fraction": 0.00025544444494094283,
+        "source_cluster_ids": [
+          "999248"
+        ],
+        "source_class_names": [
+          "grassland",
+          "tree"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.49986109415326,
+              13.124708078795923
+            ],
+            [
+              77.50013761517563,
+              13.124705391842173
+            ],
+            [
+              77.5001403568586,
+              13.124976410940874
+            ],
+            [
+              77.49986383553376,
+              13.124979097952021
+            ],
+            [
+              77.49986109415326,
+              13.124708078795923
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r662-c729",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 662,
+        "grid_col": 729,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.0002000577769300714,
+        "dominant_cover_fraction": 0.0001556666662943446,
+        "source_cluster_ids": [
+          "999248"
+        ],
+        "source_class_names": [
+          "grassland",
+          "tree"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.50013761517563,
+              13.124705391842173
+            ],
+            [
+              77.50041413613637,
+              13.124702704591952
+            ],
+            [
+              77.50041687812181,
+              13.124973723633245
+            ],
+            [
+              77.5001403568586,
+              13.124976410940874
+            ],
+            [
+              77.50013761517563,
+              13.124705391842173
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r662-c730",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 662,
+        "grid_col": 730,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 2.2275556610429452e-05,
+        "dominant_cover_fraction": 2.2275556610429452e-05,
+        "source_cluster_ids": [
+          "999248"
+        ],
+        "source_class_names": [
+          "tree"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.81268782197571,
+              12.812825007169605
+            ],
+            [
+              77.81296392838804,
+              12.812822054792816
+            ],
+            [
+              77.81296693706018,
+              12.813093011295784
+            ],
+            [
+              77.8126908303535,
+              12.813095963737057
+            ],
+            [
+              77.81268782197571,
+              12.812825007169605
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1801-c1873",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1801,
+        "grid_col": 1873,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.00011115555565950666,
+        "dominant_cover_fraction": 0.00011115555565950666,
+        "source_cluster_ids": [
+          "998841"
+        ],
+        "source_class_names": [
+          "crops"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.81296392838804,
+              12.812822054792816
+            ],
+            [
+              77.81324003473136,
+              12.81281910212712
+            ],
+            [
+              77.81324304369788,
+              12.813090058565596
+            ],
+            [
+              77.81296693706018,
+              12.813093011295784
+            ],
+            [
+              77.81296392838804,
+              12.812822054792816
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1801-c1874",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1801,
+        "grid_col": 1874,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.00019994666581823597,
+        "dominant_cover_fraction": 0.0001111111112145914,
+        "source_cluster_ids": [
+          "998841"
+        ],
+        "source_class_names": [
+          "bare",
+          "crops"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.81213260122406,
+              12.812559954353793
+            ],
+            [
+              77.81240870747997,
+              12.812557002619295
+            ],
+            [
+              77.8124117154944,
+              12.812827959257485
+            ],
+            [
+              77.81213560894413,
+              12.812830911056455
+            ],
+            [
+              77.81213260122406,
+              12.812559954353793
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1802-c1871",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1802,
+        "grid_col": 1871,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.6666777388868296,
+        "dominant_cover_fraction": 0.6666777388868296,
+        "source_cluster_ids": [
+          "998841"
+        ],
+        "source_class_names": [
+          "crops"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.81240870747997,
+              12.812557002619295
+            ],
+            [
+              77.81268481366692,
+              12.812554050595896
+            ],
+            [
+              77.81268782197571,
+              12.812825007169605
+            ],
+            [
+              77.8124117154944,
+              12.812827959257485
+            ],
+            [
+              77.81240870747997,
+              12.812557002619295
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1802-c1872",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1802,
+        "grid_col": 1872,
+        "proposed_class_code": 2,
+        "reference_coverage_fraction": 0.9997778077788648,
+        "dominant_cover_fraction": 0.9997778077788648,
+        "source_cluster_ids": [
+          "998841"
+        ],
+        "source_class_names": [
+          "crops"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.81268481366692,
+              12.812554050595896
+            ],
+            [
+              77.81296091978489,
+              12.812551098283588
+            ],
+            [
+              77.81296392838804,
+              12.812822054792816
+            ],
+            [
+              77.81268782197571,
+              12.812825007169605
+            ],
+            [
+              77.81268481366692,
+              12.812554050595896
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1802-c1873",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1802,
+        "grid_col": 1873,
+        "proposed_class_code": 2,
+        "reference_coverage_fraction": 0.9998888400011894,
+        "dominant_cover_fraction": 0.9997999555564037,
+        "source_cluster_ids": [
+          "998841"
+        ],
+        "source_class_names": [
+          "bare",
+          "crops",
+          "tree"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.81296091978489,
+              12.812551098283588
+            ],
+            [
+              77.81323702583386,
+              12.812548145682383
+            ],
+            [
+              77.81324003473136,
+              12.81281910212712
+            ],
+            [
+              77.81296392838804,
+              12.812822054792816
+            ],
+            [
+              77.81296091978489,
+              12.812551098283588
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1802-c1874",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1802,
+        "grid_col": 1874,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.6665222755564557,
+        "dominant_cover_fraction": 0.22207777777738455,
+        "source_cluster_ids": [
+          "998841"
+        ],
+        "source_class_names": [
+          "bare",
+          "crops",
+          "fallow/shifting cultivation",
+          "tree"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.81212959357295,
+              12.81228899764487
+            ],
+            [
+              77.81240569953452,
+              12.812286045974844
+            ],
+            [
+              77.81240870747997,
+              12.812557002619295
+            ],
+            [
+              77.81213260122406,
+              12.812559954353793
+            ],
+            [
+              77.81212959357295,
+              12.81228899764487
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1803-c1871",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1803,
+        "grid_col": 1871,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.666622285558618,
+        "dominant_cover_fraction": 0.666622285558618,
+        "source_cluster_ids": [
+          "998841"
+        ],
+        "source_class_names": [
+          "crops"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.81240569953452,
+              12.812286045974844
+            ],
+            [
+              77.81268180542712,
+              12.812283094015918
+            ],
+            [
+              77.81268481366692,
+              12.812554050595896
+            ],
+            [
+              77.81240870747997,
+              12.812557002619295
+            ],
+            [
+              77.81240569953452,
+              12.812286045974844
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1803-c1872",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1803,
+        "grid_col": 1872,
+        "proposed_class_code": 2,
+        "reference_coverage_fraction": 0.9998777322215912,
+        "dominant_cover_fraction": 0.9998777322215912,
+        "source_cluster_ids": [
+          "998841"
+        ],
+        "source_class_names": [
+          "crops"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.81268180542712,
+              12.812283094015918
+            ],
+            [
+              77.81295791125072,
+              12.8122801417681
+            ],
+            [
+              77.81296091978489,
+              12.812551098283588
+            ],
+            [
+              77.81268481366692,
+              12.812554050595896
+            ],
+            [
+              77.81268180542712,
+              12.812283094015918
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1803-c1873",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1803,
+        "grid_col": 1873,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.9998888577763805,
+        "dominant_cover_fraction": 0.5555666488868299,
+        "source_cluster_ids": [
+          "998841"
+        ],
+        "source_class_names": [
+          "bare",
+          "crops",
+          "fallow/shifting cultivation"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.81295791125072,
+              12.8122801417681
+            ],
+            [
+              77.81323401700534,
+              12.812277189231386
+            ],
+            [
+              77.81323702583386,
+              12.812548145682383
+            ],
+            [
+              77.81296091978489,
+              12.812551098283588
+            ],
+            [
+              77.81295791125072,
+              12.8122801417681
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1803-c1874",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1803,
+        "grid_col": 1874,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.6667222355543145,
+        "dominant_cover_fraction": 1.1106667194252627e-05,
+        "source_cluster_ids": [
+          "998841"
+        ],
+        "source_class_names": [
+          "bare",
+          "fallow/shifting cultivation"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.81212658599082,
+              12.812018040929685
+            ],
+            [
+              77.81240269165804,
+              12.812015089324131
+            ],
+            [
+              77.81240569953452,
+              12.812286045974844
+            ],
+            [
+              77.81212959357295,
+              12.81228899764487
+            ],
+            [
+              77.81212658599082,
+              12.812018040929685
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1804-c1871",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1804,
+        "grid_col": 1871,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.6664112166674636,
+        "dominant_cover_fraction": 0.6664112166674636,
+        "source_cluster_ids": [
+          "998841"
+        ],
+        "source_class_names": [
+          "crops"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.81240269165804,
+              12.812015089324131
+            ],
+            [
+              77.81267879725628,
+              12.812012137429683
+            ],
+            [
+              77.81268180542712,
+              12.812283094015918
+            ],
+            [
+              77.81240569953452,
+              12.812286045974844
+            ],
+            [
+              77.81240269165804,
+              12.812015089324131
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1804-c1872",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1804,
+        "grid_col": 1872,
+        "proposed_class_code": 2,
+        "reference_coverage_fraction": 0.9998777277745605,
+        "dominant_cover_fraction": 0.8889554322202148,
+        "source_cluster_ids": [
+          "998841"
+        ],
+        "source_class_names": [
+          "crops",
+          "tree"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.81267879725628,
+              12.812012137429683
+            ],
+            [
+              77.81295490278555,
+              12.81200918524635
+            ],
+            [
+              77.81295791125072,
+              12.8122801417681
+            ],
+            [
+              77.81268180542712,
+              12.812283094015918
+            ],
+            [
+              77.81267879725628,
+              12.812012137429683
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1804-c1873",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1804,
+        "grid_col": 1873,
+        "proposed_class_code": 3,
+        "reference_coverage_fraction": 0.999866628889023,
+        "dominant_cover_fraction": 0.7775777044439984,
+        "source_cluster_ids": [
+          "998841"
+        ],
+        "source_class_names": [
+          "crops",
+          "fallow/shifting cultivation",
+          "shrub",
+          "tree"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.81295490278555,
+              12.81200918524635
+            ],
+            [
+              77.81323100824581,
+              12.812006232774124
+            ],
+            [
+              77.81323401700534,
+              12.812277189231386
+            ],
+            [
+              77.81295791125072,
+              12.8122801417681
+            ],
+            [
+              77.81295490278555,
+              12.81200918524635
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1804-c1874",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1804,
+        "grid_col": 1874,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.6669666488902021,
+        "dominant_cover_fraction": 0.33361111111266334,
+        "source_cluster_ids": [
+          "998841"
+        ],
+        "source_class_names": [
+          "crops",
+          "fallow/shifting cultivation",
+          "shrub",
+          "tree"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.81212357847765,
+              12.811747084208239
+            ],
+            [
+              77.81239968385054,
+              12.811744132667155
+            ],
+            [
+              77.81240269165804,
+              12.812015089324131
+            ],
+            [
+              77.81212658599082,
+              12.812018040929685
+            ],
+            [
+              77.81212357847765,
+              12.811747084208239
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1805-c1871",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1805,
+        "grid_col": 1871,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.22239986999938965,
+        "dominant_cover_fraction": 0.22239986999938965,
+        "source_cluster_ids": [
+          "998841"
+        ],
+        "source_class_names": [
+          "crops"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.81239968385054,
+              12.811744132667155
+            ],
+            [
+              77.81267578915444,
+              12.811741180837188
+            ],
+            [
+              77.81267879725628,
+              12.812012137429683
+            ],
+            [
+              77.81240269165804,
+              12.812015089324131
+            ],
+            [
+              77.81239968385054,
+              12.811744132667155
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1805-c1872",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1805,
+        "grid_col": 1872,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.3336111677780353,
+        "dominant_cover_fraction": 0.11146679666673891,
+        "source_cluster_ids": [
+          "998841"
+        ],
+        "source_class_names": [
+          "bare",
+          "crops",
+          "tree"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.81267578915444,
+              12.811741180837188
+            ],
+            [
+              77.81295189438936,
+              12.811738228718337
+            ],
+            [
+              77.81295490278555,
+              12.81200918524635
+            ],
+            [
+              77.81267879725628,
+              12.812012137429683
+            ],
+            [
+              77.81267578915444,
+              12.811741180837188
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1805-c1873",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1805,
+        "grid_col": 1873,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.33337785111192964,
+        "dominant_cover_fraction": 0.33337785111192964,
+        "source_cluster_ids": [
+          "998841"
+        ],
+        "source_class_names": [
+          "shrub",
+          "tree"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.81295189438936,
+              12.811738228718337
+            ],
+            [
+              77.8132279995553,
+              12.811735276310605
+            ],
+            [
+              77.81323100824581,
+              12.812006232774124
+            ],
+            [
+              77.81295490278555,
+              12.81200918524635
+            ],
+            [
+              77.81295189438936,
+              12.811738228718337
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1805-c1874",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1805,
+        "grid_col": 1874,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.2223111111114526,
+        "dominant_cover_fraction": 0.11125555555465527,
+        "source_cluster_ids": [
+          "998841"
+        ],
+        "source_class_names": [
+          "crops",
+          "shrub",
+          "tree"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.49951365628066,
+              12.81327674102086
+            ],
+            [
+              77.49978983363755,
+              12.813274117047046
+            ],
+            [
+              77.49979250766619,
+              12.813545142682642
+            ],
+            [
+              77.49951633001461,
+              12.81354776671378
+            ],
+            [
+              77.49951365628066,
+              12.81327674102086
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1811-c739",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1811,
+        "grid_col": 739,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 1.1131110345704688e-05,
+        "dominant_cover_fraction": 1.1111110345356995e-05,
+        "source_cluster_ids": [
+          "998663"
+        ],
+        "source_class_names": [
+          "grassland",
+          "tree"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.49978983363755,
+              12.813274117047046
+            ],
+            [
+              77.50006601093311,
+              12.813271492784027
+            ],
+            [
+              77.50006868525644,
+              12.813542518362292
+            ],
+            [
+              77.49979250766619,
+              12.813545142682642
+            ],
+            [
+              77.49978983363755,
+              12.813274117047046
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1811-c740",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1811,
+        "grid_col": 740,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.00016669666552851699,
+        "dominant_cover_fraction": 0.00016669666552851699,
+        "source_cluster_ids": [
+          "998663"
+        ],
+        "source_class_names": [
+          "grassland"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.50006601093311,
+              12.813271492784027
+            ],
+            [
+              77.50034218816735,
+              12.813268868231804
+            ],
+            [
+              77.50034486278534,
+              12.813539893752731
+            ],
+            [
+              77.50006868525644,
+              12.813542518362292
+            ],
+            [
+              77.50006601093311,
+              12.813271492784027
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1811-c741",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1811,
+        "grid_col": 741,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 9.995000086875322e-05,
+        "dominant_cover_fraction": 9.995000086875322e-05,
+        "source_cluster_ids": [
+          "998663"
+        ],
+        "source_class_names": [
+          "grassland"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.4989586282996,
+              12.813010962287207
+            ],
+            [
+              77.49923480548446,
+              12.813008338949116
+            ],
+            [
+              77.49923747886243,
+              12.81327936470547
+            ],
+            [
+              77.4989613013829,
+              12.813281988100874
+            ],
+            [
+              77.4989586282996,
+              12.813010962287207
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1812-c737",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1812,
+        "grid_col": 737,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.0002332722216637029,
+        "dominant_cover_fraction": 0,
+        "source_cluster_ids": [
+          "998663"
+        ],
+        "source_class_names": [
+          "fallow/shifting cultivation"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.49923480548446,
+              12.813008338949116
+            ],
+            [
+              77.49951098260802,
+              12.813005715321825
+            ],
+            [
+              77.49951365628066,
+              12.81327674102086
+            ],
+            [
+              77.49923747886243,
+              12.81327936470547
+            ],
+            [
+              77.49923480548446,
+              12.813008338949116
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1812-c738",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1812,
+        "grid_col": 738,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.9996667100009831,
+        "dominant_cover_fraction": 0,
+        "source_cluster_ids": [
+          "998663"
+        ],
+        "source_class_names": [
+          "fallow/shifting cultivation"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.49951098260802,
+              12.813005715321825
+            ],
+            [
+              77.49978715967025,
+              12.813003091405335
+            ],
+            [
+              77.49978983363755,
+              12.813274117047046
+            ],
+            [
+              77.49951365628066,
+              12.81327674102086
+            ],
+            [
+              77.49951098260802,
+              12.813005715321825
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1812-c739",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1812,
+        "grid_col": 739,
+        "proposed_class_code": 3,
+        "reference_coverage_fraction": 0.9998555533329394,
+        "dominant_cover_fraction": 0.6666333333330436,
+        "source_cluster_ids": [
+          "998663"
+        ],
+        "source_class_names": [
+          "fallow/shifting cultivation",
+          "grassland",
+          "tree",
+          "urban/built-up"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.49978715967025,
+              12.813003091405335
+            ],
+            [
+              77.50006333667113,
+              12.813000467199647
+            ],
+            [
+              77.50006601093311,
+              12.813271492784027
+            ],
+            [
+              77.49978983363755,
+              12.813274117047046
+            ],
+            [
+              77.49978715967025,
+              12.813003091405335
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1812-c740",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1812,
+        "grid_col": 740,
+        "proposed_class_code": 1,
+        "reference_coverage_fraction": 0.9999110744466895,
+        "dominant_cover_fraction": 0.6666000000007141,
+        "source_cluster_ids": [
+          "998663"
+        ],
+        "source_class_names": [
+          "grassland",
+          "tree",
+          "urban/built-up"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.50006333667113,
+              12.813000467199647
+            ],
+            [
+              77.5003395136107,
+              12.81299784270476
+            ],
+            [
+              77.50034218816735,
+              12.813268868231804
+            ],
+            [
+              77.50006601093311,
+              12.813271492784027
+            ],
+            [
+              77.50006333667113,
+              12.813000467199647
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1812-c741",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1812,
+        "grid_col": 741,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.33322227221953227,
+        "dominant_cover_fraction": 0.22203338333212308,
+        "source_cluster_ids": [
+          "998663"
+        ],
+        "source_class_names": [
+          "grassland",
+          "tree"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.49895595527762,
+              12.812739936467421
+            ],
+            [
+              77.49923213216783,
+              12.812737313186638
+            ],
+            [
+              77.49923480548446,
+              12.813008338949116
+            ],
+            [
+              77.4989586282996,
+              12.813010962287207
+            ],
+            [
+              77.49895595527762,
+              12.812739936467421
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1813-c737",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1813,
+        "grid_col": 737,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 4.450555637277559e-05,
+        "dominant_cover_fraction": 0,
+        "source_cluster_ids": [
+          "998663"
+        ],
+        "source_class_names": [
+          "fallow/shifting cultivation"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.49923213216783,
+              12.812737313186638
+            ],
+            [
+              77.49950830899671,
+              12.812734689616667
+            ],
+            [
+              77.49951098260802,
+              12.813005715321825
+            ],
+            [
+              77.49923480548446,
+              12.813008338949116
+            ],
+            [
+              77.49923213216783,
+              12.812737313186638
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1813-c738",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1813,
+        "grid_col": 738,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.9999110855552136,
+        "dominant_cover_fraction": 0.1111111111111111,
+        "source_cluster_ids": [
+          "998663"
+        ],
+        "source_class_names": [
+          "fallow/shifting cultivation",
+          "tree"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.49950830899671,
+              12.812734689616667
+            ],
+            [
+              77.49978448576427,
+              12.812732065757503
+            ],
+            [
+              77.49978715967025,
+              12.813003091405335
+            ],
+            [
+              77.49951098260802,
+              12.813005715321825
+            ],
+            [
+              77.49950830899671,
+              12.812734689616667
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1813-c739",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1813,
+        "grid_col": 739,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.9998777511104809,
+        "dominant_cover_fraction": 0.44444444444573794,
+        "source_cluster_ids": [
+          "998663"
+        ],
+        "source_class_names": [
+          "fallow/shifting cultivation",
+          "grassland",
+          "tree",
+          "urban/built-up"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.49978448576427,
+              12.812732065757503
+            ],
+            [
+              77.5000606624705,
+              12.812729441609145
+            ],
+            [
+              77.50006333667113,
+              12.813000467199647
+            ],
+            [
+              77.49978715967025,
+              12.813003091405335
+            ],
+            [
+              77.49978448576427,
+              12.812732065757503
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1813-c740",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1813,
+        "grid_col": 740,
+        "proposed_class_code": 3,
+        "reference_coverage_fraction": 0.9999221888877821,
+        "dominant_cover_fraction": 0.7776444511099525,
+        "source_cluster_ids": [
+          "998663"
+        ],
+        "source_class_names": [
+          "grassland",
+          "tree",
+          "urban/built-up"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.5000606624705,
+              12.812729441609145
+            ],
+            [
+              77.50033683911539,
+              12.812726817171598
+            ],
+            [
+              77.5003395136107,
+              12.81299784270476
+            ],
+            [
+              77.50006333667113,
+              12.813000467199647
+            ],
+            [
+              77.5000606624705,
+              12.812729441609145
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1813-c741",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1813,
+        "grid_col": 741,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.33341113555795554,
+        "dominant_cover_fraction": 0.33335554889123753,
+        "source_cluster_ids": [
+          "998663"
+        ],
+        "source_class_names": [
+          "grassland",
+          "tree",
+          "urban/built-up"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.4992294589125,
+              12.812466287418047
+            ],
+            [
+              77.49950563544672,
+              12.812463663905392
+            ],
+            [
+              77.49950830899671,
+              12.812734689616667
+            ],
+            [
+              77.49923213216783,
+              12.812737313186638
+            ],
+            [
+              77.4992294589125,
+              12.812466287418047
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1814-c738",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1814,
+        "grid_col": 738,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.9997445166674641,
+        "dominant_cover_fraction": 0,
+        "source_cluster_ids": [
+          "998663"
+        ],
+        "source_class_names": [
+          "fallow/shifting cultivation"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.49950563544672,
+              12.812463663905392
+            ],
+            [
+              77.49978181191962,
+              12.812461040103551
+            ],
+            [
+              77.49978448576427,
+              12.812732065757503
+            ],
+            [
+              77.49950830899671,
+              12.812734689616667
+            ],
+            [
+              77.49950563544672,
+              12.812463663905392
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1814-c739",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1814,
+        "grid_col": 739,
+        "proposed_class_code": 3,
+        "reference_coverage_fraction": 0.9999221744446298,
+        "dominant_cover_fraction": 0.8885111444433168,
+        "source_cluster_ids": [
+          "998663"
+        ],
+        "source_class_names": [
+          "fallow/shifting cultivation",
+          "grassland",
+          "tree",
+          "urban/built-up"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.49978181191962,
+              12.812461040103551
+            ],
+            [
+              77.50005798833119,
+              12.812458416012525
+            ],
+            [
+              77.5000606624705,
+              12.812729441609145
+            ],
+            [
+              77.49978448576427,
+              12.812732065757503
+            ],
+            [
+              77.49978181191962,
+              12.812461040103551
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1814-c740",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1814,
+        "grid_col": 740,
+        "proposed_class_code": 3,
+        "reference_coverage_fraction": 0.999922173334812,
+        "dominant_cover_fraction": 0.6668221422244361,
+        "source_cluster_ids": [
+          "998663"
+        ],
+        "source_class_names": [
+          "grassland",
+          "tree",
+          "urban/built-up"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.50005798833119,
+              12.812458416012525
+            ],
+            [
+              77.50033416468143,
+              12.812455791632313
+            ],
+            [
+              77.50033683911539,
+              12.812726817171598
+            ],
+            [
+              77.5000606624705,
+              12.812729441609145
+            ],
+            [
+              77.50005798833119,
+              12.812458416012525
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1814-c741",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1814,
+        "grid_col": 741,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.33363334888632323,
+        "dominant_cover_fraction": 0.3334556022202667,
+        "source_cluster_ids": [
+          "998663"
+        ],
+        "source_class_names": [
+          "tree",
+          "urban/built-up"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.49922678571849,
+              12.812195261643335
+            ],
+            [
+              77.49950296195806,
+              12.812192638188
+            ],
+            [
+              77.49950563544672,
+              12.812463663905392
+            ],
+            [
+              77.4992294589125,
+              12.812466287418047
+            ],
+            [
+              77.49922678571849,
+              12.812195261643335
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1815-c738",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1815,
+        "grid_col": 738,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.3335776877777463,
+        "dominant_cover_fraction": 0,
+        "source_cluster_ids": [
+          "998663"
+        ],
+        "source_class_names": [
+          "fallow/shifting cultivation"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.49950296195806,
+              12.812192638188
+            ],
+            [
+              77.49977913813632,
+              12.812190014443482
+            ],
+            [
+              77.49978181191962,
+              12.812461040103551
+            ],
+            [
+              77.49950563544672,
+              12.812463663905392
+            ],
+            [
+              77.49950296195806,
+              12.812192638188
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1815-c739",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1815,
+        "grid_col": 739,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.33348894555518316,
+        "dominant_cover_fraction": 0.22233330000010315,
+        "source_cluster_ids": [
+          "998663"
+        ],
+        "source_class_names": [
+          "fallow/shifting cultivation",
+          "grassland",
+          "tree"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.49977913813632,
+              12.812190014443482
+            ],
+            [
+              77.50005531425323,
+              12.812187390409788
+            ],
+            [
+              77.50005798833119,
+              12.812458416012525
+            ],
+            [
+              77.49978181191962,
+              12.812461040103551
+            ],
+            [
+              77.49977913813632,
+              12.812190014443482
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1815-c740",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1815,
+        "grid_col": 740,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.33327785777772667,
+        "dominant_cover_fraction": 0.22234444444507567,
+        "source_cluster_ids": [
+          "998663"
+        ],
+        "source_class_names": [
+          "grassland",
+          "tree"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.50005531425323,
+              12.812187390409788
+            ],
+            [
+              77.50033149030882,
+              12.812184766086911
+            ],
+            [
+              77.50033416468143,
+              12.812455791632313
+            ],
+            [
+              77.50005798833119,
+              12.812458416012525
+            ],
+            [
+              77.50005531425323,
+              12.812187390409788
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "geowiki-2015-r1815-c741",
+        "aoi_id": "bengaluru",
+        "epoch": 2015,
+        "grid_row": 1815,
+        "grid_col": 741,
+        "proposed_class_code": null,
+        "reference_coverage_fraction": 0.11121106444531338,
+        "dominant_cover_fraction": 0.11121106444531338,
+        "source_cluster_ids": [
+          "998663"
+        ],
+        "source_class_names": [
+          "tree"
+        ],
+        "evidence_source": "https://zenodo.org/records/14871660",
+        "evidence_acquisition_date": null,
+        "source_reference_year": 2015,
+        "rights_reference": "CC-BY-4.0; attribution retained in source metadata",
+        "reference_version": "Geo-Wiki 14871660 v1",
+        "review_status": "pending_date_taxonomy_and_sampling_review",
+        "accepted_for_training": false
+      }
+    }
+  ]
+}

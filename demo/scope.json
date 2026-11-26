@@ -1,0 +1,17 @@
+{
+  "status": "working_provisional_demonstration_complete",
+  "city": "Bengaluru",
+  "authorization": "Working demonstration with clearly marked provisional results",
+  "epochs": [
+    2010,
+    2015,
+    2020,
+    2025,
+    2026
+  ],
+  "independent_validation": false,
+  "scientific_release_approved": false,
+  "other_cities": "Unavailable; no predictions generated",
+  "model": "One 2020 proxy-trained RandomForest transferred to five epochs",
+  "reference_labels": "Machine-generated ESA WorldCover agreement; no independent ground truth"
+}

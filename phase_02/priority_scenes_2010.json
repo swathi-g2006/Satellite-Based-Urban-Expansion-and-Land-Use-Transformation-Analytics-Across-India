@@ -1,0 +1,214 @@
+{
+  "status": "metadata_screened_not_pixel_validated",
+  "platform_rule": [
+    "LANDSAT_5"
+  ],
+  "cloud_rule": "scene cloud at most 20 percent",
+  "season": "January through March",
+  "scenes": [
+    {
+      "id": "LT05_L2SP_143051_20100124_20200825_02_T1_SR",
+      "datetime": "2010-01-24T04:55:31.385038Z",
+      "platform": "LANDSAT_5",
+      "cloud_cover_scene_pct": 18,
+      "landsat_collection_category": "T1",
+      "wrs_path": "143",
+      "wrs_row": "051",
+      "bbox": [
+        77.75739967599712,
+        12.088624175018436,
+        79.85936415376662,
+        13.945898502764699
+      ],
+      "assets": {
+        "thumbnail": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100124_20200825_02_T1/LT05_L2SP_143051_20100124_20200825_02_T1_thumb_small.jpeg",
+        "reduced_resolution_browse": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100124_20200825_02_T1/LT05_L2SP_143051_20100124_20200825_02_T1_thumb_large.jpeg",
+        "index": "https://landsatlook.usgs.gov/stac-browser/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100124_20200825_02_T1/LT05_L2SP_143051_20100124_20200825_02_T1",
+        "MTL.json": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100124_20200825_02_T1/LT05_L2SP_143051_20100124_20200825_02_T1_MTL.json",
+        "blue": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100124_20200825_02_T1/LT05_L2SP_143051_20100124_20200825_02_T1_SR_B1.TIF",
+        "green": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100124_20200825_02_T1/LT05_L2SP_143051_20100124_20200825_02_T1_SR_B2.TIF",
+        "red": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100124_20200825_02_T1/LT05_L2SP_143051_20100124_20200825_02_T1_SR_B3.TIF",
+        "nir08": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100124_20200825_02_T1/LT05_L2SP_143051_20100124_20200825_02_T1_SR_B4.TIF",
+        "swir16": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100124_20200825_02_T1/LT05_L2SP_143051_20100124_20200825_02_T1_SR_B5.TIF",
+        "swir22": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100124_20200825_02_T1/LT05_L2SP_143051_20100124_20200825_02_T1_SR_B7.TIF",
+        "atmos_opacity": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100124_20200825_02_T1/LT05_L2SP_143051_20100124_20200825_02_T1_SR_ATMOS_OPACITY.TIF",
+        "cloud_qa": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100124_20200825_02_T1/LT05_L2SP_143051_20100124_20200825_02_T1_SR_CLOUD_QA.TIF",
+        "qa_pixel": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100124_20200825_02_T1/LT05_L2SP_143051_20100124_20200825_02_T1_QA_PIXEL.TIF",
+        "qa_radsat": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100124_20200825_02_T1/LT05_L2SP_143051_20100124_20200825_02_T1_QA_RADSAT.TIF",
+        "ANG.txt": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100124_20200825_02_T1/LT05_L2SP_143051_20100124_20200825_02_T1_ANG.txt",
+        "MTL.txt": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100124_20200825_02_T1/LT05_L2SP_143051_20100124_20200825_02_T1_MTL.txt",
+        "MTL.xml": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100124_20200825_02_T1/LT05_L2SP_143051_20100124_20200825_02_T1_MTL.xml"
+      }
+    },
+    {
+      "id": "LT05_L2SP_144051_20100131_20200825_02_T1_SR",
+      "datetime": "2010-01-31T05:01:44.003069Z",
+      "platform": "LANDSAT_5",
+      "cloud_cover_scene_pct": 1,
+      "landsat_collection_category": "T1",
+      "wrs_path": "144",
+      "wrs_row": "051",
+      "bbox": [
+        76.20755015341818,
+        12.091615657054346,
+        78.30934060715622,
+        13.9476028651016
+      ],
+      "assets": {
+        "thumbnail": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100131_20200825_02_T1/LT05_L2SP_144051_20100131_20200825_02_T1_thumb_small.jpeg",
+        "reduced_resolution_browse": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100131_20200825_02_T1/LT05_L2SP_144051_20100131_20200825_02_T1_thumb_large.jpeg",
+        "index": "https://landsatlook.usgs.gov/stac-browser/collection02/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100131_20200825_02_T1/LT05_L2SP_144051_20100131_20200825_02_T1",
+        "MTL.json": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100131_20200825_02_T1/LT05_L2SP_144051_20100131_20200825_02_T1_MTL.json",
+        "blue": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100131_20200825_02_T1/LT05_L2SP_144051_20100131_20200825_02_T1_SR_B1.TIF",
+        "green": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100131_20200825_02_T1/LT05_L2SP_144051_20100131_20200825_02_T1_SR_B2.TIF",
+        "red": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100131_20200825_02_T1/LT05_L2SP_144051_20100131_20200825_02_T1_SR_B3.TIF",
+        "nir08": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100131_20200825_02_T1/LT05_L2SP_144051_20100131_20200825_02_T1_SR_B4.TIF",
+        "swir16": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100131_20200825_02_T1/LT05_L2SP_144051_20100131_20200825_02_T1_SR_B5.TIF",
+        "swir22": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100131_20200825_02_T1/LT05_L2SP_144051_20100131_20200825_02_T1_SR_B7.TIF",
+        "atmos_opacity": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100131_20200825_02_T1/LT05_L2SP_144051_20100131_20200825_02_T1_SR_ATMOS_OPACITY.TIF",
+        "cloud_qa": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100131_20200825_02_T1/LT05_L2SP_144051_20100131_20200825_02_T1_SR_CLOUD_QA.TIF",
+        "qa_pixel": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100131_20200825_02_T1/LT05_L2SP_144051_20100131_20200825_02_T1_QA_PIXEL.TIF",
+        "qa_radsat": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100131_20200825_02_T1/LT05_L2SP_144051_20100131_20200825_02_T1_QA_RADSAT.TIF",
+        "ANG.txt": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100131_20200825_02_T1/LT05_L2SP_144051_20100131_20200825_02_T1_ANG.txt",
+        "MTL.txt": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100131_20200825_02_T1/LT05_L2SP_144051_20100131_20200825_02_T1_MTL.txt",
+        "MTL.xml": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100131_20200825_02_T1/LT05_L2SP_144051_20100131_20200825_02_T1_MTL.xml"
+      }
+    },
+    {
+      "id": "LT05_L2SP_143051_20100209_20200824_02_T1_SR",
+      "datetime": "2010-02-09T04:55:34.969013Z",
+      "platform": "LANDSAT_5",
+      "cloud_cover_scene_pct": 0,
+      "landsat_collection_category": "T1",
+      "wrs_path": "143",
+      "wrs_row": "051",
+      "bbox": [
+        77.75355605352468,
+        12.088621203749337,
+        79.85853202723457,
+        13.945039496554092
+      ],
+      "assets": {
+        "thumbnail": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100209_20200824_02_T1/LT05_L2SP_143051_20100209_20200824_02_T1_thumb_small.jpeg",
+        "reduced_resolution_browse": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100209_20200824_02_T1/LT05_L2SP_143051_20100209_20200824_02_T1_thumb_large.jpeg",
+        "index": "https://landsatlook.usgs.gov/stac-browser/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100209_20200824_02_T1/LT05_L2SP_143051_20100209_20200824_02_T1",
+        "MTL.json": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100209_20200824_02_T1/LT05_L2SP_143051_20100209_20200824_02_T1_MTL.json",
+        "blue": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100209_20200824_02_T1/LT05_L2SP_143051_20100209_20200824_02_T1_SR_B1.TIF",
+        "green": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100209_20200824_02_T1/LT05_L2SP_143051_20100209_20200824_02_T1_SR_B2.TIF",
+        "red": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100209_20200824_02_T1/LT05_L2SP_143051_20100209_20200824_02_T1_SR_B3.TIF",
+        "nir08": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100209_20200824_02_T1/LT05_L2SP_143051_20100209_20200824_02_T1_SR_B4.TIF",
+        "swir16": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100209_20200824_02_T1/LT05_L2SP_143051_20100209_20200824_02_T1_SR_B5.TIF",
+        "swir22": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100209_20200824_02_T1/LT05_L2SP_143051_20100209_20200824_02_T1_SR_B7.TIF",
+        "atmos_opacity": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100209_20200824_02_T1/LT05_L2SP_143051_20100209_20200824_02_T1_SR_ATMOS_OPACITY.TIF",
+        "cloud_qa": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100209_20200824_02_T1/LT05_L2SP_143051_20100209_20200824_02_T1_SR_CLOUD_QA.TIF",
+        "qa_pixel": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100209_20200824_02_T1/LT05_L2SP_143051_20100209_20200824_02_T1_QA_PIXEL.TIF",
+        "qa_radsat": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100209_20200824_02_T1/LT05_L2SP_143051_20100209_20200824_02_T1_QA_RADSAT.TIF",
+        "ANG.txt": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100209_20200824_02_T1/LT05_L2SP_143051_20100209_20200824_02_T1_ANG.txt",
+        "MTL.txt": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100209_20200824_02_T1/LT05_L2SP_143051_20100209_20200824_02_T1_MTL.txt",
+        "MTL.xml": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100209_20200824_02_T1/LT05_L2SP_143051_20100209_20200824_02_T1_MTL.xml"
+      }
+    },
+    {
+      "id": "LT05_L2SP_144051_20100216_20200824_02_T1_SR",
+      "datetime": "2010-02-16T05:01:46.967088Z",
+      "platform": "LANDSAT_5",
+      "cloud_cover_scene_pct": 0,
+      "landsat_collection_category": "T1",
+      "wrs_path": "144",
+      "wrs_row": "051",
+      "bbox": [
+        76.20695861821758,
+        12.083723345731048,
+        78.312554224327,
+        13.939744513586113
+      ],
+      "assets": {
+        "thumbnail": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100216_20200824_02_T1/LT05_L2SP_144051_20100216_20200824_02_T1_thumb_small.jpeg",
+        "reduced_resolution_browse": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100216_20200824_02_T1/LT05_L2SP_144051_20100216_20200824_02_T1_thumb_large.jpeg",
+        "index": "https://landsatlook.usgs.gov/stac-browser/collection02/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100216_20200824_02_T1/LT05_L2SP_144051_20100216_20200824_02_T1",
+        "MTL.json": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100216_20200824_02_T1/LT05_L2SP_144051_20100216_20200824_02_T1_MTL.json",
+        "blue": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100216_20200824_02_T1/LT05_L2SP_144051_20100216_20200824_02_T1_SR_B1.TIF",
+        "green": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100216_20200824_02_T1/LT05_L2SP_144051_20100216_20200824_02_T1_SR_B2.TIF",
+        "red": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100216_20200824_02_T1/LT05_L2SP_144051_20100216_20200824_02_T1_SR_B3.TIF",
+        "nir08": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100216_20200824_02_T1/LT05_L2SP_144051_20100216_20200824_02_T1_SR_B4.TIF",
+        "swir16": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100216_20200824_02_T1/LT05_L2SP_144051_20100216_20200824_02_T1_SR_B5.TIF",
+        "swir22": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100216_20200824_02_T1/LT05_L2SP_144051_20100216_20200824_02_T1_SR_B7.TIF",
+        "atmos_opacity": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100216_20200824_02_T1/LT05_L2SP_144051_20100216_20200824_02_T1_SR_ATMOS_OPACITY.TIF",
+        "cloud_qa": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100216_20200824_02_T1/LT05_L2SP_144051_20100216_20200824_02_T1_SR_CLOUD_QA.TIF",
+        "qa_pixel": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100216_20200824_02_T1/LT05_L2SP_144051_20100216_20200824_02_T1_QA_PIXEL.TIF",
+        "qa_radsat": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100216_20200824_02_T1/LT05_L2SP_144051_20100216_20200824_02_T1_QA_RADSAT.TIF",
+        "ANG.txt": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100216_20200824_02_T1/LT05_L2SP_144051_20100216_20200824_02_T1_ANG.txt",
+        "MTL.txt": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100216_20200824_02_T1/LT05_L2SP_144051_20100216_20200824_02_T1_MTL.txt",
+        "MTL.xml": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100216_20200824_02_T1/LT05_L2SP_144051_20100216_20200824_02_T1_MTL.xml"
+      }
+    },
+    {
+      "id": "LT05_L2SP_143051_20100225_20200824_02_T1_SR",
+      "datetime": "2010-02-25T04:55:37.436044Z",
+      "platform": "LANDSAT_5",
+      "cloud_cover_scene_pct": 5,
+      "landsat_collection_category": "T1",
+      "wrs_path": "143",
+      "wrs_row": "051",
+      "bbox": [
+        77.74971247690122,
+        12.085909138297225,
+        79.85827427002381,
+        13.942819257364624
+      ],
+      "assets": {
+        "thumbnail": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100225_20200824_02_T1/LT05_L2SP_143051_20100225_20200824_02_T1_thumb_small.jpeg",
+        "reduced_resolution_browse": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100225_20200824_02_T1/LT05_L2SP_143051_20100225_20200824_02_T1_thumb_large.jpeg",
+        "index": "https://landsatlook.usgs.gov/stac-browser/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100225_20200824_02_T1/LT05_L2SP_143051_20100225_20200824_02_T1",
+        "MTL.json": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100225_20200824_02_T1/LT05_L2SP_143051_20100225_20200824_02_T1_MTL.json",
+        "blue": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100225_20200824_02_T1/LT05_L2SP_143051_20100225_20200824_02_T1_SR_B1.TIF",
+        "green": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100225_20200824_02_T1/LT05_L2SP_143051_20100225_20200824_02_T1_SR_B2.TIF",
+        "red": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100225_20200824_02_T1/LT05_L2SP_143051_20100225_20200824_02_T1_SR_B3.TIF",
+        "nir08": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100225_20200824_02_T1/LT05_L2SP_143051_20100225_20200824_02_T1_SR_B4.TIF",
+        "swir16": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100225_20200824_02_T1/LT05_L2SP_143051_20100225_20200824_02_T1_SR_B5.TIF",
+        "swir22": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100225_20200824_02_T1/LT05_L2SP_143051_20100225_20200824_02_T1_SR_B7.TIF",
+        "atmos_opacity": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100225_20200824_02_T1/LT05_L2SP_143051_20100225_20200824_02_T1_SR_ATMOS_OPACITY.TIF",
+        "cloud_qa": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100225_20200824_02_T1/LT05_L2SP_143051_20100225_20200824_02_T1_SR_CLOUD_QA.TIF",
+        "qa_pixel": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100225_20200824_02_T1/LT05_L2SP_143051_20100225_20200824_02_T1_QA_PIXEL.TIF",
+        "qa_radsat": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100225_20200824_02_T1/LT05_L2SP_143051_20100225_20200824_02_T1_QA_RADSAT.TIF",
+        "ANG.txt": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100225_20200824_02_T1/LT05_L2SP_143051_20100225_20200824_02_T1_ANG.txt",
+        "MTL.txt": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100225_20200824_02_T1/LT05_L2SP_143051_20100225_20200824_02_T1_MTL.txt",
+        "MTL.xml": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100225_20200824_02_T1/LT05_L2SP_143051_20100225_20200824_02_T1_MTL.xml"
+      }
+    },
+    {
+      "id": "LT05_L2SP_143051_20100329_20200824_02_T1_SR",
+      "datetime": "2010-03-29T04:55:37.247025Z",
+      "platform": "LANDSAT_5",
+      "cloud_cover_scene_pct": 16,
+      "landsat_collection_category": "T1",
+      "wrs_path": "143",
+      "wrs_row": "051",
+      "bbox": [
+        77.7480293826461,
+        12.089431850711364,
+        79.85770382702411,
+        13.946043676243487
+      ],
+      "assets": {
+        "thumbnail": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100329_20200824_02_T1/LT05_L2SP_143051_20100329_20200824_02_T1_thumb_small.jpeg",
+        "reduced_resolution_browse": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100329_20200824_02_T1/LT05_L2SP_143051_20100329_20200824_02_T1_thumb_large.jpeg",
+        "index": "https://landsatlook.usgs.gov/stac-browser/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100329_20200824_02_T1/LT05_L2SP_143051_20100329_20200824_02_T1",
+        "MTL.json": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100329_20200824_02_T1/LT05_L2SP_143051_20100329_20200824_02_T1_MTL.json",
+        "blue": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100329_20200824_02_T1/LT05_L2SP_143051_20100329_20200824_02_T1_SR_B1.TIF",
+        "green": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100329_20200824_02_T1/LT05_L2SP_143051_20100329_20200824_02_T1_SR_B2.TIF",
+        "red": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100329_20200824_02_T1/LT05_L2SP_143051_20100329_20200824_02_T1_SR_B3.TIF",
+        "nir08": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100329_20200824_02_T1/LT05_L2SP_143051_20100329_20200824_02_T1_SR_B4.TIF",
+        "swir16": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100329_20200824_02_T1/LT05_L2SP_143051_20100329_20200824_02_T1_SR_B5.TIF",
+        "swir22": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100329_20200824_02_T1/LT05_L2SP_143051_20100329_20200824_02_T1_SR_B7.TIF",
+        "atmos_opacity": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100329_20200824_02_T1/LT05_L2SP_143051_20100329_20200824_02_T1_SR_ATMOS_OPACITY.TIF",
+        "cloud_qa": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100329_20200824_02_T1/LT05_L2SP_143051_20100329_20200824_02_T1_SR_CLOUD_QA.TIF",
+        "qa_pixel": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100329_20200824_02_T1/LT05_L2SP_143051_20100329_20200824_02_T1_QA_PIXEL.TIF",
+        "qa_radsat": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100329_20200824_02_T1/LT05_L2SP_143051_20100329_20200824_02_T1_QA_RADSAT.TIF",
+        "ANG.txt": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100329_20200824_02_T1/LT05_L2SP_143051_20100329_20200824_02_T1_ANG.txt",
+        "MTL.txt": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100329_20200824_02_T1/LT05_L2SP_143051_20100329_20200824_02_T1_MTL.txt",
+        "MTL.xml": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/tm/2010/143/051/LT05_L2SP_143051_20100329_20200824_02_T1/LT05_L2SP_143051_20100329_20200824_02_T1_MTL.xml"
+      }
+    }
+  ]
+}

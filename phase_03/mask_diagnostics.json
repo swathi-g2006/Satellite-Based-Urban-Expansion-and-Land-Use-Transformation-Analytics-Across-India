@@ -1,0 +1,358 @@
+[
+  {
+    "year": 2015,
+    "coverage_at_least_three_pct": {
+      "cloud": 94.54622852847311,
+      "saturation": 94.5452090347121,
+      "spectral": 94.54404389898522,
+      "aerosol": 63.373355052018105
+    },
+    "scenes": [
+      {
+        "id": "LC08_L2SP_144051_20150129_20200909_02_T1_SR",
+        "spectral_valid_pixels": 3349990,
+        "aerosol_high_removed_pixels": 3169289,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC08_L2SP_144051_20150113_20200910_02_T1_SR",
+        "spectral_valid_pixels": 4776017,
+        "aerosol_high_removed_pixels": 313376,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC08_L2SP_143051_20150223_20200909_02_T1_SR",
+        "spectral_valid_pixels": 34142,
+        "aerosol_high_removed_pixels": 4149,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC08_L2SP_144051_20150214_20200909_02_T1_SR",
+        "spectral_valid_pixels": 4297728,
+        "aerosol_high_removed_pixels": 910891,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC08_L2SP_143051_20150311_20200909_02_T1_SR",
+        "spectral_valid_pixels": 29719,
+        "aerosol_high_removed_pixels": 3960,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC08_L2SP_144051_20150318_20200909_02_T1_SR",
+        "spectral_valid_pixels": 4651573,
+        "aerosol_high_removed_pixels": 348352,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC08_L2SP_143051_20150327_20200909_02_T1_SR",
+        "spectral_valid_pixels": 38882,
+        "aerosol_high_removed_pixels": 24812,
+        "aerosol_fill_removed_pixels": 0
+      }
+    ]
+  },
+  {
+    "year": 2020,
+    "coverage_at_least_three_pct": {
+      "cloud": 99.97973496075053,
+      "saturation": 99.97963093077492,
+      "spectral": 99.97946448281394,
+      "aerosol": 90.84860788126934
+    },
+    "scenes": [
+      {
+        "id": "LC08_L2SP_143051_20200120_20200823_02_T1_SR",
+        "spectral_valid_pixels": 1441,
+        "aerosol_high_removed_pixels": 253,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC08_L2SP_144051_20200111_20200823_02_T1_SR",
+        "spectral_valid_pixels": 4637749,
+        "aerosol_high_removed_pixels": 684399,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC08_L2SP_144051_20200127_20200823_02_T1_SR",
+        "spectral_valid_pixels": 4800541,
+        "aerosol_high_removed_pixels": 469828,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC08_L2SP_143051_20200205_20200823_02_T1_SR",
+        "spectral_valid_pixels": 36,
+        "aerosol_high_removed_pixels": 35,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC08_L2SP_143051_20200221_20200822_02_T1_SR",
+        "spectral_valid_pixels": 6648,
+        "aerosol_high_removed_pixels": 792,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC08_L2SP_144051_20200212_20200823_02_T1_SR",
+        "spectral_valid_pixels": 3985866,
+        "aerosol_high_removed_pixels": 538014,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC08_L2SP_144051_20200228_20200822_02_T1_SR",
+        "spectral_valid_pixels": 4091257,
+        "aerosol_high_removed_pixels": 3997607,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC08_L2SP_144051_20200315_20200822_02_T1_SR",
+        "spectral_valid_pixels": 4805688,
+        "aerosol_high_removed_pixels": 580079,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC08_L2SP_143051_20200324_20200822_02_T1_SR",
+        "spectral_valid_pixels": 17660,
+        "aerosol_high_removed_pixels": 8138,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC08_L2SP_144051_20200331_20200822_02_T1_SR",
+        "spectral_valid_pixels": 4805697,
+        "aerosol_high_removed_pixels": 431196,
+        "aerosol_fill_removed_pixels": 0
+      }
+    ]
+  },
+  {
+    "year": 2025,
+    "coverage_at_least_three_pct": {
+      "cloud": 99.997794564517,
+      "saturation": 99.997794564517,
+      "spectral": 99.997794564517,
+      "aerosol": 81.91619886120466
+    },
+    "scenes": [
+      {
+        "id": "LC08_L2SP_143051_20250101_20250110_02_T1_SR",
+        "spectral_valid_pixels": 32308,
+        "aerosol_high_removed_pixels": 18742,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC08_L2SP_144051_20250108_20250121_02_T1_SR",
+        "spectral_valid_pixels": 4767760,
+        "aerosol_high_removed_pixels": 1186845,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC09_L2SP_144051_20250116_20250117_02_T1_SR",
+        "spectral_valid_pixels": 4235281,
+        "aerosol_high_removed_pixels": 2600396,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC08_L2SP_144051_20250124_20250130_02_T1_SR",
+        "spectral_valid_pixels": 4775732,
+        "aerosol_high_removed_pixels": 1174812,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC09_L2SP_143051_20250125_20250128_02_T1_SR",
+        "spectral_valid_pixels": 30086,
+        "aerosol_high_removed_pixels": 28600,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC09_L2SP_144051_20250201_20250202_02_T1_SR",
+        "spectral_valid_pixels": 3295253,
+        "aerosol_high_removed_pixels": 2141301,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC08_L2SP_143051_20250202_20250208_02_T1_SR",
+        "spectral_valid_pixels": 96093,
+        "aerosol_high_removed_pixels": 13149,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC09_L2SP_143051_20250210_20250211_02_T1_SR",
+        "spectral_valid_pixels": 31215,
+        "aerosol_high_removed_pixels": 30908,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC08_L2SP_144051_20250209_20250215_02_T1_SR",
+        "spectral_valid_pixels": 4495238,
+        "aerosol_high_removed_pixels": 4207578,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC08_L2SP_143051_20250218_20250226_02_T1_SR",
+        "spectral_valid_pixels": 72950,
+        "aerosol_high_removed_pixels": 17706,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC09_L2SP_144051_20250217_20250219_02_T1_SR",
+        "spectral_valid_pixels": 4804967,
+        "aerosol_high_removed_pixels": 831383,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC09_L2SP_143051_20250226_20250227_02_T1_SR",
+        "spectral_valid_pixels": 48996,
+        "aerosol_high_removed_pixels": 17377,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC08_L2SP_144051_20250225_20250304_02_T1_SR",
+        "spectral_valid_pixels": 4654765,
+        "aerosol_high_removed_pixels": 1212960,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC08_L2SP_143051_20250306_20250312_02_T1_SR",
+        "spectral_valid_pixels": 49911,
+        "aerosol_high_removed_pixels": 49340,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC08_L2SP_144051_20250313_20250325_02_T1_SR",
+        "spectral_valid_pixels": 4598178,
+        "aerosol_high_removed_pixels": 639630,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC09_L2SP_143051_20250314_20250315_02_T1_SR",
+        "spectral_valid_pixels": 60124,
+        "aerosol_high_removed_pixels": 15741,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC09_L2SP_144051_20250321_20250322_02_T1_SR",
+        "spectral_valid_pixels": 3027694,
+        "aerosol_high_removed_pixels": 2006293,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC08_L2SP_144051_20250329_20250401_02_T1_SR",
+        "spectral_valid_pixels": 4805948,
+        "aerosol_high_removed_pixels": 3859262,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC09_L2SP_143051_20250330_20250331_02_T1_SR",
+        "spectral_valid_pixels": 20979,
+        "aerosol_high_removed_pixels": 16093,
+        "aerosol_fill_removed_pixels": 0
+      }
+    ]
+  },
+  {
+    "year": 2026,
+    "coverage_at_least_three_pct": {
+      "cloud": 99.99544348706814,
+      "saturation": 99.99544348706814,
+      "spectral": 99.99544348706814,
+      "aerosol": 73.29238436079926
+    },
+    "scenes": [
+      {
+        "id": "LC08_L2SP_143051_20260104_20260114_02_T1_SR",
+        "spectral_valid_pixels": 21997,
+        "aerosol_high_removed_pixels": 21916,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC09_L2SP_144051_20260119_20260120_02_T1_SR",
+        "spectral_valid_pixels": 4622281,
+        "aerosol_high_removed_pixels": 3058813,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC08_L2SP_143051_20260120_20260129_02_T1_SR",
+        "spectral_valid_pixels": 41547,
+        "aerosol_high_removed_pixels": 19533,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC08_L2SP_144051_20260127_20260205_02_T1_SR",
+        "spectral_valid_pixels": 4628920,
+        "aerosol_high_removed_pixels": 2053401,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC09_L2SP_143051_20260128_20260129_02_T1_SR",
+        "spectral_valid_pixels": 30556,
+        "aerosol_high_removed_pixels": 27992,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC08_L2SP_143051_20260205_20260217_02_T1_SR",
+        "spectral_valid_pixels": 36279,
+        "aerosol_high_removed_pixels": 7527,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC09_L2SP_144051_20260204_20260205_02_T1_SR",
+        "spectral_valid_pixels": 4757007,
+        "aerosol_high_removed_pixels": 514971,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC09_L2SP_143051_20260213_20260214_02_T1_SR",
+        "spectral_valid_pixels": 41529,
+        "aerosol_high_removed_pixels": 7190,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC08_L2SP_144051_20260212_20260220_02_T1_SR",
+        "spectral_valid_pixels": 4768991,
+        "aerosol_high_removed_pixels": 644394,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC09_L2SP_144051_20260220_20260221_02_T1_SR",
+        "spectral_valid_pixels": 4273831,
+        "aerosol_high_removed_pixels": 1086303,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC08_L2SP_144051_20260228_20260307_02_T1_SR",
+        "spectral_valid_pixels": 4771176,
+        "aerosol_high_removed_pixels": 4763265,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC09_L2SP_143051_20260301_20260302_02_T1_SR",
+        "spectral_valid_pixels": 57702,
+        "aerosol_high_removed_pixels": 57656,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC09_L2SP_144051_20260308_20260309_02_T1_SR",
+        "spectral_valid_pixels": 4769860,
+        "aerosol_high_removed_pixels": 4671263,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC08_L2SP_144051_20260316_20260328_02_T1_SR",
+        "spectral_valid_pixels": 4161383,
+        "aerosol_high_removed_pixels": 4133761,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC09_L2SP_144051_20260324_20260326_02_T1_SR",
+        "spectral_valid_pixels": 4798748,
+        "aerosol_high_removed_pixels": 4066340,
+        "aerosol_fill_removed_pixels": 0
+      },
+      {
+        "id": "LC08_L2SP_143051_20260325_20260329_02_T1_SR",
+        "spectral_valid_pixels": 60835,
+        "aerosol_high_removed_pixels": 57338,
+        "aerosol_fill_removed_pixels": 0
+      }
+    ]
+  }
+]

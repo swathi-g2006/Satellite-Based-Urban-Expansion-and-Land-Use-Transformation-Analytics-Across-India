@@ -1,0 +1,154 @@
+{
+  "phase": 3,
+  "status": "candidate_processing_finished_scientific_acceptance_pending",
+  "source": "Sentinel-2 Sen2Cor",
+  "epochs": [
+    {
+      "year": 2025,
+      "coverage_pct": 99.69598279926771,
+      "coverage_gate_pass": true,
+      "provenance_matches_manifest": true,
+      "bands": [
+        {
+          "name": "blue",
+          "valid_count": 4791695,
+          "finite": true,
+          "outside_minus_point1_to_1_fraction": 0.0,
+          "common_systematic_samples": 161543,
+          "median_difference_s2_minus_landsat": 0.016001246869564056,
+          "median_absolute_difference": 0.01660124957561493,
+          "p95_absolute_difference": 0.056623492389917374
+        },
+        {
+          "name": "green",
+          "valid_count": 4791695,
+          "finite": true,
+          "outside_minus_point1_to_1_fraction": 0.0,
+          "common_systematic_samples": 161543,
+          "median_difference_s2_minus_landsat": 0.012214995920658112,
+          "median_absolute_difference": 0.014949999749660492,
+          "p95_absolute_difference": 0.05952485650777817
+        },
+        {
+          "name": "red",
+          "valid_count": 4791695,
+          "finite": true,
+          "outside_minus_point1_to_1_fraction": 0.0,
+          "common_systematic_samples": 161543,
+          "median_difference_s2_minus_landsat": 0.019707508385181427,
+          "median_absolute_difference": 0.024838745594024658,
+          "p95_absolute_difference": 0.08908499777317047
+        },
+        {
+          "name": "nir08",
+          "valid_count": 4791695,
+          "finite": true,
+          "outside_minus_point1_to_1_fraction": 6.260832544642345e-07,
+          "common_systematic_samples": 161543,
+          "median_difference_s2_minus_landsat": 0.025392472743988037,
+          "median_absolute_difference": 0.027109995484352112,
+          "p95_absolute_difference": 0.07351474463939667
+        },
+        {
+          "name": "swir16",
+          "valid_count": 4791695,
+          "finite": true,
+          "outside_minus_point1_to_1_fraction": 1.0434720907737242e-06,
+          "common_systematic_samples": 161543,
+          "median_difference_s2_minus_landsat": 0.047238752245903015,
+          "median_absolute_difference": 0.047633737325668335,
+          "p95_absolute_difference": 0.10404720902442932
+        },
+        {
+          "name": "swir22",
+          "valid_count": 4791695,
+          "finite": true,
+          "outside_minus_point1_to_1_fraction": 2.0869441815474484e-06,
+          "common_systematic_samples": 161543,
+          "median_difference_s2_minus_landsat": 0.04149247705936432,
+          "median_absolute_difference": 0.04189997911453247,
+          "p95_absolute_difference": 0.09382613003253937
+        }
+      ],
+      "aligned_with_landsat": true,
+      "interpretation": "Seasonal composite comparison is diagnostic, not near-simultaneous calibration. Different selected dates, spatial sampling, band responses and atmospheric processing can explain differences. No harmonization fitted; no independent accuracy claim.",
+      "status": "review_required"
+    },
+    {
+      "year": 2026,
+      "coverage_pct": 99.5446399907455,
+      "coverage_gate_pass": true,
+      "provenance_matches_manifest": true,
+      "bands": [
+        {
+          "name": "blue",
+          "valid_count": 4784421,
+          "finite": true,
+          "outside_minus_point1_to_1_fraction": 4.180234139094365e-07,
+          "common_systematic_samples": 144459,
+          "median_difference_s2_minus_landsat": 0.01158999651670456,
+          "median_absolute_difference": 0.013107500970363617,
+          "p95_absolute_difference": 0.05026049539446831
+        },
+        {
+          "name": "green",
+          "valid_count": 4784421,
+          "finite": true,
+          "outside_minus_point1_to_1_fraction": 4.180234139094365e-07,
+          "common_systematic_samples": 144459,
+          "median_difference_s2_minus_landsat": 0.006708741188049316,
+          "median_absolute_difference": 0.012209981679916382,
+          "p95_absolute_difference": 0.05275497958064079
+        },
+        {
+          "name": "red",
+          "valid_count": 4784421,
+          "finite": true,
+          "outside_minus_point1_to_1_fraction": 4.180234139094365e-07,
+          "common_systematic_samples": 144459,
+          "median_difference_s2_minus_landsat": 0.008236236870288849,
+          "median_absolute_difference": 0.01938125491142273,
+          "p95_absolute_difference": 0.07726576179265976
+        },
+        {
+          "name": "nir08",
+          "valid_count": 4784421,
+          "finite": true,
+          "outside_minus_point1_to_1_fraction": 0.0,
+          "common_systematic_samples": 144459,
+          "median_difference_s2_minus_landsat": 0.021637484431266785,
+          "median_absolute_difference": 0.02369000017642975,
+          "p95_absolute_difference": 0.06901498138904572
+        },
+        {
+          "name": "swir16",
+          "valid_count": 4784421,
+          "finite": true,
+          "outside_minus_point1_to_1_fraction": 2.0901170695471824e-07,
+          "common_systematic_samples": 144459,
+          "median_difference_s2_minus_landsat": 0.03185620903968811,
+          "median_absolute_difference": 0.03406752645969391,
+          "p95_absolute_difference": 0.09249136596918106
+        },
+        {
+          "name": "swir22",
+          "valid_count": 4784421,
+          "finite": true,
+          "outside_minus_point1_to_1_fraction": 2.0901170695471825e-06,
+          "common_systematic_samples": 144459,
+          "median_difference_s2_minus_landsat": 0.027167491614818573,
+          "median_absolute_difference": 0.029160015285015106,
+          "p95_absolute_difference": 0.08212372660636902
+        }
+      ],
+      "aligned_with_landsat": true,
+      "interpretation": "Seasonal composite comparison is diagnostic, not near-simultaneous calibration. Different selected dates, spatial sampling, band responses and atmospheric processing can explain differences. No harmonization fitted; no independent accuracy claim.",
+      "status": "review_required"
+    }
+  ],
+  "limitations": [
+    "AOT 0.30 policy is provisional; not a validated equivalence to Landsat aerosol flags",
+    "Seasonal median agreement is diagnostic and does not establish near-simultaneous calibration",
+    "Historical sensor consistency and independent reference readiness remain unresolved"
+  ]
+}

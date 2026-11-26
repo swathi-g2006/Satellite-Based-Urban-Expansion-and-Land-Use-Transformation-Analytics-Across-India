@@ -1,0 +1,24 @@
+[
+  {
+    "year": 2025,
+    "items": 36,
+    "dates": 18,
+    "sensitivity_coverage_pct": {
+      "0.15": 93.54159024798041,
+      "0.3": 99.76414323928954,
+      "0.5": 99.80513104968118
+    },
+    "policy": "Exploratory AOT thresholds, not validated equivalents of Landsat aerosol categories; scale assumption 0.001 requires source metadata verification before acceptance."
+  },
+  {
+    "year": 2026,
+    "items": 44,
+    "dates": 21,
+    "sensitivity_coverage_pct": {
+      "0.15": 22.280411967025827,
+      "0.3": 99.59459518503499,
+      "0.5": 99.79764089143703
+    },
+    "policy": "Exploratory AOT thresholds, not validated equivalents of Landsat aerosol categories; scale assumption 0.001 requires source metadata verification before acceptance."
+  }
+]

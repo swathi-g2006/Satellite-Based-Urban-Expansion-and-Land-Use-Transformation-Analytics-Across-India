@@ -1,0 +1,26 @@
+{
+  "year": 2025,
+  "status": "sen2cor_candidate_pending_validation",
+  "full_selected_season": false,
+  "coverage_pct": 99.69598279926771,
+  "coverage_gate_pass": true,
+  "scene_count": 12,
+  "observations": 6,
+  "observation_dates": [
+    "2025-01-27",
+    "2025-02-06",
+    "2025-02-11",
+    "2025-03-13",
+    "2025-03-15",
+    "2025-03-18"
+  ],
+  "manifest_sha256": "82a40a8f8a868d4a423c4d12ef0bafdf8d365faa6adb0522765b354b65637a54",
+  "method": "Same-date path/row scenes mosaicked by first valid pixel, then per-band seasonal median; minimum three independent dates; nearest grid alignment",
+  "cross_sensor_harmonization": "Not performed; do not use directly in historical change estimates",
+  "independent_validation": "Pending Phase 2 reference readiness",
+  "source": "Sentinel-2 Level-2A Sen2Cor",
+  "aot_threshold": 0.3,
+  "scaling": "(DN-1000)/10000; sample source metadata verified",
+  "resampling": "Nearest neighbor to frozen 30m grid; not area aggregation",
+  "selection": "Quality-selected subset of January-March dates"
+}

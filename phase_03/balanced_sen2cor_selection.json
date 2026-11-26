@@ -1,0 +1,20 @@
+{
+  "2025": {
+    "dates": [
+      "2025-01-12",
+      "2025-02-11",
+      "2025-03-15"
+    ],
+    "three_date_quality_upper_bound_pct": 99.06375102547548,
+    "method": "One acquisition date from each month January, February and March; maximum common quality coverage at SCL 4/5/6 and AOT <= 0.30."
+  },
+  "2026": {
+    "dates": [
+      "2026-01-22",
+      "2026-02-06",
+      "2026-03-10"
+    ],
+    "three_date_quality_upper_bound_pct": 22.27025864140597,
+    "method": "One acquisition date from each month January, February and March; maximum common quality coverage at SCL 4/5/6 and AOT <= 0.30."
+  }
+}

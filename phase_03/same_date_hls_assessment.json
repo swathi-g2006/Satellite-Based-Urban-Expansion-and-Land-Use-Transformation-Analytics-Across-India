@@ -1,0 +1,170 @@
+[
+  {
+    "year": 2025,
+    "combined_quality_coverage_upper_bound_pct": 85.2321751398735,
+    "coverage_gate_possible": false,
+    "date_additions": [
+      {
+        "date": "2025-03-28",
+        "same_date_as_landsat": false,
+        "additional_pixel_observations": 41243
+      },
+      {
+        "date": "2025-03-23",
+        "same_date_as_landsat": false,
+        "additional_pixel_observations": 1
+      },
+      {
+        "date": "2025-03-18",
+        "same_date_as_landsat": false,
+        "additional_pixel_observations": 1093620
+      },
+      {
+        "date": "2025-03-15",
+        "same_date_as_landsat": false,
+        "additional_pixel_observations": 2767758
+      },
+      {
+        "date": "2025-03-13",
+        "same_date_as_landsat": true,
+        "additional_pixel_observations": 85810
+      },
+      {
+        "date": "2025-03-08",
+        "same_date_as_landsat": false,
+        "additional_pixel_observations": 188950
+      },
+      {
+        "date": "2025-03-03",
+        "same_date_as_landsat": false,
+        "additional_pixel_observations": 190177
+      },
+      {
+        "date": "2025-02-26",
+        "same_date_as_landsat": true,
+        "additional_pixel_observations": 2707545
+      },
+      {
+        "date": "2025-02-21",
+        "same_date_as_landsat": false,
+        "additional_pixel_observations": 1324289
+      },
+      {
+        "date": "2025-02-16",
+        "same_date_as_landsat": false,
+        "additional_pixel_observations": 2192127
+      },
+      {
+        "date": "2025-02-11",
+        "same_date_as_landsat": false,
+        "additional_pixel_observations": 3579971
+      },
+      {
+        "date": "2025-02-06",
+        "same_date_as_landsat": false,
+        "additional_pixel_observations": 3631987
+      },
+      {
+        "date": "2025-02-01",
+        "same_date_as_landsat": true,
+        "additional_pixel_observations": 33864
+      },
+      {
+        "date": "2025-01-27",
+        "same_date_as_landsat": false,
+        "additional_pixel_observations": 3321978
+      },
+      {
+        "date": "2025-01-22",
+        "same_date_as_landsat": false,
+        "additional_pixel_observations": 3191440
+      },
+      {
+        "date": "2025-01-17",
+        "same_date_as_landsat": false,
+        "additional_pixel_observations": 7402
+      },
+      {
+        "date": "2025-01-12",
+        "same_date_as_landsat": false,
+        "additional_pixel_observations": 2356520
+      },
+      {
+        "date": "2025-01-07",
+        "same_date_as_landsat": false,
+        "additional_pixel_observations": 632644
+      },
+      {
+        "date": "2025-01-02",
+        "same_date_as_landsat": false,
+        "additional_pixel_observations": 196106
+      }
+    ],
+    "method": "Existing Landsat six-band validity count plus HLS Fmask eligibility only where that date has no valid Landsat pixel; overlapping HLS tiles unioned by date.",
+    "limitation": "Upper bound: HLS reflectance nodata and cross-sensor consistency have not been checked."
+  },
+  {
+    "year": 2026,
+    "combined_quality_coverage_upper_bound_pct": 79.4408472034766,
+    "coverage_gate_possible": false,
+    "date_additions": [
+      {
+        "date": "2026-02-26",
+        "same_date_as_landsat": false,
+        "additional_pixel_observations": 285
+      },
+      {
+        "date": "2026-02-11",
+        "same_date_as_landsat": false,
+        "additional_pixel_observations": 1976577
+      },
+      {
+        "date": "2026-02-06",
+        "same_date_as_landsat": false,
+        "additional_pixel_observations": 3436401
+      },
+      {
+        "date": "2026-02-01",
+        "same_date_as_landsat": false,
+        "additional_pixel_observations": 1363268
+      },
+      {
+        "date": "2026-01-27",
+        "same_date_as_landsat": true,
+        "additional_pixel_observations": 122535
+      },
+      {
+        "date": "2026-01-22",
+        "same_date_as_landsat": false,
+        "additional_pixel_observations": 3241887
+      },
+      {
+        "date": "2026-01-17",
+        "same_date_as_landsat": false,
+        "additional_pixel_observations": 897572
+      },
+      {
+        "date": "2026-01-12",
+        "same_date_as_landsat": false,
+        "additional_pixel_observations": 593
+      },
+      {
+        "date": "2026-01-09",
+        "same_date_as_landsat": false,
+        "additional_pixel_observations": 50719
+      },
+      {
+        "date": "2026-01-07",
+        "same_date_as_landsat": false,
+        "additional_pixel_observations": 1056649
+      },
+      {
+        "date": "2026-01-02",
+        "same_date_as_landsat": false,
+        "additional_pixel_observations": 0
+      }
+    ],
+    "method": "Existing Landsat six-band validity count plus HLS Fmask eligibility only where that date has no valid Landsat pixel; overlapping HLS tiles unioned by date.",
+    "limitation": "Upper bound: HLS reflectance nodata and cross-sensor consistency have not been checked."
+  }
+]

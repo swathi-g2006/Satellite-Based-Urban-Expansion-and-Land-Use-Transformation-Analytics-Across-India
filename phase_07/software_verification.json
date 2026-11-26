@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-26",
+  "scope": "Synthetic software fixtures only; not scientific or production acceptance",
+  "checks": [
+    {
+      "script": "qa/check_release_gates.py",
+      "passed": true,
+      "output": "PASS: matrix consistency, independent reviewer, NaN rejection, gain threshold and failed-gate packaging block.",
+      "error": ""
+    },
+    {
+      "script": "qa/check_release_archive.py",
+      "passed": true,
+      "output": "PASS: valid archive restore, checksum tampering rejection, unsafe path rejection and overwrite prevention.",
+      "error": ""
+    },
+    {
+      "script": "qa/check_change_rasters.py",
+      "passed": true,
+      "output": "PASS: complete raster pipeline; 99 common pixels, 10 gain, 2 loss, nodata preserved; geodesic matrix accounting balanced.",
+      "error": ""
+    }
+  ]
+}

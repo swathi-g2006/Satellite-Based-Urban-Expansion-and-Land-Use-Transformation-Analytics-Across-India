@@ -1,0 +1,15 @@
+{
+  "year": 2025,
+  "selected_scenes": 19,
+  "processed_scenes": 19,
+  "unique_acquisition_dates": 19,
+  "aoi_grid_pixels": 4806307,
+  "at_least_one_QA_valid_observation_pct": 100.0,
+  "at_least_three_QA_valid_observations_pct": 99.997794564517,
+  "minimum_observations_inside_aoi": 1,
+  "median_observations_inside_aoi": 9.0,
+  "qa_coverage_gate_pass": true,
+  "elapsed_seconds": 39.64,
+  "errors": [],
+  "spectral_and_aerosol_checks": "not_yet_assessed"
+}

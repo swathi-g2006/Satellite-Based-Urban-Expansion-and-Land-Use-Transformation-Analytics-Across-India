@@ -1,0 +1,72 @@
+{
+  "phase": 4,
+  "status": "provisional_demonstration_complete_scientific_acceptance_unestablished",
+  "pilot": "Bengaluru",
+  "completed": [
+    "Classification feature and model specification",
+    "Reference label CSV template",
+    "Repeatable input readiness check",
+    "Epoch classification CLI implemented",
+    "Evidence, class, pixel and spatial separation checks implemented",
+    "Approval bound to provenance and feature raster hashes",
+    "Blockwise class/probability/quality output implemented",
+    "Local dependencies installed and synthetic model dependency check passed",
+    "Technical source approvals linked to measured coverage",
+    "One proxy-trained demonstration model and five prediction rasters verified"
+  ],
+  "epochs": [
+    {
+      "year": 2010,
+      "source": "outputs",
+      "coverage_pct": 99.94852596806655,
+      "technical_input_prepared": true,
+      "independent_scientific_acceptance": false,
+      "approval_file": "phase_03\\technical_acceptance\\bengaluru_2010.json"
+    },
+    {
+      "year": 2015,
+      "source": "outputs",
+      "coverage_pct": 99.75862965058204,
+      "technical_input_prepared": true,
+      "independent_scientific_acceptance": false,
+      "approval_file": "phase_03\\technical_acceptance\\bengaluru_2015.json"
+    },
+    {
+      "year": 2020,
+      "source": "outputs",
+      "coverage_pct": 90.84862868726447,
+      "technical_input_prepared": true,
+      "independent_scientific_acceptance": false,
+      "approval_file": "phase_03\\technical_acceptance\\bengaluru_2020.json"
+    },
+    {
+      "year": 2025,
+      "source": "outputs_sen2cor",
+      "coverage_pct": 99.69598279926771,
+      "technical_input_prepared": true,
+      "independent_scientific_acceptance": false,
+      "approval_file": "phase_03\\technical_acceptance\\bengaluru_2025.json"
+    },
+    {
+      "year": 2026,
+      "source": "outputs_sen2cor",
+      "coverage_pct": 99.5446399907455,
+      "technical_input_prepared": true,
+      "independent_scientific_acceptance": false,
+      "approval_file": "phase_03\\technical_acceptance\\bengaluru_2026.json"
+    }
+  ],
+  "reference_rows": 0,
+  "ready_to_train": false,
+  "note": "Working demonstration completed using proxy labels. Independent scientific acceptance is not established.",
+  "demo": {
+    "complete": true,
+    "classified_epochs": 5,
+    "comparisons": 5,
+    "model_count": 1,
+    "independent_validation": false,
+    "scope": "demo/scope.json"
+  },
+  "scientific_remaining": [],
+  "ready_to_train_scope": "Independent reference-based production training only"
+}

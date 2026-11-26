@@ -1,0 +1,75 @@
+{
+  "phase": 5,
+  "status": "provisional_demonstration_complete_scientific_acceptance_unestablished",
+  "completed": [
+    "Six-class geodesic transition matrix",
+    "Common-valid-footprint masking and 90 percent coverage gate",
+    "Built-up gain, loss, net change and date-based annualization",
+    "Zero-baseline handling",
+    "Transition GeoTIFF, matrix CSV and summary JSON export",
+    "Specified 100-pixel arithmetic fixture and complete raster/nodata/geodesic-accounting test passed",
+    "Five actual model-predicted provisional change comparisons verified"
+  ],
+  "classification_inputs": [
+    {
+      "year": 2010,
+      "classification_exists": false,
+      "provisional_classification_exists": true
+    },
+    {
+      "year": 2015,
+      "classification_exists": false,
+      "provisional_classification_exists": true
+    },
+    {
+      "year": 2020,
+      "classification_exists": false,
+      "provisional_classification_exists": true
+    },
+    {
+      "year": 2025,
+      "classification_exists": false,
+      "provisional_classification_exists": true
+    },
+    {
+      "year": 2026,
+      "classification_exists": false,
+      "provisional_classification_exists": true
+    }
+  ],
+  "planned_pairs": [
+    [
+      2010,
+      2015
+    ],
+    [
+      2015,
+      2020
+    ],
+    [
+      2020,
+      2025
+    ],
+    [
+      2025,
+      2026
+    ],
+    [
+      2010,
+      2026
+    ]
+  ],
+  "real_change_results_generated": false,
+  "demo": {
+    "complete": true,
+    "classified_epochs": 5,
+    "comparisons": 5,
+    "model_count": 1,
+    "independent_validation": false,
+    "scope": "demo/scope.json"
+  },
+  "scientific_remaining": [],
+  "note": "Working demonstration completed using proxy labels. Independent scientific acceptance is not established.",
+  "provisional_change_results_generated": true,
+  "real_change_results_scope": "Independently validated real-world changes"
+}

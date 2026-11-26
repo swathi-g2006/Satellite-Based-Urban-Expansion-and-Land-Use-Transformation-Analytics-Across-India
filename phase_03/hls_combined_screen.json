@@ -1,0 +1,14 @@
+[
+  {
+    "year": 2025,
+    "new_hls_dates": 16,
+    "combined_quality_only_upper_bound_pct": 85.13746625007516,
+    "note": "Excludes duplicate Landsat dates; HLS reflectance nodata and sensor consistency not yet assessed."
+  },
+  {
+    "year": 2026,
+    "new_hls_dates": 10,
+    "combined_quality_only_upper_bound_pct": 79.43445976297394,
+    "note": "Excludes duplicate Landsat dates; HLS reflectance nodata and sensor consistency not yet assessed."
+  }
+]

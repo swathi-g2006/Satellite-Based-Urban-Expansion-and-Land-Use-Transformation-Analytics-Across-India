@@ -1,0 +1,153 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Delhi",
+        "status": "candidate_not_frozen",
+        "official_boundary": false,
+        "purpose": "Expansion study design; review extent before catalog inventory",
+        "aoi_version": "candidate-1"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.9,
+              28.3
+            ],
+            [
+              77.5,
+              28.3
+            ],
+            [
+              77.5,
+              28.9
+            ],
+            [
+              76.9,
+              28.9
+            ],
+            [
+              76.9,
+              28.3
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Mumbai",
+        "status": "candidate_not_frozen",
+        "official_boundary": false,
+        "purpose": "Expansion study design; review extent before catalog inventory",
+        "aoi_version": "candidate-1"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.7,
+              18.8
+            ],
+            [
+              73.2,
+              18.8
+            ],
+            [
+              73.2,
+              19.5
+            ],
+            [
+              72.7,
+              19.5
+            ],
+            [
+              72.7,
+              18.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Hyderabad",
+        "status": "candidate_not_frozen",
+        "official_boundary": false,
+        "purpose": "Expansion study design; review extent before catalog inventory",
+        "aoi_version": "candidate-1"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.1,
+              17.1
+            ],
+            [
+              78.8,
+              17.1
+            ],
+            [
+              78.8,
+              17.8
+            ],
+            [
+              78.1,
+              17.8
+            ],
+            [
+              78.1,
+              17.1
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Pune",
+        "status": "candidate_not_frozen",
+        "official_boundary": false,
+        "purpose": "Expansion study design; review extent before catalog inventory",
+        "aoi_version": "candidate-1"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.55,
+              18.25
+            ],
+            [
+              74.15,
+              18.25
+            ],
+            [
+              74.15,
+              18.85
+            ],
+            [
+              73.55,
+              18.85
+            ],
+            [
+              73.55,
+              18.25
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+[
+  {
+    "name": "USGS Landsat Collection 2 Level-2",
+    "role": "Primary historical observations",
+    "years": [
+      2010,
+      2015,
+      2020,
+      2025,
+      2026
+    ],
+    "access": "USGS metadata anonymous; direct raster links require EarthExplorer login; public Planetary Computer mirror successfully probed",
+    "source": "https://www.usgs.gov/landsat-missions/landsat-data-access"
+  },
+  {
+    "name": "Copernicus Sentinel-2 Level-2A",
+    "role": "Recent visual corroboration where date and availability match",
+    "years": "Check per acquisition; do not assume 2015 surface reflectance coverage",
+    "source": "https://dataspace.copernicus.eu/data-collections/copernicus-sentinel-missions/sentinel-2",
+    "limitation": "Not independent ground truth by itself; evidence dates and label interpretation must be recorded."
+  },
+  {
+    "name": "ESA WorldCover 2020 and 2021",
+    "role": "Candidate stratification and diagnostic comparison only",
+    "source": "https://esa-worldcover.org/en/data-access",
+    "limitation": "Predicted land-cover product; not automatic independent validation labels, and not a 2010 reference."
+  },
+  {
+    "name": "GHS-BUILT-S R2023A",
+    "role": "Context and broad built-up diagnostic comparison only",
+    "source": "https://human-settlement.emergency.copernicus.eu/ghs_buS2023.php",
+    "limitation": "Five-year values are interpolated or extrapolated; 2025 is not an independent observed validation target."
+  },
+  {
+    "name": "Dated independent imagery, field records or authoritative surveys",
+    "role": "Reference label evidence",
+    "access": "Must establish available evidence and usage rights per epoch",
+    "limitation": "No independent labels have been acquired yet. Historic 2010 evidence is a specific delivery dependency."
+  }
+]

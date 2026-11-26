@@ -1,0 +1,382 @@
+{
+  "provisional": true,
+  "scientific_release": false,
+  "files": {
+    "demo/scope.json": {
+      "bytes": 561,
+      "sha256": "fe758c1197183f04485c9b70b4988f89665fffe6054e4ada0b43069b85c4b947"
+    },
+    "demo/DEMO_REPORT.html": {
+      "bytes": 5287,
+      "sha256": "69fb04f802f7d7092d5f8b9cb813082df6164e1d8db70ce0e09a62acafaabff3"
+    },
+    "demo/verification_report.json": {
+      "bytes": 1640,
+      "sha256": "64c11411248a899fc4426d3e7efc10f0a4ff168af07addebcdc46ed62e746271"
+    },
+    "demo/change_results.json": {
+      "bytes": 23905,
+      "sha256": "19be075510e728233a97e14873e72b5c54c890e226a1da33ee83a70278f3856e"
+    },
+    "demo/acquire_proxy_labels.py": {
+      "bytes": 4127,
+      "sha256": "d4f0d952e4f8f28243efb6f8f44dc7af9fce28faa43d3a37c1c4315d6ccabd69"
+    },
+    "demo/finish_demo.py": {
+      "bytes": 9828,
+      "sha256": "f205431d33793e475e825086937e7f12f981fcc5a28f604cf8589f0b3c62122f"
+    },
+    "demo/generate_changes.py": {
+      "bytes": 2676,
+      "sha256": "7d688249d49b1035e08d99c957abe7cd3305a0f76f4700edc431c34f3854dffa"
+    },
+    "demo/run_demo.py": {
+      "bytes": 914,
+      "sha256": "88f2b442c534a6ffa2ea89378f8201a25640dd9eec5a7111ca2c1c8a15120ec7"
+    },
+    "demo/train_and_predict.py": {
+      "bytes": 10191,
+      "sha256": "fa332f35c917f2d44a2ff0ff606f37d9906287925447f0412be1ecddfc2bebf0"
+    },
+    "demo/update_dashboard.py": {
+      "bytes": 4060,
+      "sha256": "4188894b5abd41b202481d3b0151d7a0fa2dc4d47fc77695ac84eec2f53c0fc9"
+    },
+    "demo/verify_demo.py": {
+      "bytes": 3809,
+      "sha256": "ae8bd4c9fcc69e64f80624116a33971427b3c4513dc9259f84c221e961310819"
+    },
+    "demo/models/baseline_2020_random_forest.joblib": {
+      "bytes": 27701033,
+      "sha256": "0fd940bb57c0faae499f38e4924a9000970190d64d18587c44093f0f7ffef975"
+    },
+    "demo/models/proxy_sample_locations.csv": {
+      "bytes": 1049440,
+      "sha256": "0d0d54a2f21c27fcaa0d7e0f6396db2086a63681789c985d922297b02dd00848"
+    },
+    "demo/models/training_and_proxy_evaluation.json": {
+      "bytes": 7872,
+      "sha256": "4b521084d2f981d8f3efde9dddfaea6d9ca065742e774f8809123fb15f64ed00"
+    },
+    "demo/approvals/2010_2015.json": {
+      "bytes": 964,
+      "sha256": "587fdb9fcba5539b0d1a4103837e87ecc7a64fa286b714f5a90c4527f7eb65f1"
+    },
+    "demo/approvals/2010_2026.json": {
+      "bytes": 964,
+      "sha256": "c0ff99ade1814e4870c7e6f705c47e09636c6cdd74b316dfc19388e98656ca25"
+    },
+    "demo/approvals/2015_2020.json": {
+      "bytes": 964,
+      "sha256": "75bdb4f8e08418a7110a6e89f2fde275cd3559e9bbbae2b1a0410a417ab2afc4"
+    },
+    "demo/approvals/2020_2025.json": {
+      "bytes": 964,
+      "sha256": "5ff335487cea56777c514c9bd7c8a678532e9b0328d4c51e1bea8a008bbf0ad9"
+    },
+    "demo/approvals/2025_2026.json": {
+      "bytes": 964,
+      "sha256": "a9875d830c7f78e8b0a861b3e33b8a16901eae937e80c57b0a0abfd928511d27"
+    },
+    "demo/proxy_labels/metadata.json": {
+      "bytes": 1065,
+      "sha256": "948c92f0eb62fae36d845561e86fd8e787171fc89f65736b9e4314673834e1dd"
+    },
+    "phase_05/change_analysis.py": {
+      "bytes": 8150,
+      "sha256": "d69f958099d59f94996f4289c9007a4f72a0f3b64084e6aa7fe00c9012bb190f"
+    },
+    "phase_06/serve_dashboard.py": {
+      "bytes": 924,
+      "sha256": "7cde6432b873ed1cd00e0ed0d6f7496ee020a4a4cd6df57cf2132820667ccd4c"
+    },
+    "phase_06/build_dashboard.py": {
+      "bytes": 3864,
+      "sha256": "4af25ba78c329f829b2854e26c5207ed6092f6c7e34d915cbf9b198c8d7b14db"
+    },
+    "phase_01/class_taxonomy.json": {
+      "bytes": 1845,
+      "sha256": "16195a1f653de85e3019645da85dd81d3106bc9ab142a947ca4e9f716c24f728"
+    },
+    "phase_06/dist/app.js": {
+      "bytes": 12496,
+      "sha256": "dcfaa271098e526249cf37b66604e1ce03a35088fc9e4ac390ef5f7375ca7177"
+    },
+    "phase_06/dist/data.js": {
+      "bytes": 26946,
+      "sha256": "d930c9509755172f07855335c03887a2381838b8cf2451956311f0f23375f59f"
+    },
+    "phase_06/dist/index.html": {
+      "bytes": 13008,
+      "sha256": "33d7e8e668c25d4de14533c03c0d952385da620ede2076bbc062f13c2f03320b"
+    },
+    "phase_06/dist/inspector.js": {
+      "bytes": 5905,
+      "sha256": "c5795c6742294ff96006822b483e2678f0e6fb028f5eedbb1630f435126c6a10"
+    },
+    "phase_06/dist/navigation.js": {
+      "bytes": 1358,
+      "sha256": "0b630f7230a2a22ee301f943d9110ddb5840101b29178aa9209a68570d042b0f"
+    },
+    "phase_06/dist/style.css": {
+      "bytes": 20183,
+      "sha256": "ef8ce9dd023ef6a4e127352625d1b2d79edfd713e87ff64c739c9d9879f6a495"
+    },
+    "phase_06/dist/year-comparison.js": {
+      "bytes": 2817,
+      "sha256": "839f8bc772040e068a8388b89bc44790eae8f630f312d27904a3d308bb4b750e"
+    },
+    "phase_06/dist/bengaluru/classification.png": {
+      "bytes": 793526,
+      "sha256": "1ed487a6be17902bd3134889a7bcaf5da121bc9c3c6802bb33a19a4503836f6d"
+    },
+    "phase_06/dist/bengaluru/metadata.json": {
+      "bytes": 507,
+      "sha256": "0a47e6df70b7fcacd45a03a99569d524719229c1312e6250574588da28ee6a2e"
+    },
+    "phase_06/dist/bengaluru/ndvi.png": {
+      "bytes": 3877082,
+      "sha256": "9799cf086df6983ba06d83c2b718b54cfa07d3abc30dd535cc4a60389d2ec58a"
+    },
+    "phase_06/dist/bengaluru/probability-0.png": {
+      "bytes": 494276,
+      "sha256": "f830168eac2407169ae432f19ab10c0799a27041c1c8331617ce28064425b524"
+    },
+    "phase_06/dist/bengaluru/probability-1.png": {
+      "bytes": 1306190,
+      "sha256": "6d4b7e4fe9f31720e90236e8801c8fc02911b73f68ba24dc7a711077a1784d50"
+    },
+    "phase_06/dist/bengaluru/probability-2.png": {
+      "bytes": 1804351,
+      "sha256": "a4838b0050f41532014e285271789b6ba9cabc925bfb5fd3f45c7d5b46d5c741"
+    },
+    "phase_06/dist/bengaluru/probability-3.png": {
+      "bytes": 1353978,
+      "sha256": "831aa217cfb7cb084031c842c42d335bc073f86d93a7aa9c761c6e97f8aa5211"
+    },
+    "phase_06/dist/bengaluru/probability-4.png": {
+      "bytes": 910446,
+      "sha256": "37fa12d93ae9be5837ef18ab5ae5351c2844e7fc4419fd62a22f0814349dac5d"
+    },
+    "phase_06/dist/bengaluru/satellite.png": {
+      "bytes": 4282293,
+      "sha256": "78cf84e3b55a25b700b2a8c15d427eabe185ad2c5357efe33dcafb1f0fa5e728"
+    },
+    "phase_06/dist/downloads/provisional_land_cover_2010.tif": {
+      "bytes": 1151434,
+      "sha256": "f1087ec758eeca3e89f24b1a1073ab22559d94acb304ad2ccc11df3ca39d7113"
+    },
+    "phase_06/dist/downloads/provisional_land_cover_2015.tif": {
+      "bytes": 1160358,
+      "sha256": "c38d6d39323e6163dd5a189be500385b97fb4cf7a0143ed649051f67186861a3"
+    },
+    "phase_06/dist/downloads/provisional_land_cover_2020.tif": {
+      "bytes": 1209714,
+      "sha256": "9e58c52b480d127764f403fd1b52de3d404f60b6251cbf90b70db5bc4b9c00c9"
+    },
+    "phase_06/dist/downloads/provisional_land_cover_2025.tif": {
+      "bytes": 1374312,
+      "sha256": "c05d609d7e56b72b1b36767018d21f2c19d3b3a39a0dc2857045a60b80137cb1"
+    },
+    "phase_06/dist/downloads/provisional_land_cover_2026.tif": {
+      "bytes": 1381796,
+      "sha256": "9a1d0a22a9d98c617df0a751080168f84a0148012354db3443ace861bab545c1"
+    },
+    "phase_06/dist/previews/2010.png": {
+      "bytes": 1691515,
+      "sha256": "bd858df8af45342c42d2d0449ddb7ee5d5aa66d4d8d1aafc78fbfc7a0ec09726"
+    },
+    "phase_06/dist/previews/2015.png": {
+      "bytes": 1751287,
+      "sha256": "594d10f890d08238e91505690ebff491f5177156263fd23ba984b05ad74a70c9"
+    },
+    "phase_06/dist/previews/2020.png": {
+      "bytes": 1816595,
+      "sha256": "a92774efb3acb461551d57a58d214941a276feb62cf7be2319aec70516360247"
+    },
+    "phase_06/dist/previews/2025.png": {
+      "bytes": 2106422,
+      "sha256": "e7083b14769372891aa918e308ff57bdd94475b82db57246ab0fa37ed0ec5e1d"
+    },
+    "phase_06/dist/previews/2026.png": {
+      "bytes": 2111013,
+      "sha256": "0e60be96203de1aa52bcbedde1e78abaa416de465a26f3876fccdd2a3a17f2cd"
+    },
+    "phase_06/dist/previews/classes_2010.png": {
+      "bytes": 577611,
+      "sha256": "901f239d5d07bffa1fcd7ba0a2b89c82bbd4d7eaaead56b1668965ddd97a70fa"
+    },
+    "phase_06/dist/previews/classes_2015.png": {
+      "bytes": 563509,
+      "sha256": "2f2bd1c45553185c6ca8596fd446efc2fac225784fb928aa9ef5f663b689670f"
+    },
+    "phase_06/dist/previews/classes_2020.png": {
+      "bytes": 571720,
+      "sha256": "9dbedd1fcbdd2278ad4b1d514161c822b29263a78feeddfc2378b1c753c97f69"
+    },
+    "phase_06/dist/previews/classes_2025.png": {
+      "bytes": 701312,
+      "sha256": "8204bdc30569183792e57625fb6e085017b3d1883e184d4fd4cb25d7c8bf871a"
+    },
+    "phase_06/dist/previews/classes_2026.png": {
+      "bytes": 713954,
+      "sha256": "ab379f3467204b1dca22b4ca91a6e94964027207ddd87312d2d6135143fc284f"
+    },
+    "phase_06/dist/year-comparison/2015.png": {
+      "bytes": 10805460,
+      "sha256": "6ba751a25cd41ac8825b4c703117d4e1c116fea1f23c486adb3361d3ae1a7a31"
+    },
+    "phase_06/dist/year-comparison/2026.png": {
+      "bytes": 9777159,
+      "sha256": "c9fb05c7a03cc758972831733f99b9cd4e8ccd2dfc1a9362cafd91a451b652ba"
+    },
+    "phase_06/dist/year-comparison/metadata.json": {
+      "bytes": 1412,
+      "sha256": "548b025c0751cb2a68cf63c0304e4ee7da9f7713d37eaaadcab38d6742896f82"
+    },
+    "phase_06/dist/year-comparison/verification.jpg": {
+      "bytes": 150195,
+      "sha256": "baf660fbac0ce75c7bab3896685eb95160207cbafa0f22833d034f819afd20ee"
+    },
+    "phase_04/demo_outputs/2010/land_cover.tif": {
+      "bytes": 1148011,
+      "sha256": "9e7de9a29a8436bc625802761e74239e8f3cc552dac883c3126d5a96fa0293eb"
+    },
+    "phase_04/demo_outputs/2010/maximum_class_probability.tif": {
+      "bytes": 16908983,
+      "sha256": "e817b6d203a8975fb9e36297e8fb9406930481411e5d941036b85a82879eb006"
+    },
+    "phase_04/demo_outputs/2010/prediction_record.json": {
+      "bytes": 2958,
+      "sha256": "ef8fd6735370c4be1d6dae0eaf35592aecfd53379d5d0ea0de7c4192a430bf0a"
+    },
+    "phase_04/demo_outputs/2010/quality_flags.tif": {
+      "bytes": 708926,
+      "sha256": "fcb8f9c230aaf40fbb2b2008dab93a4df2dd2bb5cc15501df1fabb3a4a7e7847"
+    },
+    "phase_04/demo_outputs/2015/land_cover.tif": {
+      "bytes": 1156936,
+      "sha256": "b64701e61371a66403f696f9973beb733b1a3216680c9182eaf3726e5d2383ad"
+    },
+    "phase_04/demo_outputs/2015/maximum_class_probability.tif": {
+      "bytes": 16874988,
+      "sha256": "2d02d8cddd6f1c2077b9cf010014f57db51a2b4bf290d0add28d75dc9cfb0839"
+    },
+    "phase_04/demo_outputs/2015/prediction_record.json": {
+      "bytes": 3027,
+      "sha256": "48c453d0a4deb9ea51c47c3bb413cc358c1cbd3b3c785ae3732f19c471821fa9"
+    },
+    "phase_04/demo_outputs/2015/quality_flags.tif": {
+      "bytes": 736497,
+      "sha256": "e368b7c898a232a4ad7af4c66e44333879f1a89a6e1f4ab33e883802f6c541bf"
+    },
+    "phase_04/demo_outputs/2020/land_cover.tif": {
+      "bytes": 1206292,
+      "sha256": "1c58ca315a3d60db86cd417db59e4610b1ae084f0d04d17c61797bc61bb58020"
+    },
+    "phase_04/demo_outputs/2020/maximum_class_probability.tif": {
+      "bytes": 15575465,
+      "sha256": "d872554c5a5d4630bedbe863974993aa0fb40494aefa6ed9c674a3ad4ef7b6e9"
+    },
+    "phase_04/demo_outputs/2020/prediction_record.json": {
+      "bytes": 2853,
+      "sha256": "4cb57e498beeb1763780f0a9d009acbf04ede6626279fe010e34134bfe2b8036"
+    },
+    "phase_04/demo_outputs/2020/quality_flags.tif": {
+      "bytes": 840671,
+      "sha256": "72cdab2e4dae4431f77e1f3c7084286bd1134a606143dd411bebb47380a1cf94"
+    },
+    "phase_04/demo_outputs/2025/land_cover.tif": {
+      "bytes": 1370889,
+      "sha256": "313c17da23a8ee779b48bb14caa6be0c4a7fd8c5b8b41343123b447c353564cf"
+    },
+    "phase_04/demo_outputs/2025/maximum_class_probability.tif": {
+      "bytes": 16819123,
+      "sha256": "6df457ddc37674944bc8389563ec18f18ae0c3e932f59f79163d23e7402e95d9"
+    },
+    "phase_04/demo_outputs/2025/prediction_record.json": {
+      "bytes": 3148,
+      "sha256": "5efa75090edb771c64e426b0f24bf27afe4fa361d686d1e918a806f40813702c"
+    },
+    "phase_04/demo_outputs/2025/quality_flags.tif": {
+      "bytes": 785449,
+      "sha256": "98ba7b5bb087f2c8beb7572565c108d6cd33a5cf477e20768d57dba60c9cc501"
+    },
+    "phase_04/demo_outputs/2026/land_cover.tif": {
+      "bytes": 1378373,
+      "sha256": "b08aed6a831ea2b04b37323b69821792c75c0bd28d35f162390d8a0477616389"
+    },
+    "phase_04/demo_outputs/2026/maximum_class_probability.tif": {
+      "bytes": 16815699,
+      "sha256": "51028791140ec1269a61a21023a6048bf2c4f318a30bf4de9c41110d394fbf63"
+    },
+    "phase_04/demo_outputs/2026/prediction_record.json": {
+      "bytes": 3146,
+      "sha256": "e1d236667e5d24acc5149159cdd9eb8166bf16cf6b4d9d632871e909af2fa21e"
+    },
+    "phase_04/demo_outputs/2026/quality_flags.tif": {
+      "bytes": 786795,
+      "sha256": "75eff70a9620c8d854e63b61964e6b8d3529f15ae941707efcb04604d7a99f9c"
+    },
+    "phase_05/demo_outputs/2010_2015/change_summary.json": {
+      "bytes": 4020,
+      "sha256": "a7336417c3e23794cba070366078768d37ecf0a2402774d25b8a6cd8ce214673"
+    },
+    "phase_05/demo_outputs/2010_2015/transitions.tif": {
+      "bytes": 2046963,
+      "sha256": "51a2346032b00afb4bb3b713d656a25ea114b8fc84e6be91d77b29bcd88a6545"
+    },
+    "phase_05/demo_outputs/2010_2015/transition_matrix_km2.csv": {
+      "bytes": 718,
+      "sha256": "9097fb7c9e3754ca2a3f149eb572b8b4e083694047a60474b29882a5dbd70100"
+    },
+    "phase_05/demo_outputs/2010_2026/change_summary.json": {
+      "bytes": 4016,
+      "sha256": "e6dc8b017fefeb8804d60c2cda7d9ed2ff3a2dd8682dd5ce6060afd2928d7435"
+    },
+    "phase_05/demo_outputs/2010_2026/transitions.tif": {
+      "bytes": 2309452,
+      "sha256": "eb53c1d84ce2b5865e77bb886e8c831ed58c158a357ddb00407b762e9e5a32de"
+    },
+    "phase_05/demo_outputs/2010_2026/transition_matrix_km2.csv": {
+      "bytes": 715,
+      "sha256": "f328e0bbf6ab50ee5e20800a38c6a5ee4b38cd0b5039c515a1e5361a6e77dc93"
+    },
+    "phase_05/demo_outputs/2015_2020/change_summary.json": {
+      "bytes": 4017,
+      "sha256": "6a146f16377f4c2f8ee2e393e8680490e93d915b3595b4fe0dd1f0f995a950ae"
+    },
+    "phase_05/demo_outputs/2015_2020/transitions.tif": {
+      "bytes": 2037020,
+      "sha256": "782bcd33f214a0dbb269ad32be41eda36d9b0b16ace3bce7a84af9d70a1430d7"
+    },
+    "phase_05/demo_outputs/2015_2020/transition_matrix_km2.csv": {
+      "bytes": 714,
+      "sha256": "ddd80e7889d253f532036485bf5c91cac4196b6944df6f87cf2d816b18a43e8b"
+    },
+    "phase_05/demo_outputs/2020_2025/change_summary.json": {
+      "bytes": 4012,
+      "sha256": "f13143e93eae217d5563099201002735dadd99a0cba2de448bdf3438a5880ea8"
+    },
+    "phase_05/demo_outputs/2020_2025/transitions.tif": {
+      "bytes": 2236140,
+      "sha256": "d00140bee077a4406b01cd772aec3f8bb8171c3fa2d6ab5b89ce21ec1b3929c3"
+    },
+    "phase_05/demo_outputs/2020_2025/transition_matrix_km2.csv": {
+      "bytes": 718,
+      "sha256": "c265ba2df7f0cf56b6060c1e5c0631240e5b25620fb2308040df9b366761c808"
+    },
+    "phase_05/demo_outputs/2025_2026/change_summary.json": {
+      "bytes": 4027,
+      "sha256": "370781510d8b26df6ad5a460c4686dfa70775272e9574e0e42045efb6dff03c8"
+    },
+    "phase_05/demo_outputs/2025_2026/transitions.tif": {
+      "bytes": 2244901,
+      "sha256": "b21b5d2e2f4c58df2636581c76bb93652135e8cb9c4a22567a81c37a10c26104"
+    },
+    "phase_05/demo_outputs/2025_2026/transition_matrix_km2.csv": {
+      "bytes": 725,
+      "sha256": "ea5e0c43a905ccb581c719cf1b23ae7734723dc6eef303f741de59a046494de0"
+    }
+  }
+}

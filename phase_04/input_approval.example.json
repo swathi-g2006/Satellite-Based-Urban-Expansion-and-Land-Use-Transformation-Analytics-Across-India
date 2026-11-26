@@ -1,0 +1,11 @@
+{
+  "year": 2025,
+  "approved_for_classification": false,
+  "reviewer": null,
+  "provenance_sha256": null,
+  "raster_sha256": {
+    "surface_reflectance.tif": null,
+    "spectral_indices.tif": null
+  },
+  "limitations_reviewed": []
+}

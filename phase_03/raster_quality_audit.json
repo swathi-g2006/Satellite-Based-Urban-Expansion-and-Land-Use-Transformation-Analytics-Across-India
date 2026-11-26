@@ -1,0 +1,167 @@
+[
+  {
+    "year": 2010,
+    "checks": [
+      {
+        "file": "surface_reflectance.tif",
+        "bands_correct": true,
+        "grid_matches": true,
+        "valid_values_finite": true,
+        "valid_band_values": 28822998,
+        "nodata": -9999.0
+      },
+      {
+        "file": "spectral_indices.tif",
+        "bands_correct": true,
+        "grid_matches": true,
+        "valid_values_finite": true,
+        "valid_band_values": 14411499,
+        "nodata": -9999.0
+      },
+      {
+        "file": "valid_observation_count.tif",
+        "bands_correct": true,
+        "grid_matches": true,
+        "valid_values_finite": true,
+        "valid_band_values": 4806307,
+        "nodata": 65535.0
+      }
+    ],
+    "manifest_matches_output": true,
+    "coverage_pct": 99.94852596806655,
+    "coverage_gate_pass": true,
+    "scientific_acceptance": "pending harmonization and visual review"
+  },
+  {
+    "year": 2015,
+    "checks": [
+      {
+        "file": "surface_reflectance.tif",
+        "bands_correct": true,
+        "grid_matches": true,
+        "valid_values_finite": true,
+        "valid_band_values": 28768236,
+        "nodata": -9999.0
+      },
+      {
+        "file": "spectral_indices.tif",
+        "bands_correct": true,
+        "grid_matches": true,
+        "valid_values_finite": true,
+        "valid_band_values": 14384118,
+        "nodata": -9999.0
+      },
+      {
+        "file": "valid_observation_count.tif",
+        "bands_correct": true,
+        "grid_matches": true,
+        "valid_values_finite": true,
+        "valid_band_values": 4806307,
+        "nodata": 65535.0
+      }
+    ],
+    "manifest_matches_output": true,
+    "coverage_pct": 99.75862965058204,
+    "coverage_gate_pass": true,
+    "scientific_acceptance": "pending harmonization and visual review"
+  },
+  {
+    "year": 2020,
+    "checks": [
+      {
+        "file": "surface_reflectance.tif",
+        "bands_correct": true,
+        "grid_matches": true,
+        "valid_values_finite": true,
+        "valid_band_values": 26198784,
+        "nodata": -9999.0
+      },
+      {
+        "file": "spectral_indices.tif",
+        "bands_correct": true,
+        "grid_matches": true,
+        "valid_values_finite": true,
+        "valid_band_values": 13099392,
+        "nodata": -9999.0
+      },
+      {
+        "file": "valid_observation_count.tif",
+        "bands_correct": true,
+        "grid_matches": true,
+        "valid_values_finite": true,
+        "valid_band_values": 4806307,
+        "nodata": 65535.0
+      }
+    ],
+    "manifest_matches_output": true,
+    "coverage_pct": 90.84862868726447,
+    "coverage_gate_pass": true,
+    "scientific_acceptance": "pending harmonization and visual review"
+  },
+  {
+    "year": 2025,
+    "checks": [
+      {
+        "file": "surface_reflectance.tif",
+        "bands_correct": true,
+        "grid_matches": true,
+        "valid_values_finite": true,
+        "valid_band_values": 23622906,
+        "nodata": -9999.0
+      },
+      {
+        "file": "spectral_indices.tif",
+        "bands_correct": true,
+        "grid_matches": true,
+        "valid_values_finite": true,
+        "valid_band_values": 11811453,
+        "nodata": -9999.0
+      },
+      {
+        "file": "valid_observation_count.tif",
+        "bands_correct": true,
+        "grid_matches": true,
+        "valid_values_finite": true,
+        "valid_band_values": 4806307,
+        "nodata": 65535.0
+      }
+    ],
+    "manifest_matches_output": true,
+    "coverage_pct": 81.91634450317052,
+    "coverage_gate_pass": false,
+    "scientific_acceptance": "pending harmonization and visual review"
+  },
+  {
+    "year": 2026,
+    "checks": [
+      {
+        "file": "surface_reflectance.tif",
+        "bands_correct": true,
+        "grid_matches": true,
+        "valid_values_finite": true,
+        "valid_band_values": 21136284,
+        "nodata": -9999.0
+      },
+      {
+        "file": "spectral_indices.tif",
+        "bands_correct": true,
+        "grid_matches": true,
+        "valid_values_finite": true,
+        "valid_band_values": 10568142,
+        "nodata": -9999.0
+      },
+      {
+        "file": "valid_observation_count.tif",
+        "bands_correct": true,
+        "grid_matches": true,
+        "valid_values_finite": true,
+        "valid_band_values": 4806307,
+        "nodata": 65535.0
+      }
+    ],
+    "manifest_matches_output": true,
+    "coverage_pct": 73.29357030252125,
+    "coverage_gate_pass": false,
+    "scientific_acceptance": "pending harmonization and visual review"
+  }
+]

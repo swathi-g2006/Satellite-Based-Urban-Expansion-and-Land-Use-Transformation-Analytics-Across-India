@@ -1,0 +1,272 @@
+[
+  {
+    "year": 2010,
+    "scene_id": "LT05_L2SP_144051_20100216_20200824_02_T1_SR",
+    "band": "blue",
+    "public_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100216_20200824_02_T1/LT05_L2SP_144051_20100216_20200824_02_T1_SR_B1.TIF",
+    "http_status": 206,
+    "is_tiff": true,
+    "content_range": "bytes 0-31/66091307"
+  },
+  {
+    "year": 2010,
+    "scene_id": "LT05_L2SP_144051_20100216_20200824_02_T1_SR",
+    "band": "green",
+    "public_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100216_20200824_02_T1/LT05_L2SP_144051_20100216_20200824_02_T1_SR_B2.TIF",
+    "http_status": 206,
+    "is_tiff": true,
+    "content_range": "bytes 0-31/59738549"
+  },
+  {
+    "year": 2010,
+    "scene_id": "LT05_L2SP_144051_20100216_20200824_02_T1_SR",
+    "band": "red",
+    "public_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100216_20200824_02_T1/LT05_L2SP_144051_20100216_20200824_02_T1_SR_B3.TIF",
+    "http_status": 206,
+    "is_tiff": true,
+    "content_range": "bytes 0-31/68603811"
+  },
+  {
+    "year": 2010,
+    "scene_id": "LT05_L2SP_144051_20100216_20200824_02_T1_SR",
+    "band": "nir08",
+    "public_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100216_20200824_02_T1/LT05_L2SP_144051_20100216_20200824_02_T1_SR_B4.TIF",
+    "http_status": 206,
+    "is_tiff": true,
+    "content_range": "bytes 0-31/71719714"
+  },
+  {
+    "year": 2010,
+    "scene_id": "LT05_L2SP_144051_20100216_20200824_02_T1_SR",
+    "band": "swir16",
+    "public_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100216_20200824_02_T1/LT05_L2SP_144051_20100216_20200824_02_T1_SR_B5.TIF",
+    "http_status": 206,
+    "is_tiff": true,
+    "content_range": "bytes 0-31/86369071"
+  },
+  {
+    "year": 2010,
+    "scene_id": "LT05_L2SP_144051_20100216_20200824_02_T1_SR",
+    "band": "swir22",
+    "public_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100216_20200824_02_T1/LT05_L2SP_144051_20100216_20200824_02_T1_SR_B7.TIF",
+    "http_status": 206,
+    "is_tiff": true,
+    "content_range": "bytes 0-31/79554250"
+  },
+  {
+    "year": 2015,
+    "scene_id": "LC08_L2SP_144051_20150113_20200910_02_T1_SR",
+    "band": "blue",
+    "public_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2015/144/051/LC08_L2SP_144051_20150113_20200910_02_T1/LC08_L2SP_144051_20150113_20200910_02_T1_SR_B2.TIF",
+    "http_status": 206,
+    "is_tiff": true,
+    "content_range": "bytes 0-31/85827299"
+  },
+  {
+    "year": 2015,
+    "scene_id": "LC08_L2SP_144051_20150113_20200910_02_T1_SR",
+    "band": "green",
+    "public_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2015/144/051/LC08_L2SP_144051_20150113_20200910_02_T1/LC08_L2SP_144051_20150113_20200910_02_T1_SR_B3.TIF",
+    "http_status": 206,
+    "is_tiff": true,
+    "content_range": "bytes 0-31/88764225"
+  },
+  {
+    "year": 2015,
+    "scene_id": "LC08_L2SP_144051_20150113_20200910_02_T1_SR",
+    "band": "red",
+    "public_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2015/144/051/LC08_L2SP_144051_20150113_20200910_02_T1/LC08_L2SP_144051_20150113_20200910_02_T1_SR_B4.TIF",
+    "http_status": 206,
+    "is_tiff": true,
+    "content_range": "bytes 0-31/93088084"
+  },
+  {
+    "year": 2015,
+    "scene_id": "LC08_L2SP_144051_20150113_20200910_02_T1_SR",
+    "band": "nir08",
+    "public_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2015/144/051/LC08_L2SP_144051_20150113_20200910_02_T1/LC08_L2SP_144051_20150113_20200910_02_T1_SR_B5.TIF",
+    "http_status": 206,
+    "is_tiff": true,
+    "content_range": "bytes 0-31/93399736"
+  },
+  {
+    "year": 2015,
+    "scene_id": "LC08_L2SP_144051_20150113_20200910_02_T1_SR",
+    "band": "swir16",
+    "public_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2015/144/051/LC08_L2SP_144051_20150113_20200910_02_T1/LC08_L2SP_144051_20150113_20200910_02_T1_SR_B6.TIF",
+    "http_status": 206,
+    "is_tiff": true,
+    "content_range": "bytes 0-31/98326423"
+  },
+  {
+    "year": 2015,
+    "scene_id": "LC08_L2SP_144051_20150113_20200910_02_T1_SR",
+    "band": "swir22",
+    "public_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2015/144/051/LC08_L2SP_144051_20150113_20200910_02_T1/LC08_L2SP_144051_20150113_20200910_02_T1_SR_B7.TIF",
+    "http_status": 206,
+    "is_tiff": true,
+    "content_range": "bytes 0-31/97301772"
+  },
+  {
+    "year": 2020,
+    "scene_id": "LC08_L2SP_144051_20200127_20200823_02_T1_SR",
+    "band": "blue",
+    "public_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200127_20200823_02_T1/LC08_L2SP_144051_20200127_20200823_02_T1_SR_B2.TIF",
+    "http_status": 206,
+    "is_tiff": true,
+    "content_range": "bytes 0-31/86089429"
+  },
+  {
+    "year": 2020,
+    "scene_id": "LC08_L2SP_144051_20200127_20200823_02_T1_SR",
+    "band": "green",
+    "public_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200127_20200823_02_T1/LC08_L2SP_144051_20200127_20200823_02_T1_SR_B3.TIF",
+    "http_status": 206,
+    "is_tiff": true,
+    "content_range": "bytes 0-31/88936241"
+  },
+  {
+    "year": 2020,
+    "scene_id": "LC08_L2SP_144051_20200127_20200823_02_T1_SR",
+    "band": "red",
+    "public_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200127_20200823_02_T1/LC08_L2SP_144051_20200127_20200823_02_T1_SR_B4.TIF",
+    "http_status": 206,
+    "is_tiff": true,
+    "content_range": "bytes 0-31/93180288"
+  },
+  {
+    "year": 2020,
+    "scene_id": "LC08_L2SP_144051_20200127_20200823_02_T1_SR",
+    "band": "nir08",
+    "public_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200127_20200823_02_T1/LC08_L2SP_144051_20200127_20200823_02_T1_SR_B5.TIF",
+    "http_status": 206,
+    "is_tiff": true,
+    "content_range": "bytes 0-31/93729039"
+  },
+  {
+    "year": 2020,
+    "scene_id": "LC08_L2SP_144051_20200127_20200823_02_T1_SR",
+    "band": "swir16",
+    "public_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200127_20200823_02_T1/LC08_L2SP_144051_20200127_20200823_02_T1_SR_B6.TIF",
+    "http_status": 206,
+    "is_tiff": true,
+    "content_range": "bytes 0-31/98424586"
+  },
+  {
+    "year": 2020,
+    "scene_id": "LC08_L2SP_144051_20200127_20200823_02_T1_SR",
+    "band": "swir22",
+    "public_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200127_20200823_02_T1/LC08_L2SP_144051_20200127_20200823_02_T1_SR_B7.TIF",
+    "http_status": 206,
+    "is_tiff": true,
+    "content_range": "bytes 0-31/97142325"
+  },
+  {
+    "year": 2025,
+    "scene_id": "LC09_L2SP_144051_20250217_20250219_02_T1_SR",
+    "band": "blue",
+    "public_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC09_L2SP_144051_20250217_20250219_02_T1/LC09_L2SP_144051_20250217_20250219_02_T1_SR_B2.TIF",
+    "http_status": 206,
+    "is_tiff": true,
+    "content_range": "bytes 0-31/86432039"
+  },
+  {
+    "year": 2025,
+    "scene_id": "LC09_L2SP_144051_20250217_20250219_02_T1_SR",
+    "band": "green",
+    "public_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC09_L2SP_144051_20250217_20250219_02_T1/LC09_L2SP_144051_20250217_20250219_02_T1_SR_B3.TIF",
+    "http_status": 206,
+    "is_tiff": true,
+    "content_range": "bytes 0-31/89073622"
+  },
+  {
+    "year": 2025,
+    "scene_id": "LC09_L2SP_144051_20250217_20250219_02_T1_SR",
+    "band": "red",
+    "public_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC09_L2SP_144051_20250217_20250219_02_T1/LC09_L2SP_144051_20250217_20250219_02_T1_SR_B4.TIF",
+    "http_status": 206,
+    "is_tiff": true,
+    "content_range": "bytes 0-31/93250107"
+  },
+  {
+    "year": 2025,
+    "scene_id": "LC09_L2SP_144051_20250217_20250219_02_T1_SR",
+    "band": "nir08",
+    "public_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC09_L2SP_144051_20250217_20250219_02_T1/LC09_L2SP_144051_20250217_20250219_02_T1_SR_B5.TIF",
+    "http_status": 206,
+    "is_tiff": true,
+    "content_range": "bytes 0-31/95489869"
+  },
+  {
+    "year": 2025,
+    "scene_id": "LC09_L2SP_144051_20250217_20250219_02_T1_SR",
+    "band": "swir16",
+    "public_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC09_L2SP_144051_20250217_20250219_02_T1/LC09_L2SP_144051_20250217_20250219_02_T1_SR_B6.TIF",
+    "http_status": 206,
+    "is_tiff": true,
+    "content_range": "bytes 0-31/98819283"
+  },
+  {
+    "year": 2025,
+    "scene_id": "LC09_L2SP_144051_20250217_20250219_02_T1_SR",
+    "band": "swir22",
+    "public_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC09_L2SP_144051_20250217_20250219_02_T1/LC09_L2SP_144051_20250217_20250219_02_T1_SR_B7.TIF",
+    "http_status": 206,
+    "is_tiff": true,
+    "content_range": "bytes 0-31/97511107"
+  },
+  {
+    "year": 2026,
+    "scene_id": "LC08_L2SP_144051_20260212_20260220_02_T1_SR",
+    "band": "blue",
+    "public_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/144/051/LC08_L2SP_144051_20260212_20260220_02_T1/LC08_L2SP_144051_20260212_20260220_02_T1_SR_B2.TIF",
+    "http_status": 206,
+    "is_tiff": true,
+    "content_range": "bytes 0-31/87028360"
+  },
+  {
+    "year": 2026,
+    "scene_id": "LC08_L2SP_144051_20260212_20260220_02_T1_SR",
+    "band": "green",
+    "public_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/144/051/LC08_L2SP_144051_20260212_20260220_02_T1/LC08_L2SP_144051_20260212_20260220_02_T1_SR_B3.TIF",
+    "http_status": 206,
+    "is_tiff": true,
+    "content_range": "bytes 0-31/89758153"
+  },
+  {
+    "year": 2026,
+    "scene_id": "LC08_L2SP_144051_20260212_20260220_02_T1_SR",
+    "band": "red",
+    "public_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/144/051/LC08_L2SP_144051_20260212_20260220_02_T1/LC08_L2SP_144051_20260212_20260220_02_T1_SR_B4.TIF",
+    "http_status": 206,
+    "is_tiff": true,
+    "content_range": "bytes 0-31/93793807"
+  },
+  {
+    "year": 2026,
+    "scene_id": "LC08_L2SP_144051_20260212_20260220_02_T1_SR",
+    "band": "nir08",
+    "public_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/144/051/LC08_L2SP_144051_20260212_20260220_02_T1/LC08_L2SP_144051_20260212_20260220_02_T1_SR_B5.TIF",
+    "http_status": 206,
+    "is_tiff": true,
+    "content_range": "bytes 0-31/95419455"
+  },
+  {
+    "year": 2026,
+    "scene_id": "LC08_L2SP_144051_20260212_20260220_02_T1_SR",
+    "band": "swir16",
+    "public_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/144/051/LC08_L2SP_144051_20260212_20260220_02_T1/LC08_L2SP_144051_20260212_20260220_02_T1_SR_B6.TIF",
+    "http_status": 206,
+    "is_tiff": true,
+    "content_range": "bytes 0-31/98769476"
+  },
+  {
+    "year": 2026,
+    "scene_id": "LC08_L2SP_144051_20260212_20260220_02_T1_SR",
+    "band": "swir22",
+    "public_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/144/051/LC08_L2SP_144051_20260212_20260220_02_T1/LC08_L2SP_144051_20260212_20260220_02_T1_SR_B7.TIF",
+    "http_status": 206,
+    "is_tiff": true,
+    "content_range": "bytes 0-31/97564084"
+  }
+]

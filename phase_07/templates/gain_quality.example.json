@@ -1,0 +1,42 @@
+{
+  "city": "bengaluru",
+  "sampling_method": null,
+  "evaluation_split": "independent",
+  "sample_count": null,
+  "analyst_id": null,
+  "reviewer_id": null,
+  "review_decision": "pending",
+  "confidence_interval_method": null,
+  "weighted_confusion_matrix": [],
+  "artifact_sha256": {},
+  "aoi_sha256": null,
+  "taxonomy_sha256": null,
+  "sampling_design": {
+    "path": null,
+    "sha256": null
+  },
+  "independent_reference": {
+    "path": null,
+    "sha256": null
+  },
+  "epochs": [
+    null,
+    null
+  ],
+  "metrics": {
+    "gain_precision": {
+      "value": null,
+      "ci95": [
+        null,
+        null
+      ]
+    },
+    "gain_recall": {
+      "value": null,
+      "ci95": [
+        null,
+        null
+      ]
+    }
+  }
+}

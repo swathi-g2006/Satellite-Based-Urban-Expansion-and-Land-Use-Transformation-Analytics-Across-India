@@ -1,0 +1,82 @@
+[
+  {
+    "id": "D-01",
+    "decision": "First city and remaining pilot cities",
+    "owner_role": "User or sponsor",
+    "proposal": "Bengaluru first; Delhi, Mumbai, Hyderabad and Pune next",
+    "needed_by": "Before AOI acquisition",
+    "status": "Resolved for Phase 1",
+    "resolution": "Bengaluru first, then Delhi, Mumbai, Hyderabad and Pune; user confirmed.",
+    "resolved_on": "2026-11-22"
+  },
+  {
+    "id": "D-02",
+    "decision": "Benchmark years",
+    "owner_role": "User or product owner",
+    "proposal": "2010, 2015, 2020, 2025 and 2026 as separate epochs; 2026 subject to seasonal coverage",
+    "needed_by": "Before imagery inventory",
+    "status": "Resolved for Phase 1",
+    "resolution": "2010, 2015, 2020, 2025 and 2026 are in scope; pixel feasibility is a Phase 2 gate, not an assumed result.",
+    "resolved_on": "2026-11-22"
+  },
+  {
+    "id": "D-03",
+    "decision": "AOI extent and boundary source",
+    "owner_role": "Product owner and GIS steward",
+    "proposal": "Provisional screening rectangle [77.3,12.7,77.9,13.3]; final fixed AOI and boundary source remain open",
+    "needed_by": "Before composites",
+    "status": "Resolved for Phase 1",
+    "resolution": "Freeze project-defined Bengaluru rectangle [77.3,12.7,77.9,13.3] for every epoch; no municipal boundary claim. Other city geometries are Phase 2 expansion tasks.",
+    "resolved_on": "2026-11-22"
+  },
+  {
+    "id": "D-04",
+    "decision": "Seasonal windows",
+    "owner_role": "Remote sensing lead",
+    "proposal": "Bengaluru January to March candidate; metadata available across all five epochs; pixel validation pending",
+    "needed_by": "Before composites",
+    "status": "Resolved for Phase 1",
+    "resolution": "Use January 1 through March 31 within each Bengaluru epoch. Failed coverage triggers documented window change and recomputation of all affected comparisons.",
+    "resolved_on": "2026-11-22"
+  },
+  {
+    "id": "D-05",
+    "decision": "Reference evidence and sample design",
+    "owner_role": "Validation reviewer",
+    "proposal": "Independent spatially separated labels with dated evidence",
+    "needed_by": "Before model assessment",
+    "status": "Resolved for Phase 1",
+    "resolution": "Use dated independent reference labels and stratified probability sampling across class and change strata. Begin with 50 reference units per class and city-epoch, then size to precision; retain sample weights and spatial separation from training. Acquire and review evidence in Phase 2.",
+    "resolved_on": "2026-11-22"
+  },
+  {
+    "id": "D-06",
+    "decision": "Budget and processing platform",
+    "owner_role": "Sponsor and engineering lead",
+    "proposal": "Set compute, storage and per-city limits after feasibility benchmark",
+    "needed_by": "Before paid services or bulk processing",
+    "status": "Resolved for Phase 1",
+    "resolution": "Local metadata-first work with zero external paid spend. Choose raster processing platform after access and cost benchmark; paid services require budget authorization.",
+    "resolved_on": "2026-11-22"
+  },
+  {
+    "id": "D-07",
+    "decision": "Named owners and acceptance reviewers",
+    "owner_role": "User or sponsor",
+    "proposal": "Assign product, GIS, remote sensing, engineering and review owners",
+    "needed_by": "Before Phase 1 signoff",
+    "status": "Resolved for Phase 1",
+    "resolution": "Requester owns scope and acceptance and is accountable for independent validation review; Codex owns implementation and workspace data stewardship. No external reviewer appointment is implied.",
+    "resolved_on": "2026-11-22"
+  },
+  {
+    "id": "D-08",
+    "decision": "Quality and coverage thresholds",
+    "owner_role": "Product owner and validation reviewer",
+    "proposal": "85% overall accuracy; 85% built-up precision and recall; 80% gain precision and recall; 90% valid coverage",
+    "needed_by": "Before assessment design",
+    "status": "Resolved for Phase 1",
+    "resolution": "Baseline gates: overall accuracy 85 percent; built-up precision and recall 85 percent; gain precision and recall 80 percent; valid coverage 90 percent; minimum three valid observations per composite pixel.",
+    "resolved_on": "2026-11-22"
+  }
+]

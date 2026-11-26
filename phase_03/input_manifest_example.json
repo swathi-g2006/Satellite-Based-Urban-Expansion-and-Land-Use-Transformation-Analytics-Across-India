@@ -1,0 +1,19 @@
+{
+  "year": 2020,
+  "status": "template_paths_must_be_replaced",
+  "scenes": [{
+    "date": "2020-01-27",
+    "platform": "LANDSAT_8",
+    "files": {
+      "blue": "data/2020/20200127/blue.tif",
+      "green": "data/2020/20200127/green.tif",
+      "red": "data/2020/20200127/red.tif",
+      "nir08": "data/2020/20200127/nir08.tif",
+      "swir16": "data/2020/20200127/swir16.tif",
+      "swir22": "data/2020/20200127/swir22.tif",
+      "qa_pixel": "data/2020/20200127/qa_pixel.tif",
+      "qa_radsat": "data/2020/20200127/qa_radsat.tif",
+      "atmospheric": "data/2020/20200127/SR_QA_AEROSOL.tif"
+    }
+  }]
+}

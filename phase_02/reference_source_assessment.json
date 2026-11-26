@@ -1,0 +1,11 @@
+{
+  "status": "public_sources_identified_reference_readiness_not_complete",
+  "user_direction": "No reference data available; identify public sources",
+  "sources": [
+    {"name": "Geo-Wiki expert reference data for 2015", "url": "https://zenodo.org/records/14871660", "metadata_file": "reference_record_14871660.json", "role": "Potential independent labels for 2015", "remaining": "Acquire and spatially filter the 2 GB file, check city sample counts, dates, license and sampling design; do not assume sufficient coverage"},
+    {"name": "NRSC Bhuvan land cover", "url": "https://bhuvan-app1.nrsc.gov.in/2dresources/bhuvanstore2.php", "role": "Historical contextual evidence", "periods": ["2011-12", "2015-16", "annual coarser products"], "remaining": "Resolve download rights and exact observation dates; these periods do not automatically validate January to March 2010 or 2015"},
+    {"name": "ESA WorldCover", "url": "https://esa-worldcover.org/en/data-access", "role": "2020 and 2021 stratification and diagnostic comparison", "remaining": "Predicted maps are not independent interpreted reference labels"}
+  ],
+  "unresolved": ["Independent dated evidence for 2010, 2020, 2025 and 2026", "Adequate city-specific class and change samples", "Independent interpretation and adjudication"],
+  "completion_rule": "Do not mark Phase 2 complete while reference readiness, reflectance feasibility and processing benchmark remain unverified"
+}

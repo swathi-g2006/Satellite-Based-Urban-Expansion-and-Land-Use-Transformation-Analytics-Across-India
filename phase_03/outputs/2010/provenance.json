@@ -1,0 +1,29 @@
+{
+  "year": 2010,
+  "status": "representative_pilot_composite_not_full_season",
+  "coverage_pct": 99.94852596806655,
+  "coverage_gate_pass": true,
+  "scene_count": 15,
+  "observations": 15,
+  "observation_dates": [
+    "2010-01-07",
+    "2010-01-15",
+    "2010-01-16",
+    "2010-01-23",
+    "2010-01-24",
+    "2010-01-31",
+    "2010-02-08",
+    "2010-02-09",
+    "2010-02-16",
+    "2010-02-17",
+    "2010-02-24",
+    "2010-02-25",
+    "2010-03-05",
+    "2010-03-21",
+    "2010-03-29"
+  ],
+  "manifest_sha256": "39bb14749d19e8cb2eb20d95177b0431a0b6a999df9c28b05f749e18c7f50d0e",
+  "method": "Same-date path/row scenes mosaicked by first valid pixel, then per-band seasonal median; minimum three independent dates; nearest grid alignment",
+  "cross_sensor_harmonization": "Not validated; required before historical change interpretation",
+  "independent_validation": "Pending Phase 2 reference readiness"
+}

@@ -1,0 +1,12 @@
+{
+  "decision": "pending",
+  "reviewer_id": null,
+  "evidence_path": null,
+  "evidence_sha256": null,
+  "measurements": {
+    "startup_p95_seconds": null,
+    "metrics_p95_seconds": null,
+    "concurrent_sessions": null,
+    "network_mbps": null
+  }
+}

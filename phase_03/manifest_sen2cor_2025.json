@@ -1,0 +1,201 @@
+{
+  "year": 2025,
+  "scenes": [
+    {
+      "date": "2025-03-18",
+      "platform": "SENTINEL_2",
+      "source_id": "S2B_MSIL2A_20250318T050659_R019_T43PHQ_20250318T080831",
+      "files": {
+        "qa_pixel": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250318T050659_R019_T43PHQ_20250318T080831\\SCL.tif",
+        "qa_radsat": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250318T050659_R019_T43PHQ_20250318T080831\\SCL.tif",
+        "atmospheric": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250318T050659_R019_T43PHQ_20250318T080831\\AOT.tif",
+        "blue": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250318T050659_R019_T43PHQ_20250318T080831\\blue.tif",
+        "green": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250318T050659_R019_T43PHQ_20250318T080831\\green.tif",
+        "red": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250318T050659_R019_T43PHQ_20250318T080831\\red.tif",
+        "nir08": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250318T050659_R019_T43PHQ_20250318T080831\\nir08.tif",
+        "swir16": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250318T050659_R019_T43PHQ_20250318T080831\\swir16.tif",
+        "swir22": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250318T050659_R019_T43PHQ_20250318T080831\\swir22.tif"
+      }
+    },
+    {
+      "date": "2025-03-18",
+      "platform": "SENTINEL_2",
+      "source_id": "S2B_MSIL2A_20250318T050659_R019_T43PGQ_20250318T080831",
+      "files": {
+        "qa_pixel": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250318T050659_R019_T43PGQ_20250318T080831\\SCL.tif",
+        "qa_radsat": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250318T050659_R019_T43PGQ_20250318T080831\\SCL.tif",
+        "atmospheric": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250318T050659_R019_T43PGQ_20250318T080831\\AOT.tif",
+        "blue": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250318T050659_R019_T43PGQ_20250318T080831\\blue.tif",
+        "green": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250318T050659_R019_T43PGQ_20250318T080831\\green.tif",
+        "red": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250318T050659_R019_T43PGQ_20250318T080831\\red.tif",
+        "nir08": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250318T050659_R019_T43PGQ_20250318T080831\\nir08.tif",
+        "swir16": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250318T050659_R019_T43PGQ_20250318T080831\\swir16.tif",
+        "swir22": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250318T050659_R019_T43PGQ_20250318T080831\\swir22.tif"
+      }
+    },
+    {
+      "date": "2025-03-15",
+      "platform": "SENTINEL_2",
+      "source_id": "S2A_MSIL2A_20250315T051241_R019_T43PHQ_20250315T113317",
+      "files": {
+        "qa_pixel": "phase_03\\sen2cor_staged\\S2A_MSIL2A_20250315T051241_R019_T43PHQ_20250315T113317\\SCL.tif",
+        "qa_radsat": "phase_03\\sen2cor_staged\\S2A_MSIL2A_20250315T051241_R019_T43PHQ_20250315T113317\\SCL.tif",
+        "atmospheric": "phase_03\\sen2cor_staged\\S2A_MSIL2A_20250315T051241_R019_T43PHQ_20250315T113317\\AOT.tif",
+        "blue": "phase_03\\sen2cor_staged\\S2A_MSIL2A_20250315T051241_R019_T43PHQ_20250315T113317\\blue.tif",
+        "green": "phase_03\\sen2cor_staged\\S2A_MSIL2A_20250315T051241_R019_T43PHQ_20250315T113317\\green.tif",
+        "red": "phase_03\\sen2cor_staged\\S2A_MSIL2A_20250315T051241_R019_T43PHQ_20250315T113317\\red.tif",
+        "nir08": "phase_03\\sen2cor_staged\\S2A_MSIL2A_20250315T051241_R019_T43PHQ_20250315T113317\\nir08.tif",
+        "swir16": "phase_03\\sen2cor_staged\\S2A_MSIL2A_20250315T051241_R019_T43PHQ_20250315T113317\\swir16.tif",
+        "swir22": "phase_03\\sen2cor_staged\\S2A_MSIL2A_20250315T051241_R019_T43PHQ_20250315T113317\\swir22.tif"
+      }
+    },
+    {
+      "date": "2025-03-15",
+      "platform": "SENTINEL_2",
+      "source_id": "S2A_MSIL2A_20250315T051241_R019_T43PGQ_20250315T113317",
+      "files": {
+        "qa_pixel": "phase_03\\sen2cor_staged\\S2A_MSIL2A_20250315T051241_R019_T43PGQ_20250315T113317\\SCL.tif",
+        "qa_radsat": "phase_03\\sen2cor_staged\\S2A_MSIL2A_20250315T051241_R019_T43PGQ_20250315T113317\\SCL.tif",
+        "atmospheric": "phase_03\\sen2cor_staged\\S2A_MSIL2A_20250315T051241_R019_T43PGQ_20250315T113317\\AOT.tif",
+        "blue": "phase_03\\sen2cor_staged\\S2A_MSIL2A_20250315T051241_R019_T43PGQ_20250315T113317\\blue.tif",
+        "green": "phase_03\\sen2cor_staged\\S2A_MSIL2A_20250315T051241_R019_T43PGQ_20250315T113317\\green.tif",
+        "red": "phase_03\\sen2cor_staged\\S2A_MSIL2A_20250315T051241_R019_T43PGQ_20250315T113317\\red.tif",
+        "nir08": "phase_03\\sen2cor_staged\\S2A_MSIL2A_20250315T051241_R019_T43PGQ_20250315T113317\\nir08.tif",
+        "swir16": "phase_03\\sen2cor_staged\\S2A_MSIL2A_20250315T051241_R019_T43PGQ_20250315T113317\\swir16.tif",
+        "swir22": "phase_03\\sen2cor_staged\\S2A_MSIL2A_20250315T051241_R019_T43PGQ_20250315T113317\\swir22.tif"
+      }
+    },
+    {
+      "date": "2025-03-13",
+      "platform": "SENTINEL_2",
+      "source_id": "S2C_MSIL2A_20250313T050711_R019_T43PHQ_20250313T102208",
+      "files": {
+        "qa_pixel": "phase_03\\sen2cor_staged\\S2C_MSIL2A_20250313T050711_R019_T43PHQ_20250313T102208\\SCL.tif",
+        "qa_radsat": "phase_03\\sen2cor_staged\\S2C_MSIL2A_20250313T050711_R019_T43PHQ_20250313T102208\\SCL.tif",
+        "atmospheric": "phase_03\\sen2cor_staged\\S2C_MSIL2A_20250313T050711_R019_T43PHQ_20250313T102208\\AOT.tif",
+        "blue": "phase_03\\sen2cor_staged\\S2C_MSIL2A_20250313T050711_R019_T43PHQ_20250313T102208\\blue.tif",
+        "green": "phase_03\\sen2cor_staged\\S2C_MSIL2A_20250313T050711_R019_T43PHQ_20250313T102208\\green.tif",
+        "red": "phase_03\\sen2cor_staged\\S2C_MSIL2A_20250313T050711_R019_T43PHQ_20250313T102208\\red.tif",
+        "nir08": "phase_03\\sen2cor_staged\\S2C_MSIL2A_20250313T050711_R019_T43PHQ_20250313T102208\\nir08.tif",
+        "swir16": "phase_03\\sen2cor_staged\\S2C_MSIL2A_20250313T050711_R019_T43PHQ_20250313T102208\\swir16.tif",
+        "swir22": "phase_03\\sen2cor_staged\\S2C_MSIL2A_20250313T050711_R019_T43PHQ_20250313T102208\\swir22.tif"
+      }
+    },
+    {
+      "date": "2025-03-13",
+      "platform": "SENTINEL_2",
+      "source_id": "S2C_MSIL2A_20250313T050711_R019_T43PGQ_20250313T102208",
+      "files": {
+        "qa_pixel": "phase_03\\sen2cor_staged\\S2C_MSIL2A_20250313T050711_R019_T43PGQ_20250313T102208\\SCL.tif",
+        "qa_radsat": "phase_03\\sen2cor_staged\\S2C_MSIL2A_20250313T050711_R019_T43PGQ_20250313T102208\\SCL.tif",
+        "atmospheric": "phase_03\\sen2cor_staged\\S2C_MSIL2A_20250313T050711_R019_T43PGQ_20250313T102208\\AOT.tif",
+        "blue": "phase_03\\sen2cor_staged\\S2C_MSIL2A_20250313T050711_R019_T43PGQ_20250313T102208\\blue.tif",
+        "green": "phase_03\\sen2cor_staged\\S2C_MSIL2A_20250313T050711_R019_T43PGQ_20250313T102208\\green.tif",
+        "red": "phase_03\\sen2cor_staged\\S2C_MSIL2A_20250313T050711_R019_T43PGQ_20250313T102208\\red.tif",
+        "nir08": "phase_03\\sen2cor_staged\\S2C_MSIL2A_20250313T050711_R019_T43PGQ_20250313T102208\\nir08.tif",
+        "swir16": "phase_03\\sen2cor_staged\\S2C_MSIL2A_20250313T050711_R019_T43PGQ_20250313T102208\\swir16.tif",
+        "swir22": "phase_03\\sen2cor_staged\\S2C_MSIL2A_20250313T050711_R019_T43PGQ_20250313T102208\\swir22.tif"
+      }
+    },
+    {
+      "date": "2025-02-11",
+      "platform": "SENTINEL_2",
+      "source_id": "S2C_MSIL2A_20250211T051001_R019_T43PHQ_20250211T102211",
+      "files": {
+        "qa_pixel": "phase_03\\sen2cor_staged\\S2C_MSIL2A_20250211T051001_R019_T43PHQ_20250211T102211\\SCL.tif",
+        "qa_radsat": "phase_03\\sen2cor_staged\\S2C_MSIL2A_20250211T051001_R019_T43PHQ_20250211T102211\\SCL.tif",
+        "atmospheric": "phase_03\\sen2cor_staged\\S2C_MSIL2A_20250211T051001_R019_T43PHQ_20250211T102211\\AOT.tif",
+        "blue": "phase_03\\sen2cor_staged\\S2C_MSIL2A_20250211T051001_R019_T43PHQ_20250211T102211\\blue.tif",
+        "green": "phase_03\\sen2cor_staged\\S2C_MSIL2A_20250211T051001_R019_T43PHQ_20250211T102211\\green.tif",
+        "red": "phase_03\\sen2cor_staged\\S2C_MSIL2A_20250211T051001_R019_T43PHQ_20250211T102211\\red.tif",
+        "nir08": "phase_03\\sen2cor_staged\\S2C_MSIL2A_20250211T051001_R019_T43PHQ_20250211T102211\\nir08.tif",
+        "swir16": "phase_03\\sen2cor_staged\\S2C_MSIL2A_20250211T051001_R019_T43PHQ_20250211T102211\\swir16.tif",
+        "swir22": "phase_03\\sen2cor_staged\\S2C_MSIL2A_20250211T051001_R019_T43PHQ_20250211T102211\\swir22.tif"
+      }
+    },
+    {
+      "date": "2025-02-11",
+      "platform": "SENTINEL_2",
+      "source_id": "S2C_MSIL2A_20250211T051001_R019_T43PGQ_20250211T102211",
+      "files": {
+        "qa_pixel": "phase_03\\sen2cor_staged\\S2C_MSIL2A_20250211T051001_R019_T43PGQ_20250211T102211\\SCL.tif",
+        "qa_radsat": "phase_03\\sen2cor_staged\\S2C_MSIL2A_20250211T051001_R019_T43PGQ_20250211T102211\\SCL.tif",
+        "atmospheric": "phase_03\\sen2cor_staged\\S2C_MSIL2A_20250211T051001_R019_T43PGQ_20250211T102211\\AOT.tif",
+        "blue": "phase_03\\sen2cor_staged\\S2C_MSIL2A_20250211T051001_R019_T43PGQ_20250211T102211\\blue.tif",
+        "green": "phase_03\\sen2cor_staged\\S2C_MSIL2A_20250211T051001_R019_T43PGQ_20250211T102211\\green.tif",
+        "red": "phase_03\\sen2cor_staged\\S2C_MSIL2A_20250211T051001_R019_T43PGQ_20250211T102211\\red.tif",
+        "nir08": "phase_03\\sen2cor_staged\\S2C_MSIL2A_20250211T051001_R019_T43PGQ_20250211T102211\\nir08.tif",
+        "swir16": "phase_03\\sen2cor_staged\\S2C_MSIL2A_20250211T051001_R019_T43PGQ_20250211T102211\\swir16.tif",
+        "swir22": "phase_03\\sen2cor_staged\\S2C_MSIL2A_20250211T051001_R019_T43PGQ_20250211T102211\\swir22.tif"
+      }
+    },
+    {
+      "date": "2025-02-06",
+      "platform": "SENTINEL_2",
+      "source_id": "S2B_MSIL2A_20250206T050909_R019_T43PHQ_20250206T071445",
+      "files": {
+        "qa_pixel": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250206T050909_R019_T43PHQ_20250206T071445\\SCL.tif",
+        "qa_radsat": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250206T050909_R019_T43PHQ_20250206T071445\\SCL.tif",
+        "atmospheric": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250206T050909_R019_T43PHQ_20250206T071445\\AOT.tif",
+        "blue": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250206T050909_R019_T43PHQ_20250206T071445\\blue.tif",
+        "green": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250206T050909_R019_T43PHQ_20250206T071445\\green.tif",
+        "red": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250206T050909_R019_T43PHQ_20250206T071445\\red.tif",
+        "nir08": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250206T050909_R019_T43PHQ_20250206T071445\\nir08.tif",
+        "swir16": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250206T050909_R019_T43PHQ_20250206T071445\\swir16.tif",
+        "swir22": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250206T050909_R019_T43PHQ_20250206T071445\\swir22.tif"
+      }
+    },
+    {
+      "date": "2025-02-06",
+      "platform": "SENTINEL_2",
+      "source_id": "S2B_MSIL2A_20250206T050909_R019_T43PGQ_20250206T071445",
+      "files": {
+        "qa_pixel": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250206T050909_R019_T43PGQ_20250206T071445\\SCL.tif",
+        "qa_radsat": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250206T050909_R019_T43PGQ_20250206T071445\\SCL.tif",
+        "atmospheric": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250206T050909_R019_T43PGQ_20250206T071445\\AOT.tif",
+        "blue": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250206T050909_R019_T43PGQ_20250206T071445\\blue.tif",
+        "green": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250206T050909_R019_T43PGQ_20250206T071445\\green.tif",
+        "red": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250206T050909_R019_T43PGQ_20250206T071445\\red.tif",
+        "nir08": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250206T050909_R019_T43PGQ_20250206T071445\\nir08.tif",
+        "swir16": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250206T050909_R019_T43PGQ_20250206T071445\\swir16.tif",
+        "swir22": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250206T050909_R019_T43PGQ_20250206T071445\\swir22.tif"
+      }
+    },
+    {
+      "date": "2025-01-27",
+      "platform": "SENTINEL_2",
+      "source_id": "S2B_MSIL2A_20250127T051009_R019_T43PHQ_20250127T075517",
+      "files": {
+        "qa_pixel": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250127T051009_R019_T43PHQ_20250127T075517\\SCL.tif",
+        "qa_radsat": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250127T051009_R019_T43PHQ_20250127T075517\\SCL.tif",
+        "atmospheric": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250127T051009_R019_T43PHQ_20250127T075517\\AOT.tif",
+        "blue": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250127T051009_R019_T43PHQ_20250127T075517\\blue.tif",
+        "green": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250127T051009_R019_T43PHQ_20250127T075517\\green.tif",
+        "red": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250127T051009_R019_T43PHQ_20250127T075517\\red.tif",
+        "nir08": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250127T051009_R019_T43PHQ_20250127T075517\\nir08.tif",
+        "swir16": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250127T051009_R019_T43PHQ_20250127T075517\\swir16.tif",
+        "swir22": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250127T051009_R019_T43PHQ_20250127T075517\\swir22.tif"
+      }
+    },
+    {
+      "date": "2025-01-27",
+      "platform": "SENTINEL_2",
+      "source_id": "S2B_MSIL2A_20250127T051009_R019_T43PGQ_20250127T075517",
+      "files": {
+        "qa_pixel": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250127T051009_R019_T43PGQ_20250127T075517\\SCL.tif",
+        "qa_radsat": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250127T051009_R019_T43PGQ_20250127T075517\\SCL.tif",
+        "atmospheric": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250127T051009_R019_T43PGQ_20250127T075517\\AOT.tif",
+        "blue": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250127T051009_R019_T43PGQ_20250127T075517\\blue.tif",
+        "green": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250127T051009_R019_T43PGQ_20250127T075517\\green.tif",
+        "red": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250127T051009_R019_T43PGQ_20250127T075517\\red.tif",
+        "nir08": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250127T051009_R019_T43PGQ_20250127T075517\\nir08.tif",
+        "swir16": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250127T051009_R019_T43PGQ_20250127T075517\\swir16.tif",
+        "swir22": "phase_03\\sen2cor_staged\\S2B_MSIL2A_20250127T051009_R019_T43PGQ_20250127T075517\\swir22.tif"
+      }
+    }
+  ],
+  "source": "Sentinel-2 Sen2Cor",
+  "aot_threshold": 0.3,
+  "status": "candidate_requires_cross_sensor_validation",
+  "selection": "Greedy quality coverage; minimum six dates, maximum ten. Not a complete seasonal census."
+}

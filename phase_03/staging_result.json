@@ -1,0 +1,11 @@
+{
+  "requested_scenes": 67,
+  "staged_scenes": 66,
+  "errors": [
+    {
+      "id": "LC09_L2SP_143051_20250125_20250128_02_T1_SR",
+      "error_type": "RasterioIOError"
+    }
+  ],
+  "complete": false
+}

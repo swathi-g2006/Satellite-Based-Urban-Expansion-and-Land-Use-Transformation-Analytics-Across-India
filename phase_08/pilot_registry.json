@@ -1,0 +1,185 @@
+{
+  "scope": "Five-city pilot only; national rollout requires a separate sponsor decision",
+  "cities": [
+    {
+      "city_id": "bengaluru",
+      "name": "Bengaluru",
+      "wave": 0,
+      "aoi_file": "phase_01/bengaluru_study_aoi_v1.geojson",
+      "aoi_sha256": "0b1ffecefc2d4a39338d4e0b4a8ac43c8c3ec52b0ac16a7bd9aa500471f25ac4",
+      "boundary_type": "project-defined envelope, not a municipal boundary",
+      "aoi_provenance": {
+        "source_file": "phase_01/bengaluru_study_aoi_v1.geojson",
+        "source_sha256": "0b1ffecefc2d4a39338d4e0b4a8ac43c8c3ec52b0ac16a7bd9aa500471f25ac4"
+      },
+      "epochs": [
+        2010,
+        2015,
+        2020,
+        2025,
+        2026
+      ],
+      "season": {
+        "start": "01-01",
+        "end": "03-31",
+        "status": "baseline_under_quality_review"
+      },
+      "classification_root": "phase_04/outputs",
+      "composite_roots": [
+        "phase_03/outputs",
+        "phase_03/outputs_sen2cor"
+      ],
+      "change_root": "phase_05/outputs",
+      "dependencies": [],
+      "paid_processing_authorized": false,
+      "spend_limit_inr": 0,
+      "enabled_for_deployment": false
+    },
+    {
+      "city_id": "delhi",
+      "name": "Delhi",
+      "wave": 1,
+      "aoi_file": "phase_08/aois/delhi.geojson",
+      "aoi_sha256": "f26055c2b0b501bf2f304d34515d0d7dbda846ef672d6fc689701a8113eef319",
+      "boundary_type": "project-defined envelope, not a municipal boundary",
+      "aoi_provenance": {
+        "source_file": "phase_02/expansion_study_aois_v1.geojson",
+        "source_sha256": "ffd0d93fc79c26e52c0950c87a8755686e8848ed0bad9e97ee914349fdf541d2"
+      },
+      "epochs": [
+        2010,
+        2015,
+        2020,
+        2025,
+        2026
+      ],
+      "season": {
+        "start": "01-01",
+        "end": "03-31",
+        "status": "candidate_requires_city_specific_feasibility"
+      },
+      "classification_root": "phase_04/cities/delhi/outputs",
+      "composite_roots": [
+        "phase_03/cities/delhi/outputs"
+      ],
+      "change_root": "phase_05/cities/delhi/outputs",
+      "dependencies": [
+        "bengaluru_validated_pilot"
+      ],
+      "paid_processing_authorized": false,
+      "spend_limit_inr": 0,
+      "enabled_for_deployment": false
+    },
+    {
+      "city_id": "mumbai",
+      "name": "Mumbai",
+      "wave": 1,
+      "aoi_file": "phase_08/aois/mumbai.geojson",
+      "aoi_sha256": "1034b40ee60c5b6b9457b52025e218c9520288446211035472f92d2678c577c4",
+      "boundary_type": "project-defined envelope, not a municipal boundary",
+      "aoi_provenance": {
+        "source_file": "phase_02/expansion_study_aois_v1.geojson",
+        "source_sha256": "ffd0d93fc79c26e52c0950c87a8755686e8848ed0bad9e97ee914349fdf541d2"
+      },
+      "epochs": [
+        2010,
+        2015,
+        2020,
+        2025,
+        2026
+      ],
+      "season": {
+        "start": "01-01",
+        "end": "03-31",
+        "status": "candidate_requires_city_specific_feasibility"
+      },
+      "classification_root": "phase_04/cities/mumbai/outputs",
+      "composite_roots": [
+        "phase_03/cities/mumbai/outputs"
+      ],
+      "change_root": "phase_05/cities/mumbai/outputs",
+      "dependencies": [
+        "bengaluru_validated_pilot"
+      ],
+      "paid_processing_authorized": false,
+      "spend_limit_inr": 0,
+      "enabled_for_deployment": false
+    },
+    {
+      "city_id": "hyderabad",
+      "name": "Hyderabad",
+      "wave": 1,
+      "aoi_file": "phase_08/aois/hyderabad.geojson",
+      "aoi_sha256": "9be37c4934766790af000a1e4ac8a5e5a286a25b41f2aac664623f466182f389",
+      "boundary_type": "project-defined envelope, not a municipal boundary",
+      "aoi_provenance": {
+        "source_file": "phase_02/expansion_study_aois_v1.geojson",
+        "source_sha256": "ffd0d93fc79c26e52c0950c87a8755686e8848ed0bad9e97ee914349fdf541d2"
+      },
+      "epochs": [
+        2010,
+        2015,
+        2020,
+        2025,
+        2026
+      ],
+      "season": {
+        "start": "01-01",
+        "end": "03-31",
+        "status": "candidate_requires_city_specific_feasibility"
+      },
+      "classification_root": "phase_04/cities/hyderabad/outputs",
+      "composite_roots": [
+        "phase_03/cities/hyderabad/outputs"
+      ],
+      "change_root": "phase_05/cities/hyderabad/outputs",
+      "dependencies": [
+        "bengaluru_validated_pilot"
+      ],
+      "paid_processing_authorized": false,
+      "spend_limit_inr": 0,
+      "enabled_for_deployment": false
+    },
+    {
+      "city_id": "pune",
+      "name": "Pune",
+      "wave": 1,
+      "aoi_file": "phase_08/aois/pune.geojson",
+      "aoi_sha256": "10095a1cfba3c5477b5db720cabfe09609aeb95834d2d59ece3e02bb8a8a4e57",
+      "boundary_type": "project-defined envelope, not a municipal boundary",
+      "aoi_provenance": {
+        "source_file": "phase_02/expansion_study_aois_v1.geojson",
+        "source_sha256": "ffd0d93fc79c26e52c0950c87a8755686e8848ed0bad9e97ee914349fdf541d2"
+      },
+      "epochs": [
+        2010,
+        2015,
+        2020,
+        2025,
+        2026
+      ],
+      "season": {
+        "start": "01-01",
+        "end": "03-31",
+        "status": "candidate_requires_city_specific_feasibility"
+      },
+      "classification_root": "phase_04/cities/pune/outputs",
+      "composite_roots": [
+        "phase_03/cities/pune/outputs"
+      ],
+      "change_root": "phase_05/cities/pune/outputs",
+      "dependencies": [
+        "bengaluru_validated_pilot"
+      ],
+      "paid_processing_authorized": false,
+      "spend_limit_inr": 0,
+      "enabled_for_deployment": false
+    }
+  ],
+  "execution_policy": {
+    "automatic_processing": false,
+    "external_requests_in_default_assessment": false,
+    "max_simultaneous_city_jobs": 1,
+    "default_paid_spend_inr": 0
+  }
+}

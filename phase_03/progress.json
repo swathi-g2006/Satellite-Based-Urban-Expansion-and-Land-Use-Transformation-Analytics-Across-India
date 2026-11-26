@@ -1,0 +1,80 @@
+{
+  "phase": 3,
+  "status": "technical_preprocessing_complete_scientific_acceptance_pending",
+  "technical_inputs_complete": true,
+  "independent_scientific_acceptance": false,
+  "epochs": [
+    {
+      "year": 2010,
+      "coverage_pct": 99.94852596806655,
+      "technical_checks_pass": true
+    },
+    {
+      "year": 2015,
+      "coverage_pct": 99.75862965058204,
+      "technical_checks_pass": true
+    },
+    {
+      "year": 2020,
+      "coverage_pct": 90.84862868726447,
+      "technical_checks_pass": true
+    },
+    {
+      "year": 2025,
+      "coverage_pct": 99.69598279926771,
+      "technical_checks_pass": true
+    },
+    {
+      "year": 2026,
+      "coverage_pct": 99.5446399907455,
+      "technical_checks_pass": true
+    }
+  ],
+  "pairs": [
+    {
+      "years": [
+        2010,
+        2015
+      ],
+      "common_feature_coverage_pct": 99.71872375193678,
+      "coverage_gate_pass": true
+    },
+    {
+      "years": [
+        2015,
+        2020
+      ],
+      "common_feature_coverage_pct": 90.79022625895516,
+      "coverage_gate_pass": true
+    },
+    {
+      "years": [
+        2020,
+        2025
+      ],
+      "common_feature_coverage_pct": 90.57111832431845,
+      "coverage_gate_pass": true
+    },
+    {
+      "years": [
+        2025,
+        2026
+      ],
+      "common_feature_coverage_pct": 99.44408461631768,
+      "coverage_gate_pass": true
+    },
+    {
+      "years": [
+        2010,
+        2026
+      ],
+      "common_feature_coverage_pct": 99.49822181562685,
+      "coverage_gate_pass": true
+    }
+  ],
+  "reference": "phase_03/bengaluru_technical_acceptance.json",
+  "remaining": [
+    "Independent temporal and scientific source review before analytical release",
+    "Reference-based classification and change validation in Phases 2, 4 and 5"
+  ]
+}

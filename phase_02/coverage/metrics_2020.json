@@ -1,0 +1,15 @@
+{
+  "year": 2020,
+  "selected_scenes": 10,
+  "processed_scenes": 10,
+  "unique_acquisition_dates": 10,
+  "aoi_grid_pixels": 4806307,
+  "at_least_one_QA_valid_observation_pct": 99.9997295220634,
+  "at_least_three_QA_valid_observations_pct": 99.97963093077492,
+  "minimum_observations_inside_aoi": 0,
+  "median_observations_inside_aoi": 6.0,
+  "qa_coverage_gate_pass": true,
+  "elapsed_seconds": 21.03,
+  "errors": [],
+  "spectral_and_aerosol_checks": "not_yet_assessed"
+}

@@ -1,0 +1,77 @@
+{
+  "status": "working_provisional_demonstration_verified",
+  "spatial_proxy_split_buffer_pass": true,
+  "epochs": [
+    {
+      "year": 2010,
+      "coverage_pct": 99.94852596806655,
+      "checks_passed": true
+    },
+    {
+      "year": 2015,
+      "coverage_pct": 99.75862965058204,
+      "checks_passed": true
+    },
+    {
+      "year": 2020,
+      "coverage_pct": 90.84862868726447,
+      "checks_passed": true
+    },
+    {
+      "year": 2025,
+      "coverage_pct": 99.69598279926771,
+      "checks_passed": true
+    },
+    {
+      "year": 2026,
+      "coverage_pct": 99.5446399907455,
+      "checks_passed": true
+    }
+  ],
+  "comparisons": [
+    {
+      "pair": [
+        2010,
+        2015
+      ],
+      "common_coverage_pct": 99.71875082589992,
+      "checks_passed": true
+    },
+    {
+      "pair": [
+        2015,
+        2020
+      ],
+      "common_coverage_pct": 90.79024133517723,
+      "checks_passed": true
+    },
+    {
+      "pair": [
+        2020,
+        2025
+      ],
+      "common_coverage_pct": 90.57113886272855,
+      "checks_passed": true
+    },
+    {
+      "pair": [
+        2025,
+        2026
+      ],
+      "common_coverage_pct": 99.44409144053365,
+      "checks_passed": true
+    },
+    {
+      "pair": [
+        2010,
+        2026
+      ],
+      "common_coverage_pct": 99.49822736363822,
+      "checks_passed": true
+    }
+  ],
+  "sample_proxy_agreement": 0.6801111111111111,
+  "stratum_weighted_proxy_agreement": 0.6299261023436019,
+  "independent_ground_truth_accuracy_established": false,
+  "scientific_release_approved": false
+}

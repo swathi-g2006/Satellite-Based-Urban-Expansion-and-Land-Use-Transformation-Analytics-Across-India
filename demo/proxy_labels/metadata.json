@@ -1,0 +1,27 @@
+{
+  "source": "ESA WorldCover 2020 v100 and 2021 v200",
+  "license": "CC-BY-4.0",
+  "attribution": "ESA WorldCover project 2020/2021; contains modified Copernicus Sentinel data processed by ESA WorldCover consortium",
+  "url": "https://esa-worldcover.org/en/data-access",
+  "mapping": {
+    "10": 3,
+    "20": 3,
+    "30": 4,
+    "40": 2,
+    "50": 1,
+    "60": 6,
+    "80": 5
+  },
+  "class_counts": {
+    "1": 823704,
+    "2": 1646589,
+    "3": 1021950,
+    "4": 106639,
+    "5": 21391,
+    "6": 33337
+  },
+  "interpretation": "Agreement after six-class crosswalk is used as machine-generated training labels, not verified unchanged land or independent reference truth",
+  "exclusions": "Snow/ice, wetlands, mangroves, moss/lichen, nodata and disagreeing classes excluded",
+  "resampling": "Server-side mode aggregation (2048px crop cap, approximately 32m), followed by nearest categorical alignment to the frozen 30m grid; no added spatial detail",
+  "proxy_sha256": "e5ea244e387d5d9a40373b72993011222a256296fc65c4689786bfe4c9b8f228"
+}

@@ -1,0 +1,13 @@
+{
+  "approved_for_change_analysis": false,
+  "before_epoch_date": null,
+  "after_epoch_date": null,
+  "before_sha256": null,
+  "after_sha256": null,
+  "aoi_sha256": null,
+  "taxonomy_sha256": null,
+  "seasonal_compatibility_reviewed": false,
+  "sensor_consistency_reviewed": false,
+  "reviewer": null,
+  "review_notes": []
+}

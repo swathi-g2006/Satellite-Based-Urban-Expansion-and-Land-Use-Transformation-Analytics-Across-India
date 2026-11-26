@@ -1,0 +1,419 @@
+{
+  "status": "complete",
+  "aoi_file": "phase_02/expansion_study_aois_v1.geojson",
+  "aoi_sha256": "ffd0d93fc79c26e52c0950c87a8755686e8848ed0bad9e97ee914349fdf541d2",
+  "results": [
+    {
+      "city": "Delhi",
+      "year": 2010,
+      "status": "complete",
+      "bbox": [
+        76.9,
+        28.3,
+        77.5,
+        28.9
+      ],
+      "query_url": "https://landsatlook.usgs.gov/stac-server/search?collections=landsat-c2l2-sr&bbox=76.9%2C28.3%2C77.5%2C28.9&datetime=2010-01-01T00%3A00%3A00Z%2F2010-12-31T23%3A59%3A59Z&limit=500",
+      "annual_records": 88,
+      "january_march_tier1_records": 21,
+      "preferred_season_records": 21,
+      "platform_counts": {
+        "LANDSAT_7": 12,
+        "LANDSAT_5": 9
+      },
+      "pixel_coverage": "not_assessed",
+      "extent_area_km2": 3902.533292082428
+    },
+    {
+      "city": "Delhi",
+      "year": 2015,
+      "status": "complete",
+      "bbox": [
+        76.9,
+        28.3,
+        77.5,
+        28.9
+      ],
+      "query_url": "https://landsatlook.usgs.gov/stac-server/search?collections=landsat-c2l2-sr&bbox=76.9%2C28.3%2C77.5%2C28.9&datetime=2015-01-01T00%3A00%3A00Z%2F2015-12-31T23%3A59%3A59Z&limit=500",
+      "annual_records": 137,
+      "january_march_tier1_records": 30,
+      "preferred_season_records": 15,
+      "platform_counts": {
+        "LANDSAT_8": 15
+      },
+      "pixel_coverage": "not_assessed",
+      "extent_area_km2": 3902.533292082428
+    },
+    {
+      "city": "Delhi",
+      "year": 2020,
+      "status": "complete",
+      "bbox": [
+        76.9,
+        28.3,
+        77.5,
+        28.9
+      ],
+      "query_url": "https://landsatlook.usgs.gov/stac-server/search?collections=landsat-c2l2-sr&bbox=76.9%2C28.3%2C77.5%2C28.9&datetime=2020-01-01T00%3A00%3A00Z%2F2020-12-31T23%3A59%3A59Z&limit=500",
+      "annual_records": 135,
+      "january_march_tier1_records": 32,
+      "preferred_season_records": 16,
+      "platform_counts": {
+        "LANDSAT_8": 16
+      },
+      "pixel_coverage": "not_assessed",
+      "extent_area_km2": 3902.533292082428
+    },
+    {
+      "city": "Delhi",
+      "year": 2025,
+      "status": "complete",
+      "bbox": [
+        76.9,
+        28.3,
+        77.5,
+        28.9
+      ],
+      "query_url": "https://landsatlook.usgs.gov/stac-server/search?collections=landsat-c2l2-sr&bbox=76.9%2C28.3%2C77.5%2C28.9&datetime=2025-01-01T00%3A00%3A00Z%2F2025-12-31T23%3A59%3A59Z&limit=500",
+      "annual_records": 135,
+      "january_march_tier1_records": 32,
+      "preferred_season_records": 32,
+      "platform_counts": {
+        "LANDSAT_8": 16,
+        "LANDSAT_9": 16
+      },
+      "pixel_coverage": "not_assessed",
+      "extent_area_km2": 3902.533292082428
+    },
+    {
+      "city": "Delhi",
+      "year": 2026,
+      "status": "complete",
+      "bbox": [
+        76.9,
+        28.3,
+        77.5,
+        28.9
+      ],
+      "query_url": "https://landsatlook.usgs.gov/stac-server/search?collections=landsat-c2l2-sr&bbox=76.9%2C28.3%2C77.5%2C28.9&datetime=2026-01-01T00%3A00%3A00Z%2F2026-11-22T23%3A59%3A59Z&limit=500",
+      "annual_records": 121,
+      "january_march_tier1_records": 31,
+      "preferred_season_records": 31,
+      "platform_counts": {
+        "LANDSAT_8": 17,
+        "LANDSAT_9": 14
+      },
+      "pixel_coverage": "not_assessed",
+      "extent_area_km2": 3902.533292082428
+    },
+    {
+      "city": "Mumbai",
+      "year": 2010,
+      "status": "complete",
+      "bbox": [
+        72.7,
+        18.8,
+        73.2,
+        19.5
+      ],
+      "query_url": "https://landsatlook.usgs.gov/stac-server/search?collections=landsat-c2l2-sr&bbox=72.7%2C18.8%2C73.2%2C19.5&datetime=2010-01-01T00%3A00%3A00Z%2F2010-12-31T23%3A59%3A59Z&limit=500",
+      "annual_records": 53,
+      "january_march_tier1_records": 18,
+      "preferred_season_records": 18,
+      "platform_counts": {
+        "LANDSAT_5": 6,
+        "LANDSAT_7": 12
+      },
+      "pixel_coverage": "not_assessed",
+      "extent_area_km2": 4075.63646057988
+    },
+    {
+      "city": "Mumbai",
+      "year": 2015,
+      "status": "complete",
+      "bbox": [
+        72.7,
+        18.8,
+        73.2,
+        19.5
+      ],
+      "query_url": "https://landsatlook.usgs.gov/stac-server/search?collections=landsat-c2l2-sr&bbox=72.7%2C18.8%2C73.2%2C19.5&datetime=2015-01-01T00%3A00%3A00Z%2F2015-12-31T23%3A59%3A59Z&limit=500",
+      "annual_records": 126,
+      "january_march_tier1_records": 35,
+      "preferred_season_records": 18,
+      "platform_counts": {
+        "LANDSAT_8": 18
+      },
+      "pixel_coverage": "not_assessed",
+      "extent_area_km2": 4075.63646057988
+    },
+    {
+      "city": "Mumbai",
+      "year": 2020,
+      "status": "complete",
+      "bbox": [
+        72.7,
+        18.8,
+        73.2,
+        19.5
+      ],
+      "query_url": "https://landsatlook.usgs.gov/stac-server/search?collections=landsat-c2l2-sr&bbox=72.7%2C18.8%2C73.2%2C19.5&datetime=2020-01-01T00%3A00%3A00Z%2F2020-12-31T23%3A59%3A59Z&limit=500",
+      "annual_records": 133,
+      "january_march_tier1_records": 33,
+      "preferred_season_records": 17,
+      "platform_counts": {
+        "LANDSAT_8": 17
+      },
+      "pixel_coverage": "not_assessed",
+      "extent_area_km2": 4075.63646057988
+    },
+    {
+      "city": "Mumbai",
+      "year": 2025,
+      "status": "complete",
+      "bbox": [
+        72.7,
+        18.8,
+        73.2,
+        19.5
+      ],
+      "query_url": "https://landsatlook.usgs.gov/stac-server/search?collections=landsat-c2l2-sr&bbox=72.7%2C18.8%2C73.2%2C19.5&datetime=2025-01-01T00%3A00%3A00Z%2F2025-12-31T23%3A59%3A59Z&limit=500",
+      "annual_records": 137,
+      "january_march_tier1_records": 33,
+      "preferred_season_records": 33,
+      "platform_counts": {
+        "LANDSAT_9": 16,
+        "LANDSAT_8": 17
+      },
+      "pixel_coverage": "not_assessed",
+      "extent_area_km2": 4075.63646057988
+    },
+    {
+      "city": "Mumbai",
+      "year": 2026,
+      "status": "complete",
+      "bbox": [
+        72.7,
+        18.8,
+        73.2,
+        19.5
+      ],
+      "query_url": "https://landsatlook.usgs.gov/stac-server/search?collections=landsat-c2l2-sr&bbox=72.7%2C18.8%2C73.2%2C19.5&datetime=2026-01-01T00%3A00%3A00Z%2F2026-11-22T23%3A59%3A59Z&limit=500",
+      "annual_records": 119,
+      "january_march_tier1_records": 33,
+      "preferred_season_records": 33,
+      "platform_counts": {
+        "LANDSAT_9": 16,
+        "LANDSAT_8": 17
+      },
+      "pixel_coverage": "not_assessed",
+      "extent_area_km2": 4075.63646057988
+    },
+    {
+      "city": "Hyderabad",
+      "year": 2010,
+      "status": "complete",
+      "bbox": [
+        78.1,
+        17.1,
+        78.8,
+        17.8
+      ],
+      "query_url": "https://landsatlook.usgs.gov/stac-server/search?collections=landsat-c2l2-sr&bbox=78.1%2C17.1%2C78.8%2C17.8&datetime=2010-01-01T00%3A00%3A00Z%2F2010-12-31T23%3A59%3A59Z&limit=500",
+      "annual_records": 31,
+      "january_march_tier1_records": 14,
+      "preferred_season_records": 14,
+      "platform_counts": {
+        "LANDSAT_5": 6,
+        "LANDSAT_7": 8
+      },
+      "pixel_coverage": "not_assessed",
+      "extent_area_km2": 5760.823464246551
+    },
+    {
+      "city": "Hyderabad",
+      "year": 2015,
+      "status": "complete",
+      "bbox": [
+        78.1,
+        17.1,
+        78.8,
+        17.8
+      ],
+      "query_url": "https://landsatlook.usgs.gov/stac-server/search?collections=landsat-c2l2-sr&bbox=78.1%2C17.1%2C78.8%2C17.8&datetime=2015-01-01T00%3A00%3A00Z%2F2015-12-31T23%3A59%3A59Z&limit=500",
+      "annual_records": 44,
+      "january_march_tier1_records": 10,
+      "preferred_season_records": 4,
+      "platform_counts": {
+        "LANDSAT_8": 4
+      },
+      "pixel_coverage": "not_assessed",
+      "extent_area_km2": 5760.823464246551
+    },
+    {
+      "city": "Hyderabad",
+      "year": 2020,
+      "status": "complete",
+      "bbox": [
+        78.1,
+        17.1,
+        78.8,
+        17.8
+      ],
+      "query_url": "https://landsatlook.usgs.gov/stac-server/search?collections=landsat-c2l2-sr&bbox=78.1%2C17.1%2C78.8%2C17.8&datetime=2020-01-01T00%3A00%3A00Z%2F2020-12-31T23%3A59%3A59Z&limit=500",
+      "annual_records": 68,
+      "january_march_tier1_records": 16,
+      "preferred_season_records": 6,
+      "platform_counts": {
+        "LANDSAT_8": 6
+      },
+      "pixel_coverage": "not_assessed",
+      "extent_area_km2": 5760.823464246551
+    },
+    {
+      "city": "Hyderabad",
+      "year": 2025,
+      "status": "complete",
+      "bbox": [
+        78.1,
+        17.1,
+        78.8,
+        17.8
+      ],
+      "query_url": "https://landsatlook.usgs.gov/stac-server/search?collections=landsat-c2l2-sr&bbox=78.1%2C17.1%2C78.8%2C17.8&datetime=2025-01-01T00%3A00%3A00Z%2F2025-12-31T23%3A59%3A59Z&limit=500",
+      "annual_records": 46,
+      "january_march_tier1_records": 11,
+      "preferred_season_records": 11,
+      "platform_counts": {
+        "LANDSAT_8": 6,
+        "LANDSAT_9": 5
+      },
+      "pixel_coverage": "not_assessed",
+      "extent_area_km2": 5760.823464246551
+    },
+    {
+      "city": "Hyderabad",
+      "year": 2026,
+      "status": "complete",
+      "bbox": [
+        78.1,
+        17.1,
+        78.8,
+        17.8
+      ],
+      "query_url": "https://landsatlook.usgs.gov/stac-server/search?collections=landsat-c2l2-sr&bbox=78.1%2C17.1%2C78.8%2C17.8&datetime=2026-01-01T00%3A00%3A00Z%2F2026-11-22T23%3A59%3A59Z&limit=500",
+      "annual_records": 42,
+      "january_march_tier1_records": 11,
+      "preferred_season_records": 11,
+      "platform_counts": {
+        "LANDSAT_9": 6,
+        "LANDSAT_8": 5
+      },
+      "pixel_coverage": "not_assessed",
+      "extent_area_km2": 5760.823464246551
+    },
+    {
+      "city": "Pune",
+      "year": 2010,
+      "status": "complete",
+      "bbox": [
+        73.55,
+        18.25,
+        74.15,
+        18.85
+      ],
+      "query_url": "https://landsatlook.usgs.gov/stac-server/search?collections=landsat-c2l2-sr&bbox=73.55%2C18.25%2C74.15%2C18.85&datetime=2010-01-01T00%3A00%3A00Z%2F2010-12-31T23%3A59%3A59Z&limit=500",
+      "annual_records": 17,
+      "january_march_tier1_records": 6,
+      "preferred_season_records": 6,
+      "platform_counts": {
+        "LANDSAT_5": 4,
+        "LANDSAT_7": 2
+      },
+      "pixel_coverage": "not_assessed",
+      "extent_area_km2": 4206.752186043716
+    },
+    {
+      "city": "Pune",
+      "year": 2015,
+      "status": "complete",
+      "bbox": [
+        73.55,
+        18.25,
+        74.15,
+        18.85
+      ],
+      "query_url": "https://landsatlook.usgs.gov/stac-server/search?collections=landsat-c2l2-sr&bbox=73.55%2C18.25%2C74.15%2C18.85&datetime=2015-01-01T00%3A00%3A00Z%2F2015-12-31T23%3A59%3A59Z&limit=500",
+      "annual_records": 66,
+      "january_march_tier1_records": 17,
+      "preferred_season_records": 12,
+      "platform_counts": {
+        "LANDSAT_8": 12
+      },
+      "pixel_coverage": "not_assessed",
+      "extent_area_km2": 4206.752186043716
+    },
+    {
+      "city": "Pune",
+      "year": 2020,
+      "status": "complete",
+      "bbox": [
+        73.55,
+        18.25,
+        74.15,
+        18.85
+      ],
+      "query_url": "https://landsatlook.usgs.gov/stac-server/search?collections=landsat-c2l2-sr&bbox=73.55%2C18.25%2C74.15%2C18.85&datetime=2020-01-01T00%3A00%3A00Z%2F2020-12-31T23%3A59%3A59Z&limit=500",
+      "annual_records": 67,
+      "january_march_tier1_records": 16,
+      "preferred_season_records": 10,
+      "platform_counts": {
+        "LANDSAT_8": 10
+      },
+      "pixel_coverage": "not_assessed",
+      "extent_area_km2": 4206.752186043716
+    },
+    {
+      "city": "Pune",
+      "year": 2025,
+      "status": "complete",
+      "bbox": [
+        73.55,
+        18.25,
+        74.15,
+        18.85
+      ],
+      "query_url": "https://landsatlook.usgs.gov/stac-server/search?collections=landsat-c2l2-sr&bbox=73.55%2C18.25%2C74.15%2C18.85&datetime=2025-01-01T00%3A00%3A00Z%2F2025-12-31T23%3A59%3A59Z&limit=500",
+      "annual_records": 90,
+      "january_march_tier1_records": 22,
+      "preferred_season_records": 22,
+      "platform_counts": {
+        "LANDSAT_9": 12,
+        "LANDSAT_8": 10
+      },
+      "pixel_coverage": "not_assessed",
+      "extent_area_km2": 4206.752186043716
+    },
+    {
+      "city": "Pune",
+      "year": 2026,
+      "status": "complete",
+      "bbox": [
+        73.55,
+        18.25,
+        74.15,
+        18.85
+      ],
+      "query_url": "https://landsatlook.usgs.gov/stac-server/search?collections=landsat-c2l2-sr&bbox=73.55%2C18.25%2C74.15%2C18.85&datetime=2026-01-01T00%3A00%3A00Z%2F2026-11-22T23%3A59%3A59Z&limit=500",
+      "annual_records": 77,
+      "january_march_tier1_records": 22,
+      "preferred_season_records": 22,
+      "platform_counts": {
+        "LANDSAT_9": 12,
+        "LANDSAT_8": 10
+      },
+      "pixel_coverage": "not_assessed",
+      "extent_area_km2": 4206.752186043716
+    }
+  ]
+}

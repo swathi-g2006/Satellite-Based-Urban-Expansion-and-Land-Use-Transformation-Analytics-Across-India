@@ -1,0 +1,56 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "aoi_id": "bengaluru-study-v1",
+        "name": "Bengaluru fixed study envelope",
+        "boundary_version": "1.0",
+        "boundary_type": "project_defined_rectangle",
+        "official_administrative_boundary": false,
+        "selection_basis": "Fixed Bengaluru and surrounding study envelope selected under user instruction to complete Phase 1",
+        "bbox_crs84": [
+          77.3,
+          12.7,
+          77.9,
+          13.3
+        ],
+        "applies_to_years": [
+          2010,
+          2015,
+          2020,
+          2025,
+          2026
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.3,
+              12.7
+            ],
+            [
+              77.9,
+              12.7
+            ],
+            [
+              77.9,
+              13.3
+            ],
+            [
+              77.3,
+              13.3
+            ],
+            [
+              77.3,
+              12.7
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

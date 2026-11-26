@@ -1,0 +1,32 @@
+[
+  {
+    "year": 2010,
+    "additional_scenes": 7,
+    "additional_dates": 7,
+    "quality_only_coverage_upper_bound_pct": 99.97607310560895
+  },
+  {
+    "year": 2015,
+    "additional_scenes": 21,
+    "additional_dates": 21,
+    "quality_only_coverage_upper_bound_pct": 99.99288434966805
+  },
+  {
+    "year": 2020,
+    "additional_scenes": 11,
+    "additional_dates": 11,
+    "quality_only_coverage_upper_bound_pct": 91.80256275764324
+  },
+  {
+    "year": 2025,
+    "additional_scenes": 19,
+    "additional_dates": 19,
+    "quality_only_coverage_upper_bound_pct": 82.54489361582604
+  },
+  {
+    "year": 2026,
+    "additional_scenes": 24,
+    "additional_dates": 24,
+    "quality_only_coverage_upper_bound_pct": 79.52800351704542
+  }
+]
