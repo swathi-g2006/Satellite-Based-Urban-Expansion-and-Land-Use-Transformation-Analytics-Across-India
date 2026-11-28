@@ -25,7 +25,7 @@ for y in [2010,2015,2020,2025,2026]:
  with rasterio.open(base/'quality_flags.tif') as s:q=s.read(1)
  valid=a>0;assert np.all(np.isfinite(p[valid])) and np.all((p[valid]>=0)&(p[valid]<=1));assert np.all(p[~valid]==-9999) and np.all(q[~valid]==255) and np.all((q[valid]&1)==1);assert int(valid.sum())==record['valid_pixels'];classes[y]=a;epoch.append({'year':y,'coverage_pct':record['classification_coverage_pct'],'checks_passed':True})
 checks=[]
-for a,b in [(2010,2015),(2015,2020),(2020,2025),(2025,2026),(2010,2026)]:
+for a,b in [(a,b) for i,a in enumerate([2010,2015,2020,2025,2026]) for b in [2010,2015,2020,2025,2026][i+1:]]:
  base=R/f'phase_05/demo_outputs/{a}_{b}';s=json.loads((base/'change_summary.json').read_text());assert s['provisional_demo'] and not s['headline_release_eligible'] and not s['independent_validation'];assert s['approval']['approved_for_change_analysis'] is False;assert s['pair_coverage_gate_pass'];m=np.asarray(s['transition_matrix_km2']);assert m.shape==(6,6) and np.all(np.isfinite(m)) and np.all(m>=0);assert np.isclose(m.sum(),s['common_valid_area_km2']);assert np.isclose(s['built_up_gain_km2']-s['built_up_loss_km2'],s['built_up_net_change_km2']);assert np.isclose(m[:,0].sum()-m[0,:].sum(),s['built_up_net_change_km2'])
  before,after=classes[a],classes[b];valid=(before>0)&(after>0);expected=np.zeros(before.shape,'uint8');expected[valid]=(before[valid]-1)*6+after[valid]
  with rasterio.open(base/'transitions.tif') as src:assert np.array_equal(src.read(1),expected)

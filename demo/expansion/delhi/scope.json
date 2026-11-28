@@ -1,0 +1,43 @@
+{
+  "authorization": "User requested same provisional maps and change analyses for all four additional cities",
+  "provisional": true,
+  "scientific_release_approved": false,
+  "configuration": {
+    "city_id": "delhi",
+    "aoi_file": "phase_08/aois/delhi.geojson",
+    "aoi_sha256": "f26055c2b0b501bf2f304d34515d0d7dbda846ef672d6fc689701a8113eef319",
+    "bbox_crs84": [
+      76.9,
+      28.3,
+      77.5,
+      28.9
+    ],
+    "grid": {
+      "crs": "EPSG:32643",
+      "resolution_m": 30,
+      "bounds": [
+        685230,
+        3131880,
+        745170,
+        3199500
+      ],
+      "width": 1998,
+      "height": 2254
+    },
+    "epochs": [
+      2010,
+      2015,
+      2020,
+      2025,
+      2026
+    ],
+    "season": {
+      "start": "01-01",
+      "end": "03-31",
+      "status": "candidate_requires_city_specific_feasibility"
+    },
+    "status": "prepared_grid_requires_city_acceptance",
+    "processing_authorized": false,
+    "note": "Configuration artifact only. Existing pilot processing scripts require explicit AOI/grid parameterization before use for another city."
+  }
+}

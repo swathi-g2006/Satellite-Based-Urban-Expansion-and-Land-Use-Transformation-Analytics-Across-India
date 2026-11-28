@@ -1,0 +1,216 @@
+{
+  "status": "three_city_dashboard_verified",
+  "comparisons": [
+    {
+      "city": "Bengaluru",
+      "exportEnabled": true,
+      "imagesLoaded": true,
+      "pair": "2010_2015",
+      "rows": 6
+    },
+    {
+      "city": "Bengaluru",
+      "exportEnabled": true,
+      "imagesLoaded": true,
+      "pair": "2010_2020",
+      "rows": 6
+    },
+    {
+      "city": "Bengaluru",
+      "exportEnabled": true,
+      "imagesLoaded": true,
+      "pair": "2010_2025",
+      "rows": 6
+    },
+    {
+      "city": "Bengaluru",
+      "exportEnabled": true,
+      "imagesLoaded": true,
+      "pair": "2010_2026",
+      "rows": 6
+    },
+    {
+      "city": "Bengaluru",
+      "exportEnabled": true,
+      "imagesLoaded": true,
+      "pair": "2015_2020",
+      "rows": 6
+    },
+    {
+      "city": "Bengaluru",
+      "exportEnabled": true,
+      "imagesLoaded": true,
+      "pair": "2015_2025",
+      "rows": 6
+    },
+    {
+      "city": "Bengaluru",
+      "exportEnabled": true,
+      "imagesLoaded": true,
+      "pair": "2015_2026",
+      "rows": 6
+    },
+    {
+      "city": "Bengaluru",
+      "exportEnabled": true,
+      "imagesLoaded": true,
+      "pair": "2020_2025",
+      "rows": 6
+    },
+    {
+      "city": "Bengaluru",
+      "exportEnabled": true,
+      "imagesLoaded": true,
+      "pair": "2020_2026",
+      "rows": 6
+    },
+    {
+      "city": "Bengaluru",
+      "exportEnabled": true,
+      "imagesLoaded": true,
+      "pair": "2025_2026",
+      "rows": 6
+    },
+    {
+      "city": "Delhi",
+      "exportEnabled": true,
+      "imagesLoaded": true,
+      "pair": "2010_2015",
+      "rows": 6
+    },
+    {
+      "city": "Delhi",
+      "exportEnabled": true,
+      "imagesLoaded": true,
+      "pair": "2010_2020",
+      "rows": 6
+    },
+    {
+      "city": "Delhi",
+      "exportEnabled": true,
+      "imagesLoaded": true,
+      "pair": "2010_2025",
+      "rows": 6
+    },
+    {
+      "city": "Delhi",
+      "exportEnabled": true,
+      "imagesLoaded": true,
+      "pair": "2010_2026",
+      "rows": 6
+    },
+    {
+      "city": "Delhi",
+      "exportEnabled": true,
+      "imagesLoaded": true,
+      "pair": "2015_2020",
+      "rows": 6
+    },
+    {
+      "city": "Delhi",
+      "exportEnabled": true,
+      "imagesLoaded": true,
+      "pair": "2015_2025",
+      "rows": 6
+    },
+    {
+      "city": "Delhi",
+      "exportEnabled": true,
+      "imagesLoaded": true,
+      "pair": "2015_2026",
+      "rows": 6
+    },
+    {
+      "city": "Delhi",
+      "exportEnabled": true,
+      "imagesLoaded": true,
+      "pair": "2020_2025",
+      "rows": 6
+    },
+    {
+      "city": "Delhi",
+      "exportEnabled": true,
+      "imagesLoaded": true,
+      "pair": "2020_2026",
+      "rows": 6
+    },
+    {
+      "city": "Delhi",
+      "exportEnabled": true,
+      "imagesLoaded": true,
+      "pair": "2025_2026",
+      "rows": 6
+    },
+    {
+      "city": "Mumbai",
+      "exportEnabled": true,
+      "imagesLoaded": true,
+      "pair": "2010_2015",
+      "rows": 6
+    },
+    {
+      "city": "Mumbai",
+      "exportEnabled": true,
+      "imagesLoaded": true,
+      "pair": "2010_2020",
+      "rows": 6
+    },
+    {
+      "city": "Mumbai",
+      "exportEnabled": true,
+      "imagesLoaded": true,
+      "pair": "2010_2025",
+      "rows": 6
+    },
+    {
+      "city": "Mumbai",
+      "exportEnabled": true,
+      "imagesLoaded": true,
+      "pair": "2010_2026",
+      "rows": 6
+    },
+    {
+      "city": "Mumbai",
+      "exportEnabled": true,
+      "imagesLoaded": true,
+      "pair": "2015_2020",
+      "rows": 6
+    },
+    {
+      "city": "Mumbai",
+      "exportEnabled": true,
+      "imagesLoaded": true,
+      "pair": "2015_2025",
+      "rows": 6
+    },
+    {
+      "city": "Mumbai",
+      "exportEnabled": true,
+      "imagesLoaded": true,
+      "pair": "2015_2026",
+      "rows": 6
+    },
+    {
+      "city": "Mumbai",
+      "exportEnabled": true,
+      "imagesLoaded": true,
+      "pair": "2020_2025",
+      "rows": 6
+    },
+    {
+      "city": "Mumbai",
+      "exportEnabled": true,
+      "imagesLoaded": true,
+      "pair": "2020_2026",
+      "rows": 6
+    },
+    {
+      "city": "Mumbai",
+      "exportEnabled": true,
+      "imagesLoaded": true,
+      "pair": "2025_2026",
+      "rows": 6
+    }
+  ],
+  "independent_validation": false
+}

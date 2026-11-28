@@ -1,0 +1,313 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "requestedRoute": "#compare",
+      "height": 740,
+      "pageFits": true,
+      "smallControls": [],
+      "tablesReadable": true,
+      "width": 320
+    },
+    {
+      "requestedRoute": "#timeline",
+      "height": 740,
+      "pageFits": true,
+      "smallControls": [],
+      "tablesReadable": true,
+      "width": 320
+    },
+    {
+      "requestedRoute": "#bengaluru-inspector",
+      "height": 740,
+      "pageFits": true,
+      "smallControls": [],
+      "tablesReadable": true,
+      "width": 320
+    },
+    {
+      "requestedRoute": "#quality",
+      "height": 740,
+      "pageFits": true,
+      "smallControls": [],
+      "tablesReadable": true,
+      "width": 320
+    },
+    {
+      "requestedRoute": "#transitions",
+      "height": 740,
+      "pageFits": true,
+      "smallControls": [],
+      "tablesReadable": true,
+      "width": 320
+    },
+    {
+      "requestedRoute": "#review",
+      "height": 740,
+      "pageFits": true,
+      "smallControls": [],
+      "tablesReadable": true,
+      "width": 320
+    },
+    {
+      "requestedRoute": "#compare",
+      "height": 844,
+      "pageFits": true,
+      "smallControls": [],
+      "tablesReadable": true,
+      "width": 390
+    },
+    {
+      "requestedRoute": "#timeline",
+      "height": 844,
+      "pageFits": true,
+      "smallControls": [],
+      "tablesReadable": true,
+      "width": 390
+    },
+    {
+      "requestedRoute": "#bengaluru-inspector",
+      "height": 844,
+      "pageFits": true,
+      "smallControls": [],
+      "tablesReadable": true,
+      "width": 390
+    },
+    {
+      "requestedRoute": "#quality",
+      "height": 844,
+      "pageFits": true,
+      "smallControls": [],
+      "tablesReadable": true,
+      "width": 390
+    },
+    {
+      "requestedRoute": "#transitions",
+      "height": 844,
+      "pageFits": true,
+      "smallControls": [],
+      "tablesReadable": true,
+      "width": 390
+    },
+    {
+      "requestedRoute": "#review",
+      "height": 844,
+      "pageFits": true,
+      "smallControls": [],
+      "tablesReadable": true,
+      "width": 390
+    },
+    {
+      "requestedRoute": "#compare",
+      "height": 1024,
+      "pageFits": true,
+      "smallControls": [],
+      "tablesReadable": true,
+      "width": 768
+    },
+    {
+      "requestedRoute": "#timeline",
+      "height": 1024,
+      "pageFits": true,
+      "smallControls": [],
+      "tablesReadable": true,
+      "width": 768
+    },
+    {
+      "requestedRoute": "#bengaluru-inspector",
+      "height": 1024,
+      "pageFits": true,
+      "smallControls": [],
+      "tablesReadable": true,
+      "width": 768
+    },
+    {
+      "requestedRoute": "#quality",
+      "height": 1024,
+      "pageFits": true,
+      "smallControls": [],
+      "tablesReadable": true,
+      "width": 768
+    },
+    {
+      "requestedRoute": "#transitions",
+      "height": 1024,
+      "pageFits": true,
+      "smallControls": [],
+      "tablesReadable": true,
+      "width": 768
+    },
+    {
+      "requestedRoute": "#review",
+      "height": 1024,
+      "pageFits": true,
+      "smallControls": [],
+      "tablesReadable": true,
+      "width": 768
+    },
+    {
+      "requestedRoute": "#compare",
+      "height": 390,
+      "pageFits": true,
+      "smallControls": [],
+      "tablesReadable": true,
+      "width": 844
+    },
+    {
+      "requestedRoute": "#timeline",
+      "height": 390,
+      "pageFits": true,
+      "smallControls": [],
+      "tablesReadable": true,
+      "width": 844
+    },
+    {
+      "requestedRoute": "#bengaluru-inspector",
+      "height": 390,
+      "pageFits": true,
+      "smallControls": [],
+      "tablesReadable": true,
+      "width": 844
+    },
+    {
+      "requestedRoute": "#quality",
+      "height": 390,
+      "pageFits": true,
+      "smallControls": [],
+      "tablesReadable": true,
+      "width": 844
+    },
+    {
+      "requestedRoute": "#transitions",
+      "height": 390,
+      "pageFits": true,
+      "smallControls": [],
+      "tablesReadable": true,
+      "width": 844
+    },
+    {
+      "requestedRoute": "#review",
+      "height": 390,
+      "pageFits": true,
+      "smallControls": [],
+      "tablesReadable": true,
+      "width": 844
+    },
+    {
+      "requestedRoute": "#compare",
+      "height": 768,
+      "pageFits": true,
+      "smallControls": [],
+      "tablesReadable": true,
+      "width": 1024
+    },
+    {
+      "requestedRoute": "#timeline",
+      "height": 768,
+      "pageFits": true,
+      "smallControls": [],
+      "tablesReadable": true,
+      "width": 1024
+    },
+    {
+      "requestedRoute": "#bengaluru-inspector",
+      "height": 768,
+      "pageFits": true,
+      "smallControls": [],
+      "tablesReadable": true,
+      "width": 1024
+    },
+    {
+      "requestedRoute": "#quality",
+      "height": 768,
+      "pageFits": true,
+      "smallControls": [],
+      "tablesReadable": true,
+      "width": 1024
+    },
+    {
+      "requestedRoute": "#transitions",
+      "height": 768,
+      "pageFits": true,
+      "smallControls": [],
+      "tablesReadable": true,
+      "width": 1024
+    },
+    {
+      "requestedRoute": "#review",
+      "height": 768,
+      "pageFits": true,
+      "smallControls": [],
+      "tablesReadable": true,
+      "width": 1024
+    }
+  ],
+  "layers": [
+    {
+      "layer": "vegetation",
+      "maps": [
+        {
+          "height": 303,
+          "width": 297
+        },
+        {
+          "height": 303,
+          "width": 297
+        }
+      ],
+      "pageFits": true
+    },
+    {
+      "layer": "classification",
+      "maps": [
+        {
+          "height": 303,
+          "width": 297
+        },
+        {
+          "height": 303,
+          "width": 297
+        }
+      ],
+      "pageFits": true
+    },
+    {
+      "layer": "probability",
+      "maps": [
+        {
+          "height": 303,
+          "width": 297
+        },
+        {
+          "height": 303,
+          "width": 297
+        }
+      ],
+      "pageFits": true
+    },
+    {
+      "layer": "all",
+      "maps": [
+        {
+          "height": 303,
+          "width": 297
+        },
+        {
+          "height": 303,
+          "width": 297
+        },
+        {
+          "height": 303,
+          "width": 297
+        },
+        {
+          "height": 303,
+          "width": 297
+        }
+      ],
+      "pageFits": true
+    }
+  ],
+  "expandedViewVerified": true,
+  "sectionNavigationVerified": true
+}

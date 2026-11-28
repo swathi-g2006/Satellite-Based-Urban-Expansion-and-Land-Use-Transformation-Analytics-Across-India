@@ -1,0 +1,36 @@
+{
+  "city": "mumbai",
+  "year": 2010,
+  "status": "provisional_seasonal_composite",
+  "coverage_pct": 98.70312317537362,
+  "coverage_gate_pass": true,
+  "scene_count": 5,
+  "observations": 5,
+  "observation_dates": [
+    "2010-01-19",
+    "2010-02-04",
+    "2010-03-08",
+    "2010-05-03",
+    "2010-05-11"
+  ],
+  "source": "USGS/NASA Landsat Collection 2 Level 2 via Microsoft Planetary Computer",
+  "method": "January-May representative QA-screened scene subset; same-date first-valid mosaics then per-band median; >=3 independent dates; exact 30m nearest grid alignment",
+  "mask": "QA fill/cloud/dilated cloud/shadow/snow/cirrus excluded; saturation excluded; L8/9 high aerosol excluded; L5/7 opacity <=500; >300 retained only for provisional demo and explicitly haze-flagged; no filling of missing pixels",
+  "haze_affected_valid_pixel_fraction": 0.837345301845911,
+  "aerosol_policy_note": "L5/7 opacity threshold raised from 300 to 500 after the strict policy left Delhi 2010 at about 78% coarse coverage. This is a disclosed demo concession, not validated atmospheric acceptance; per-pixel haze flags retained. L8/9 moderate aerosol also flagged.",
+  "independent_validation": false,
+  "aoi_sha256": "1034b40ee60c5b6b9457b52025e218c9520288446211035472f92d2678c577c4",
+  "source_ids": [
+    "LE07_L2SP_148047_20100119_02_T1",
+    "LE07_L2SP_148047_20100308_02_T1",
+    "LE07_L2SP_148047_20100204_02_T1",
+    "LT05_L2SP_148047_20100503_02_T1",
+    "LE07_L2SP_148047_20100511_02_T1"
+  ],
+  "output_sha256": {
+    "surface_reflectance.tif": "1368d3c1364c9a8aaf4a2b39b3b8b794ee914057106f9ab2d2e0f1bbe358ec9c",
+    "spectral_indices.tif": "f2e35c6380592c859331f6eaa8b479c88fc536055af0eadb453cff17b4d2bc8e",
+    "valid_observation_count.tif": "f0f4a4ff24b2e888639b4c8497aeb5a8326b65134b5977be3b08b3d902df1656",
+    "haze_affected.tif": "77153ca94c1062a5c48de799dbbe701ee3841362102d44132cd821d8def534b0"
+  }
+}

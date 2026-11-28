@@ -61,12 +61,17 @@
   "note": "Working demonstration completed using proxy labels. Independent scientific acceptance is not established.",
   "demo": {
     "complete": true,
-    "classified_epochs": 5,
-    "comparisons": 5,
-    "model_count": 1,
-    "independent_validation": false,
-    "scope": "demo/scope.json"
+    "cities": [
+      "bengaluru",
+      "delhi",
+      "mumbai"
+    ],
+    "model_count": 3,
+    "classified_epochs": 15,
+    "comparisons": 30,
+    "independent_validation": false
   },
   "scientific_remaining": [],
-  "ready_to_train_scope": "Independent reference-based production training only"
+  "ready_to_train_scope": "Independent reference-based production training only",
+  "current_demo_scope": "Bengaluru, Delhi and Mumbai only"
 }

@@ -99,3 +99,64 @@ input[type=range]{min-height:44px}
  .sidebar nav{contain:inline-size}
 }
 @media(max-width:720px){.simple-guide strong{white-space:normal}}
+
+/* Shared phone/tablet layout for every dashboard route. */
+.workspace>*,.panel-heading>*,.story-controls>*,.metrics article{min-width:0}
+.table-wrap{width:100%;border-radius:4px}
+.table-wrap:focus-visible{outline:3px solid #e5a233;outline-offset:3px}
+@media(max-width:950px){
+ .sidebar nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));overflow:visible;contain:none;padding:0;gap:6px}
+ .sidebar nav a{min-width:0;white-space:normal;overflow-wrap:anywhere;line-height:1.35;padding:10px 12px}
+}
+@media(max-width:720px){
+ .sidebar nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:14px}
+ .sidebar nav a{font-size:.875rem;border:1px solid #325267;min-height:48px}
+ main,.view-timeline main,.view-explore main{width:100%;margin-left:0;padding:16px}
+ header>div{min-width:0}
+ header>button{width:100%}
+ .controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding:14px}
+ .controls label:first-child{grid-column:1 / -1}
+ .controls .window{display:grid;grid-column:1 / -1;margin:0;padding:12px 0 0;border-left:0;border-top:1px solid var(--line)}
+ select,textarea,input:not([type=checkbox]):not([type=range]){font-size:16px}
+ button,select,summary{min-height:44px}
+ summary{padding:10px 0}
+ .panel-heading{align-items:stretch}
+ .panel-heading>button,.transition-panel .panel-heading>button{width:100%}
+ .chip{white-space:normal;max-width:100%}
+ .metrics strong{font-size:clamp(1.1rem,4.6vw,1.35rem);letter-spacing:-.4px}
+ .table-wrap table{min-width:560px}
+ #model-class-metrics table{min-width:440px}
+ .table-wrap th,.table-wrap td{padding:10px;overflow-wrap:normal}
+ .table-wrap::after{content:'Swipe sideways to see all columns';display:block;position:sticky;left:0;width:fit-content;max-width:100%;padding:10px 0;color:var(--muted);font-size:.8rem}
+ .source-card a{padding:10px 0;min-height:44px}
+ .note-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .note-actions button{padding:10px 8px}
+ #note-status{grid-column:1 / -1}
+ .layer-picker button{min-height:52px}
+ .inspect-expanded,.inspector:fullscreen{padding:16px;padding-bottom:max(16px,env(safe-area-inset-bottom))}
+}
+@media(max-width:360px){
+ main,.view-timeline main,.view-explore main{padding:12px}
+ .sidebar{padding:14px 12px}
+ .panel,.inspector{padding:12px}
+ .controls{grid-template-columns:minmax(0,1fr)}
+ .controls label{grid-column:1 / -1}
+ .note-actions{grid-template-columns:minmax(0,1fr)}
+ .map{min-height:0}
+}
+
+/* Preserve readable table columns at every card width, including desktop zoom. */
+.table-wrap{min-width:0;max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+.table-wrap table{width:100%;min-width:760px;table-layout:auto}
+.table-wrap th,.table-wrap td{white-space:nowrap;word-break:normal;overflow-wrap:normal;font-variant-numeric:tabular-nums}
+.table-wrap th:first-child{position:sticky;left:0;z-index:1;background:#edf3f6;text-align:left}
+#model-class-metrics table{min-width:540px}
+
+/* Expanded explorer stays within the mobile visual viewport. */
+body.inspect-open{overflow:hidden}
+.inspect-expanded{width:auto;max-width:none;height:100dvh;overscroll-behavior:contain}
+.table-wrap caption{text-align:left;padding:8px 0;white-space:normal}
+@media(max-width:950px){
+ .inspect-expanded .inspect-toolbar{position:sticky;top:0;z-index:6;background:#f2f5f7;padding:10px 0;border-bottom:1px solid var(--line)}
+ .inspect-expanded .inspect-toolbar button{background:#174d68;color:white}
+}

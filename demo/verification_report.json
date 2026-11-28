@@ -39,10 +39,50 @@
     },
     {
       "pair": [
+        2010,
+        2020
+      ],
+      "common_coverage_pct": 90.8231985006332,
+      "checks_passed": true
+    },
+    {
+      "pair": [
+        2010,
+        2025
+      ],
+      "common_coverage_pct": 99.64846854936566,
+      "checks_passed": true
+    },
+    {
+      "pair": [
+        2010,
+        2026
+      ],
+      "common_coverage_pct": 99.49822736363822,
+      "checks_passed": true
+    },
+    {
+      "pair": [
         2015,
         2020
       ],
       "common_coverage_pct": 90.79024133517723,
+      "checks_passed": true
+    },
+    {
+      "pair": [
+        2015,
+        2025
+      ],
+      "common_coverage_pct": 99.45813757535372,
+      "checks_passed": true
+    },
+    {
+      "pair": [
+        2015,
+        2026
+      ],
+      "common_coverage_pct": 99.30770908631582,
       "checks_passed": true
     },
     {
@@ -55,18 +95,18 @@
     },
     {
       "pair": [
-        2025,
+        2020,
         2026
       ],
-      "common_coverage_pct": 99.44409144053365,
+      "common_coverage_pct": 90.43933122749553,
       "checks_passed": true
     },
     {
       "pair": [
-        2010,
+        2025,
         2026
       ],
-      "common_coverage_pct": 99.49822736363822,
+      "common_coverage_pct": 99.44409144053365,
       "checks_passed": true
     }
   ],

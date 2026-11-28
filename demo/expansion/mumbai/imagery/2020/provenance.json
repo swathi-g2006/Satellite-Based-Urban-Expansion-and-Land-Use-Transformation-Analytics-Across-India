@@ -1,0 +1,46 @@
+{
+  "city": "mumbai",
+  "year": 2020,
+  "status": "provisional_seasonal_composite",
+  "coverage_pct": 34.05674169990223,
+  "coverage_gate_pass": false,
+  "scene_count": 9,
+  "observations": 7,
+  "observation_dates": [
+    "2020-01-23",
+    "2020-02-24",
+    "2020-04-12",
+    "2020-04-21",
+    "2020-04-28",
+    "2020-05-07",
+    "2020-05-23"
+  ],
+  "source": "USGS/NASA Landsat Collection 2 Level 2 via Microsoft Planetary Computer",
+  "method": "January-May representative QA-screened scene subset; same-date first-valid mosaics then per-band median; >=3 independent dates; exact 30m nearest grid alignment",
+  "mask": "QA fill/cloud/dilated cloud/shadow/snow/cirrus excluded; saturation excluded; L8/9 high aerosol excluded; L5/7 opacity <=500; >300 retained only for provisional demo and explicitly haze-flagged; no filling of missing pixels",
+  "haze_affected_valid_pixel_fraction": 0.9579979815696699,
+  "aerosol_policy_note": "L5/7 opacity threshold raised from 300 to 500 after the strict policy left Delhi 2010 at about 78% coarse coverage. This is a disclosed demo concession, not validated atmospheric acceptance; per-pixel haze flags retained. L8/9 moderate aerosol also flagged.",
+  "independent_validation": false,
+  "aoi_sha256": "1034b40ee60c5b6b9457b52025e218c9520288446211035472f92d2678c577c4",
+  "source_ids": [
+    "LC08_L2SP_147047_20200523_02_T1",
+    "LC08_L2SP_147047_20200507_02_T1",
+    "LC08_L2SP_148046_20200428_02_T1",
+    "LC08_L2SP_147047_20200421_02_T1",
+    "LC08_L2SP_148046_20200412_02_T1",
+    "LC08_L2SP_148047_20200224_02_T1",
+    "LC08_L2SP_148046_20200224_02_T1",
+    "LC08_L2SP_148047_20200123_02_T1",
+    "LC08_L2SP_148046_20200123_02_T1"
+  ],
+  "output_sha256": {
+    "surface_reflectance.tif": "47f85ecf07820411bc670628f7c6c39ef93b1486de44a1e961d4413b07a1a440",
+    "spectral_indices.tif": "53c26ce1eeb69061db5bd4c3700d3e374214716596dca24de345a2f78ccd0754",
+    "valid_observation_count.tif": "5236400ab54e8c898414686cde8948a981548e26f3fc029fffdc225d3e0f7b2f",
+    "haze_affected.tif": "a25cd977369491b4409c4a37e8cfa51454d34d4e0fc63582c2c7d0183905381e"
+  },
+  "rapid_demo": true,
+  "full_selected_season": false,
+  "completion_scope": "Provisional output generation only; incomplete spatial/seasonal support explicitly retained",
+  "rapid_selection_note": "Available verified scene subset; at most eight new scenes per missing epoch; no missing pixel filling"
+}

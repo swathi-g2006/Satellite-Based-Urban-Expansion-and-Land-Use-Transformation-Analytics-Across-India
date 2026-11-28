@@ -1,5 +1,6 @@
 """Common-footprint class transitions with geodesic pixel areas."""
 import sys,json,argparse,hashlib,csv
+from contextlib import nullcontext
 from pathlib import Path
 from datetime import date
 ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'.runtime/geospatial'))
@@ -30,6 +31,19 @@ def pixel_areas(src,window):
  lon=np.stack([c[0] for c in corners],axis=-1).reshape(-1,4);lat=np.stack([c[1] for c in corners],axis=-1).reshape(-1,4);geod=Geod(ellps='WGS84')
  return np.array([abs(geod.polygon_area_perimeter(x,y)[0]) for x,y in zip(lon,lat)]).reshape(h,w)/1e6
 
+def demo_area_cache(src):
+ # Reuse exact geodesic calculations for repeated comparisons on the same grid.
+ import inspect,os
+ identity={'crs':src.crs.to_wkt(),'transform':list(src.transform),'width':src.width,'height':src.height,'method_sha256':hashlib.sha256(inspect.getsource(pixel_areas).encode()).hexdigest()}
+ key=hashlib.sha256(json.dumps(identity,sort_keys=True).encode()).hexdigest();folder=ROOT/'demo/expansion/area_cache';folder.mkdir(parents=True,exist_ok=True);path=folder/(key+'.tif');record=path.with_suffix('.json')
+ if path.exists() and record.exists():
+  metadata=json.loads(record.read_text())
+  if metadata.get('identity')==identity and metadata.get('sha256')==digest(path):return path
+ temporary=folder/(key+'.'+str(os.getpid())+'.partial.tif');profile=src.profile.copy();profile.update(count=1,dtype='float64',nodata=None,compress='deflate')
+ with rasterio.open(temporary,'w',**profile) as dst:
+  for _,window in src.block_windows(1):dst.write(pixel_areas(src,window),1,window=window)
+ temporary.replace(path);data={'identity':identity,'sha256':digest(path)};temp_record=record.with_suffix('.partial.json');temp_record.write_text(json.dumps(data));temp_record.replace(record);return path
+
 def main():
  p=argparse.ArgumentParser();p.add_argument('--provisional-demo',action='store_true');p.add_argument('--before',type=Path,required=True);p.add_argument('--after',type=Path,required=True);p.add_argument('--aoi',type=Path,required=True);p.add_argument('--approval',type=Path,required=True);p.add_argument('--output',type=Path,required=True);a=p.parse_args()
  approval=json.loads(a.approval.read_text())
@@ -55,14 +69,15 @@ def main():
   profile=first.profile.copy();profile.update(dtype='uint8',nodata=0,compress='deflate')
   # Transition code = (initial class - 1) * 6 + final class, 1..36; zero = unavailable.
   temp=a.output/'transitions.partial.tif'
-  with rasterio.open(temp,'w',**profile) as dst:
+  area_path=demo_area_cache(first) if a.provisional_demo else None
+  with rasterio.open(temp,'w',**profile) as dst,(rasterio.open(area_path) if area_path else nullcontext(None)) as cached_areas:
    for _,window in first.block_windows(1):
     x=first.read(1,window=window,masked=True);y=last.read(1,window=window,masked=True);inside=geometry_mask(shapes,x.shape,rasterio.windows.transform(window,first.transform),invert=True)
     for data in [x,y]:
      defined=inside&~np.ma.getmaskarray(data)&(data.data!=0)
      if ((data.data[defined]<1)|(data.data[defined]>6)).any():raise ValueError('Unknown taxonomy code')
     valid=inside&~np.ma.getmaskarray(x)&~np.ma.getmaskarray(y)&(x.data>=1)&(x.data<=6)&(y.data>=1)&(y.data<=6)
-    areas=pixel_areas(first,window);total_area+=float(areas[inside].sum());common_area+=float(areas[valid].sum());code=np.zeros(x.shape,'uint8');code[valid]=(x.data[valid].astype('uint8')-1)*6+y.data[valid].astype('uint8');dst.write(code,1,window=window)
+    areas=cached_areas.read(1,window=window) if cached_areas is not None else pixel_areas(first,window);total_area+=float(areas[inside].sum());common_area+=float(areas[valid].sum());code=np.zeros(x.shape,'uint8');code[valid]=(x.data[valid].astype('uint8')-1)*6+y.data[valid].astype('uint8');dst.write(code,1,window=window)
     matrix+=np.bincount((code[valid]-1).astype('int64'),weights=areas[valid],minlength=36).reshape(6,6)
   if total_area<=0:raise ValueError('AOI contains no raster pixel centers')
   if not np.isclose(matrix.sum(),common_area,rtol=1e-10,atol=1e-8):raise ValueError('Matrix area accounting mismatch')

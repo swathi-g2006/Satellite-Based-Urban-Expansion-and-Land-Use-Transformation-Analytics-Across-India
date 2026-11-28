@@ -1,0 +1,20 @@
+{
+  "scene": "LC08_L2SP_147040_20200507_02_T1",
+  "seconds_for_qa_retry": 17.383384704589844,
+  "reflectance_exact": true,
+  "qa_exact_where_reflectance_defined": true,
+  "validity_mask_exact": true,
+  "different_pixels_by_band": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    42826,
+    42826,
+    42826
+  ],
+  "qa_outside_footprint_policy": "Explicit 65535 destination sentinel; preserve native QA zero and fill values",
+  "grid_identical": true
+}

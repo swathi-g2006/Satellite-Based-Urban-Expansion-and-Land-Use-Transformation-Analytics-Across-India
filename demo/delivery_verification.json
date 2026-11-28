@@ -1,0 +1,37 @@
+{
+  "status": "three_city_provisional_delivery_complete",
+  "cities": [
+    "Bengaluru",
+    "Delhi",
+    "Mumbai"
+  ],
+  "classified_maps": 15,
+  "change_comparisons": 30,
+  "browser_comparisons_verified": 30,
+  "downloaded_csv_matches_source_matrix": true,
+  "failed_common_coverage_gates": 20,
+  "minimum_epoch_coverage_pct": 34.05674169990223,
+  "bundle_bytes": 369356484,
+  "bundle_sha256": "c4db25c49c404eddc6fadfba29967f1e497d5526be6ea895615093169d61d1d7",
+  "independent_ground_truth_validation": false,
+  "scientific_release_approved": false,
+  "three_city_default_navigation_verified": true,
+  "mobile_responsiveness_verified": true,
+  "mobile_layout_checks": 30,
+  "readable_status_export_verified": true,
+  "expanded_mobile_explorer_verified": true,
+  "readable_note_export_verified": true,
+  "readable_model_export_verified": true,
+  "pdf_note_export_verified": true,
+  "pdf_multipage_layout_verified": true,
+  "full_assessment_pdf_export_verified": true,
+  "pdf_includes": [
+    "selected_year_imagery",
+    "predicted_land_cover_maps",
+    "built_up_change_results",
+    "transition_matrix",
+    "model_proxy_scores",
+    "sources_and_limitations",
+    "review_notes_and_checklist"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "cities": [
+    "bengaluru",
+    "delhi",
+    "mumbai"
+  ],
+  "new_processing": [
+    "delhi",
+    "mumbai"
+  ],
+  "excluded_from_current_scope": [
+    "hyderabad",
+    "pune"
+  ],
+  "authorization": "User: Bengaluru Delhi and Mumbai is enough",
+  "provisional": true
+}

@@ -1,0 +1,39 @@
+{
+  "city": "delhi",
+  "year": 2010,
+  "status": "provisional_seasonal_composite",
+  "coverage_pct": 99.92133949707075,
+  "coverage_gate_pass": true,
+  "scene_count": 7,
+  "observations": 6,
+  "observation_dates": [
+    "2010-01-29",
+    "2010-02-14",
+    "2010-02-21",
+    "2010-03-17",
+    "2010-03-26",
+    "2010-04-03"
+  ],
+  "source": "USGS/NASA Landsat Collection 2 Level 2 via Microsoft Planetary Computer",
+  "method": "January-May representative QA-screened scene subset; same-date first-valid mosaics then per-band median; >=3 independent dates; exact 30m nearest grid alignment",
+  "mask": "QA fill/cloud/dilated cloud/shadow/snow/cirrus excluded; saturation excluded; L8/9 high aerosol excluded; L5/7 opacity <=500; >300 retained only for provisional demo and explicitly haze-flagged; no filling of missing pixels",
+  "haze_affected_valid_pixel_fraction": 0.9988097039926022,
+  "aerosol_policy_note": "L5/7 opacity threshold raised from 300 to 500 after the strict policy left Delhi 2010 at about 78% coarse coverage. This is a disclosed demo concession, not validated atmospheric acceptance; per-pixel haze flags retained. L8/9 moderate aerosol also flagged.",
+  "independent_validation": false,
+  "aoi_sha256": "f26055c2b0b501bf2f304d34515d0d7dbda846ef672d6fc689701a8113eef319",
+  "source_ids": [
+    "LT05_L2SP_146040_20100129_02_T1",
+    "LT05_L2SP_146040_20100214_02_T1",
+    "LT05_L2SP_147040_20100221_02_T1",
+    "LE07_L2SP_147040_20100317_02_T1",
+    "LE07_L2SP_146040_20100326_02_T1",
+    "LE07_L2SP_146041_20100326_02_T1",
+    "LT05_L2SP_146040_20100403_02_T1"
+  ],
+  "output_sha256": {
+    "surface_reflectance.tif": "5ad29cb8a79d2d7ae1c9bd5aaf77f57a63e32208580c0e2bc0f14a8ed54d6d20",
+    "spectral_indices.tif": "ad702d0e128d61a70cbee095334ba01274b3757eb258542de6a23cb13c97a2bc",
+    "valid_observation_count.tif": "52bf9c9ca215a9d604f0595dbbe015a821a35261dc392dd4c067f31995e48f58",
+    "haze_affected.tif": "cc5c6f22aec660c7cfe01d20b364a55653b7b684a645f98417cb5616d90064bf"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "common_valid_area_km2": 3907.5121511210323,
+  "initial_class_area_km2": [
+    581.0103899146604,
+    1276.5205783256274,
+    1046.3378486631104,
+    701.8109313903732,
+    51.125714161246364,
+    250.70668866601392
+  ],
+  "final_class_area_km2": [
+    650.3510171790997,
+    642.2469665280574,
+    1424.6701966567734,
+    752.7589572365949,
+    101.22255183384748,
+    336.262461686659
+  ],
+  "built_up_initial_km2": 581.0103899146604,
+  "built_up_final_km2": 650.3510171790997,
+  "built_up_gain_km2": 311.8768098365566,
+  "built_up_loss_km2": 242.53618257211747,
+  "built_up_net_change_km2": 69.34062726443915,
+  "interval_years": 5.952209833193016,
+  "net_change_km2_per_year": 11.64956028225939,
+  "net_growth_pct": 11.934490065594867,
+  "compound_annual_growth_pct": 1.91219976719339,
+  "status": "provisional_demo_change_analysis",
+  "pair_coverage_pct": 90.43933122749553,
+  "provisional_demo": true,
+  "eligible_for_provisional_demo": true,
+  "independent_validation": false,
+  "area_estimate_type": "uncorrected_predicted_map_areas",
+  "aoi_grid_area_km2": 4320.589391900616,
+  "pair_coverage_gate_pass": true,
+  "headline_release_eligible": false,
+  "transition_matrix_km2": [
+    [
+      338.47420734254297,
+      20.770263522402164,
+      104.00247034312626,
+      54.12953298932136,
+      13.64542597519009,
+      49.9884897420776
+    ],
+    [
+      115.82603710316447,
+      377.68702317010894,
+      340.352191705404,
+      301.3082113794976,
+      13.9785560713369,
+      127.36855889611557
+    ],
+    [
+      74.99058746502553,
+      92.15930152413365,
+      685.9259112839287,
+      123.97576464284973,
+      23.012793089611108,
+      46.27349065756171
+    ],
+    [
+      50.090003863250296,
+      110.54339683501719,
+      251.98505970660705,
+      220.54080814974583,
+      11.946234666588719,
+      56.705428169164115
+    ],
+    [
+      4.360662961982678,
+      1.2117011691437929,
+      10.541783012597667,
+      2.058724730818322,
+      31.56586029363986,
+      1.3869819930640428
+    ],
+    [
+      66.60951844313368,
+      39.87528030725174,
+      31.862780605109748,
+      50.74591534436205,
+      7.0736817374808005,
+      54.53951222867592
+    ]
+  ],
+  "area_method": "WGS84 geodesic cell quadrilateral areas; AOI pixel-center inclusion",
+  "classification_area_bias_correction": "Not performed; accuracy-adjusted areas and uncertainty intervals require independent probability reference sample",
+  "approval": {
+    "approved_for_provisional_demo": true,
+    "provisional": true,
+    "approved_for_change_analysis": false,
+    "authorization_basis": "User selected a working demonstration with clearly marked provisional results",
+    "before_epoch_date": "2020-02-16",
+    "after_epoch_date": "2026-01-29",
+    "epoch_date_method": "Median selected acquisition date; even-count midpoint rounded down to calendar day",
+    "before_sha256": "1c58ca315a3d60db86cd417db59e4610b1ae084f0d04d17c61797bc61bb58020",
+    "after_sha256": "b08aed6a831ea2b04b37323b69821792c75c0bd28d35f162390d8a0477616389",
+    "aoi_sha256": "0b1ffecefc2d4a39338d4e0b4a8ac43c8c3ec52b0ac16a7bd9aa500471f25ac4",
+    "taxonomy_sha256": "16195a1f653de85e3019645da85dd81d3106bc9ab142a947ca4e9f716c24f728",
+    "seasonal_compatibility_reviewed": false,
+    "sensor_consistency_reviewed": false,
+    "independent_validation": false,
+    "model_sha256": "0fd940bb57c0faae499f38e4924a9000970190d64d18587c44093f0f7ffef975"
+  },
+  "limitations": [
+    "Predicted maps, not independently verified land-cover change",
+    "Training/evaluation use machine-generated WorldCover proxies",
+    "Temporal-transfer accuracy is not measured",
+    "Source sensor and seasonal differences can create apparent change",
+    "Area estimates are not corrected for classification error and have no independent confidence intervals",
+    "Annualization uses a representative acquisition-date proxy; composites mix dates"
+  ]
+}

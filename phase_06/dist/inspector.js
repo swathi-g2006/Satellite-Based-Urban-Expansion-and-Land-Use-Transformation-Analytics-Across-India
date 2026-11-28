@@ -32,9 +32,24 @@
   c.addEventListener('keydown',e=>{if(['+','=','-','ArrowLeft','ArrowRight','ArrowUp','ArrowDown','Home'].includes(e.key)){e.preventDefault();if(e.key==='+'||e.key==='=')zoom(state.zoom*1.3);else if(e.key==='-')zoom(state.zoom/1.3);else if(e.key==='Home'){state.zoom=1;state.x=state.y=.5;draw();}else{const step=.08/state.zoom;state.x+=e.key==='ArrowRight'?step:e.key==='ArrowLeft'?-step:0;state.y+=e.key==='ArrowDown'?step:e.key==='ArrowUp'?-step:0;draw();}}});
  });
  $('inspect-in').onclick=()=>zoom(state.zoom*1.4);$('inspect-out').onclick=()=>zoom(state.zoom/1.4);$('inspect-zoom').oninput=e=>zoom(Number(e.target.value));$('inspect-reset').onclick=()=>{state.x=state.y=.5;zoom(1);};$('inspect-class').onchange=e=>{state.group=Number(e.target.value);draw();};
- $('inspect-expand').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else if(section.requestFullscreen)await section.requestFullscreen();else section.classList.toggle('inspect-expanded');}catch{section.classList.toggle('inspect-expanded');}draw();};
- document.addEventListener('fullscreenchange',()=>{$('inspect-expand').textContent=document.fullscreenElement?'Exit expanded view':'Expand view';draw();});
- document.addEventListener('keydown',e=>{if(e.key==='Escape'){section.classList.remove('inspect-expanded');draw();}});
+ function syncExpanded(){
+  const expanded=!!document.fullscreenElement||section.classList.contains('inspect-expanded');
+  $('inspect-expand').textContent=expanded?'Exit expanded view':'Expand view';
+  $('inspect-expand').setAttribute('aria-expanded',String(expanded));
+  document.body.classList.toggle('inspect-open',section.classList.contains('inspect-expanded'));
+  draw();
+ }
+ $('inspect-expand').setAttribute('aria-expanded','false');
+ $('inspect-expand').onclick=async()=>{
+  if(section.classList.contains('inspect-expanded'))section.classList.remove('inspect-expanded');
+  else if(document.fullscreenElement)await document.exitFullscreen();
+  else if(window.matchMedia('(max-width:950px)').matches||!section.requestFullscreen)section.classList.add('inspect-expanded');
+  else try{await section.requestFullscreen();}catch{section.classList.add('inspect-expanded');}
+  syncExpanded();
+ };
+ document.addEventListener('fullscreenchange',syncExpanded);
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'){section.classList.remove('inspect-expanded');syncExpanded();}});
+ window.addEventListener('hashchange',()=>{section.classList.remove('inspect-expanded');syncExpanded();});
  new ResizeObserver(draw).observe(section);
  window.addEventListener('resize',draw);
  try{images=await Promise.all(['satellite','classification','ndvi',...names.map((_,i)=>'probability-'+i)].map(n=>new Promise((resolve,reject)=>{const im=new Image();im.onload=()=>resolve(im);im.onerror=()=>reject(new Error(n));im.src='bengaluru/'+n+'.png';})));draw();$('inspect-status').textContent='2025 maps ready · both views move together';}

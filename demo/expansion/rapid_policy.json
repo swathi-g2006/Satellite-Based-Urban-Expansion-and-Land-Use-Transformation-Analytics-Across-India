@@ -1,0 +1,10 @@
+{
+  "transport": "api",
+  "new_scenes_per_missing_epoch": 8,
+  "retain_all_completed_scenes": true,
+  "minimum_independent_dates_per_valid_pixel": 3,
+  "coverage_gate_pct": 90,
+  "coverage_failures_are_not_passes": true,
+  "missing_pixels_filled": false,
+  "full_season_acceptance": false
+}

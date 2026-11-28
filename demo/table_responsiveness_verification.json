@@ -1,0 +1,74 @@
+[
+  {
+    "pageFits": true,
+    "tables": [
+      {
+        "container": 255,
+        "content": 760,
+        "id": "transition-content",
+        "nowrap": true
+      },
+      {
+        "container": 255,
+        "content": 540,
+        "id": "model-class-metrics",
+        "nowrap": true
+      }
+    ],
+    "width": 320
+  },
+  {
+    "pageFits": true,
+    "tables": [
+      {
+        "container": 310,
+        "content": 760,
+        "id": "transition-content",
+        "nowrap": true
+      },
+      {
+        "container": 310,
+        "content": 540,
+        "id": "model-class-metrics",
+        "nowrap": true
+      }
+    ],
+    "width": 390
+  },
+  {
+    "pageFits": true,
+    "tables": [
+      {
+        "container": 659,
+        "content": 760,
+        "id": "transition-content",
+        "nowrap": true
+      },
+      {
+        "container": 659,
+        "content": 659,
+        "id": "model-class-metrics",
+        "nowrap": true
+      }
+    ],
+    "width": 768
+  },
+  {
+    "pageFits": true,
+    "tables": [
+      {
+        "container": 720,
+        "content": 760,
+        "id": "transition-content",
+        "nowrap": true
+      },
+      {
+        "container": 720,
+        "content": 720,
+        "id": "model-class-metrics",
+        "nowrap": true
+      }
+    ],
+    "width": 1024
+  }
+]

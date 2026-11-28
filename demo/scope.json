@@ -11,7 +11,7 @@
   ],
   "independent_validation": false,
   "scientific_release_approved": false,
-  "other_cities": "Unavailable; no predictions generated",
+  "other_cities": "Delhi and Mumbai provisional demonstrations complete; Hyderabad and Pune are outside the user-selected demo scope; see demo/THREE_CITY_REPORT.html",
   "model": "One 2020 proxy-trained RandomForest transferred to five epochs",
   "reference_labels": "Machine-generated ESA WorldCover agreement; no independent ground truth"
 }

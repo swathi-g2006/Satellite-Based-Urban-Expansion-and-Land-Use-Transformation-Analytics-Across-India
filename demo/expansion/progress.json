@@ -1,0 +1,16 @@
+{
+  "pid": 25124,
+  "status": "three_city_provisional_delivery_complete",
+  "scope": "Bengaluru complete; bounded provisional completion for Delhi and Mumbai",
+  "mode": "rapid_verified_subset",
+  "cities": {
+    "delhi": "provisional_outputs_verified",
+    "mumbai": "provisional_outputs_verified"
+  },
+  "completed": [
+    "delhi",
+    "mumbai"
+  ],
+  "errors": {},
+  "independent_validation": false
+}

@@ -1,7 +1,7 @@
 {
   "phase": 8,
   "status": "pilot_rollout_readiness_tooling_implemented_deployment_blocked",
-  "scope": "Controlled five-city pilot; national rollout not authorized",
+  "scope": "Current authorized demo: Bengaluru, Delhi and Mumbai; Hyderabad and Pune excluded by user",
   "completed": [
     "Five-city registry with frozen AOI/source checksum bindings",
     "Per-city 30 m UTM grid configuration; Bengaluru exactly matches existing baseline",
@@ -24,8 +24,21 @@
   "limitations": [
     "No independent scientific pilot acceptance",
     "No accepted classifications or comparison releases",
-    "Expansion processing scripts are not yet generalized from Bengaluru",
     "No deployment backend, scheduler, production identity or automated cost enforcement",
     "Prepared expansion grids require city-specific acceptance"
-  ]
+  ],
+  "demo_status": "three_city_provisional_complete",
+  "provisional_expansion": {
+    "complete": true,
+    "cities": [
+      "bengaluru",
+      "delhi",
+      "mumbai"
+    ],
+    "model_count": 3,
+    "classified_epochs": 15,
+    "comparisons": 30,
+    "report": "demo/THREE_CITY_REPORT.html",
+    "independent_validation": false
+  }
 }

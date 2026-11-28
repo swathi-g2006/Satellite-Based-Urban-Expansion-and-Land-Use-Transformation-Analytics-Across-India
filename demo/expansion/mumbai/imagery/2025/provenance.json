@@ -1,0 +1,40 @@
+{
+  "city": "mumbai",
+  "year": 2025,
+  "status": "provisional_seasonal_composite",
+  "coverage_pct": 81.36887182157673,
+  "coverage_gate_pass": false,
+  "scene_count": 5,
+  "observations": 5,
+  "observation_dates": [
+    "2025-01-04",
+    "2025-02-05",
+    "2025-02-13",
+    "2025-02-21",
+    "2025-04-18"
+  ],
+  "source": "USGS/NASA Landsat Collection 2 Level 2 via Microsoft Planetary Computer",
+  "method": "January-May representative QA-screened scene subset; same-date first-valid mosaics then per-band median; >=3 independent dates; exact 30m nearest grid alignment",
+  "mask": "QA fill/cloud/dilated cloud/shadow/snow/cirrus excluded; saturation excluded; L8/9 high aerosol excluded; L5/7 opacity <=500; >300 retained only for provisional demo and explicitly haze-flagged; no filling of missing pixels",
+  "haze_affected_valid_pixel_fraction": 0.8097809573417543,
+  "aerosol_policy_note": "L5/7 opacity threshold raised from 300 to 500 after the strict policy left Delhi 2010 at about 78% coarse coverage. This is a disclosed demo concession, not validated atmospheric acceptance; per-pixel haze flags retained. L8/9 moderate aerosol also flagged.",
+  "independent_validation": false,
+  "aoi_sha256": "1034b40ee60c5b6b9457b52025e218c9520288446211035472f92d2678c577c4",
+  "source_ids": [
+    "LC09_L2SP_148047_20250418_02_T1",
+    "LC08_L2SP_148047_20250221_02_T1",
+    "LC09_L2SP_148047_20250213_02_T1",
+    "LC08_L2SP_148047_20250205_02_T1",
+    "LC08_L2SP_148047_20250104_02_T1"
+  ],
+  "output_sha256": {
+    "surface_reflectance.tif": "f53cbf09068aa4edccb7fbce4cb2cc9d4e1a4449944a3a0e56d5b2150dd2da87",
+    "spectral_indices.tif": "b546797f891b371e34d65f215e34a325e9a232560b145afa96eaa983cfcd2d53",
+    "valid_observation_count.tif": "727df1149df9b1cbe3d06271313e9e7139271c1a62e18d89f69678af1ab2680d",
+    "haze_affected.tif": "8c1c9e2bc0e6cb5799efddb3cb39b504e4a9077c624feda090acdc5bd340b6ed"
+  },
+  "rapid_demo": true,
+  "full_selected_season": false,
+  "completion_scope": "Provisional output generation only; incomplete spatial/seasonal support explicitly retained",
+  "rapid_selection_note": "Available verified scene subset; at most eight new scenes per missing epoch; no missing pixel filling"
+}

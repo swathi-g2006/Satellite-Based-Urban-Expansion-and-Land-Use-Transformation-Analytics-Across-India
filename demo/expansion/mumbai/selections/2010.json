@@ -1,0 +1,5449 @@
+{
+  "selected": [
+    {
+      "id": "LE07_L2SP_148047_20100119_02_T1",
+      "bbox": [
+        71.17230851,
+        17.81958452,
+        73.49487309,
+        19.76158548
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LE07_L2SP_148047_20100119_02_T1"
+        },
+        {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map?collection=landsat-c2-l2&item=LE07_L2SP_148047_20100119_02_T1",
+          "type": "text/html",
+          "title": "Map of item"
+        }
+      ],
+      "assets": {
+        "qa": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100119_20200911_02_T1/LE07_L2SP_148047_20100119_20200911_02_T1_ST_QA.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Surface Temperature Quality Assessment Band",
+          "description": "Collection 2 Level-2 Quality Assessment Band (ST_QA) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "unit": "kelvin",
+              "scale": 0.01,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "ang": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100119_20200911_02_T1/LE07_L2SP_148047_20100119_20200911_02_T1_ANG.txt",
+          "type": "text/plain",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Angle Coefficients File",
+          "description": "Collection 2 Level-1 Angle Coefficients File"
+        },
+        "red": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100119_20200911_02_T1/LE07_L2SP_148047_20100119_20200911_02_T1_SR_B3.TIF",
+          "eo:bands": [
+            {
+              "name": "ETM_B3",
+              "center_wavelength": 0.66,
+              "full_width_half_max": 0.06,
+              "common_name": "red",
+              "description": "Visible red"
+            }
+          ],
+          "description": "Collection 2 Level-2 Red Band (SR_B3) Surface Reflectance",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "reflectance"
+          ],
+          "title": "Red Band",
+          "raster:bands": [
+            {
+              "scale": 2.75e-05,
+              "nodata": 0,
+              "offset": -0.2,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "blue": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100119_20200911_02_T1/LE07_L2SP_148047_20100119_20200911_02_T1_SR_B1.TIF",
+          "eo:bands": [
+            {
+              "name": "ETM_B1",
+              "center_wavelength": 0.48,
+              "full_width_half_max": 0.07,
+              "common_name": "blue",
+              "description": "Visible blue"
+            }
+          ],
+          "description": "Collection 2 Level-2 Blue Band (SR_B1) Surface Reflectance",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "reflectance"
+          ],
+          "title": "Blue Band",
+          "raster:bands": [
+            {
+              "scale": 2.75e-05,
+              "nodata": 0,
+              "offset": -0.2,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "drad": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100119_20200911_02_T1/LE07_L2SP_148047_20100119_20200911_02_T1_ST_DRAD.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Downwelled Radiance Band",
+          "description": "Collection 2 Level-2 Downwelled Radiance Band (ST_DRAD) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "unit": "watt/steradian/square_meter/micrometer",
+              "scale": 0.001,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "emis": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100119_20200911_02_T1/LE07_L2SP_148047_20100119_20200911_02_T1_ST_EMIS.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Emissivity Band",
+          "description": "Collection 2 Level-2 Emissivity Band (ST_EMIS) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "unit": "emissivity coefficient",
+              "scale": 0.0001,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "emsd": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100119_20200911_02_T1/LE07_L2SP_148047_20100119_20200911_02_T1_ST_EMSD.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Emissivity Standard Deviation Band",
+          "description": "Collection 2 Level-2 Emissivity Standard Deviation Band (ST_EMSD) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "unit": "emissivity coefficient",
+              "scale": 0.0001,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "lwir": {
+          "gsd": 60,
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100119_20200911_02_T1/LE07_L2SP_148047_20100119_20200911_02_T1_ST_B6.TIF",
+          "eo:bands": [
+            {
+              "name": "ETM_B6",
+              "center_wavelength": 11.34,
+              "full_width_half_max": 2.05,
+              "common_name": "lwir",
+              "description": "Long-wave infrared"
+            }
+          ],
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "temperature"
+          ],
+          "title": "Surface Temperature Band",
+          "description": "Collection 2 Level-2 Thermal Infrared Band (ST_B6) Surface Temperature",
+          "raster:bands": [
+            {
+              "unit": "kelvin",
+              "scale": 0.00341802,
+              "nodata": 0,
+              "offset": 149,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "trad": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100119_20200911_02_T1/LE07_L2SP_148047_20100119_20200911_02_T1_ST_TRAD.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Thermal Radiance Band",
+          "description": "Collection 2 Level-2 Thermal Radiance Band (ST_TRAD) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "unit": "watt/steradian/square_meter/micrometer",
+              "scale": 0.001,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "urad": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100119_20200911_02_T1/LE07_L2SP_148047_20100119_20200911_02_T1_ST_URAD.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Upwelled Radiance Band",
+          "description": "Collection 2 Level-2 Upwelled Radiance Band (ST_URAD) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "unit": "watt/steradian/square_meter/micrometer",
+              "scale": 0.001,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "atran": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100119_20200911_02_T1/LE07_L2SP_148047_20100119_20200911_02_T1_ST_ATRAN.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Atmospheric Transmittance Band",
+          "description": "Collection 2 Level-2 Atmospheric Transmittance Band (ST_ATRAN) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "scale": 0.0001,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "cdist": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100119_20200911_02_T1/LE07_L2SP_148047_20100119_20200911_02_T1_ST_CDIST.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Cloud Distance Band",
+          "description": "Collection 2 Level-2 Cloud Distance Band (ST_CDIST) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "unit": "kilometer",
+              "scale": 0.01,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "green": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100119_20200911_02_T1/LE07_L2SP_148047_20100119_20200911_02_T1_SR_B2.TIF",
+          "eo:bands": [
+            {
+              "name": "ETM_B2",
+              "full_width_half_max": 0.08,
+              "common_name": "green",
+              "description": "Visible green",
+              "center_wavelength": 0.56
+            }
+          ],
+          "description": "Collection 2 Level-2 Green Band (SR_B2) Surface Reflectance",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "reflectance"
+          ],
+          "title": "Green Band",
+          "raster:bands": [
+            {
+              "scale": 2.75e-05,
+              "nodata": 0,
+              "offset": -0.2,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "nir08": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100119_20200911_02_T1/LE07_L2SP_148047_20100119_20200911_02_T1_SR_B4.TIF",
+          "eo:bands": [
+            {
+              "name": "ETM_B4",
+              "center_wavelength": 0.84,
+              "full_width_half_max": 0.13,
+              "common_name": "nir08",
+              "description": "Near infrared"
+            }
+          ],
+          "description": "Collection 2 Level-2 Near Infrared Band 0.8 (SR_B4) Surface Reflectance",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "reflectance"
+          ],
+          "title": "Near Infrared Band 0.8",
+          "raster:bands": [
+            {
+              "scale": 2.75e-05,
+              "nodata": 0,
+              "offset": -0.2,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "swir16": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100119_20200911_02_T1/LE07_L2SP_148047_20100119_20200911_02_T1_SR_B5.TIF",
+          "eo:bands": [
+            {
+              "name": "ETM_B5",
+              "center_wavelength": 1.65,
+              "full_width_half_max": 0.2,
+              "common_name": "swir16",
+              "description": "Short-wave infrared"
+            }
+          ],
+          "description": "Collection 2 Level-2 Short-wave Infrared Band 1.6 (SR_B5) Surface Reflectance",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "reflectance"
+          ],
+          "title": "Short-wave Infrared Band 1.6",
+          "raster:bands": [
+            {
+              "scale": 2.75e-05,
+              "nodata": 0,
+              "offset": -0.2,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "swir22": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100119_20200911_02_T1/LE07_L2SP_148047_20100119_20200911_02_T1_SR_B7.TIF",
+          "eo:bands": [
+            {
+              "name": "ETM_B7",
+              "center_wavelength": 2.2,
+              "full_width_half_max": 0.28,
+              "common_name": "swir22",
+              "description": "Short-wave infrared"
+            }
+          ],
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "reflectance"
+          ],
+          "title": "Short-wave Infrared Band 2.2",
+          "description": "Collection 2 Level-2 Short-wave Infrared Band 2.2 (SR_B7) Surface Reflectance",
+          "raster:bands": [
+            {
+              "scale": 2.75e-05,
+              "nodata": 0,
+              "offset": -0.2,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "mtl.txt": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100119_20200911_02_T1/LE07_L2SP_148047_20100119_20200911_02_T1_MTL.txt",
+          "type": "text/plain",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Product Metadata File (txt)",
+          "description": "Collection 2 Level-2 Product Metadata File (txt)"
+        },
+        "mtl.xml": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100119_20200911_02_T1/LE07_L2SP_148047_20100119_20200911_02_T1_MTL.xml",
+          "type": "application/xml",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Product Metadata File (xml)",
+          "description": "Collection 2 Level-2 Product Metadata File (xml)"
+        },
+        "cloud_qa": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100119_20200911_02_T1/LE07_L2SP_148047_20100119_20200911_02_T1_SR_CLOUD_QA.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "cloud",
+            "cloud-shadow",
+            "snow-ice",
+            "water-mask"
+          ],
+          "title": "Cloud Quality Assessment Band",
+          "description": "Collection 2 Level-2 Cloud Quality Assessment Band (SR_CLOUD_QA) Surface Reflectance Product",
+          "raster:bands": [
+            {
+              "unit": "bit index",
+              "data_type": "uint8",
+              "spatial_resolution": 30
+            }
+          ],
+          "classification:bitfields": [
+            {
+              "name": "ddv",
+              "length": 1,
+              "offset": 0,
+              "classes": [
+                {
+                  "name": "not_ddv",
+                  "value": 0,
+                  "description": "Pixel has no DDV"
+                },
+                {
+                  "name": "ddv",
+                  "value": 1,
+                  "description": "Pixel has DDV"
+                }
+              ],
+              "description": "Dense Dark Vegetation (DDV)"
+            },
+            {
+              "name": "cloud",
+              "length": 1,
+              "offset": 1,
+              "classes": [
+                {
+                  "name": "not_cloud",
+                  "value": 0,
+                  "description": "Pixel has no cloud"
+                },
+                {
+                  "name": "cloud",
+                  "value": 1,
+                  "description": "Pixel has cloud"
+                }
+              ],
+              "description": "Cloud mask"
+            },
+            {
+              "name": "cloud_shadow",
+              "length": 1,
+              "offset": 2,
+              "classes": [
+                {
+                  "name": "not_shadow",
+                  "value": 0,
+                  "description": "Pixel has no cloud shadow"
+                },
+                {
+                  "name": "shadow",
+                  "value": 1,
+                  "description": "Pixel has cloud shadow"
+                }
+              ],
+              "description": "Cloud shadow mask"
+            },
+            {
+              "name": "cloud_adjacent",
+              "length": 1,
+              "offset": 3,
+              "classes": [
+                {
+                  "name": "not_adjacent",
+                  "value": 0,
+                  "description": "Pixel is not adjacent to cloud"
+                },
+                {
+                  "name": "adjacent",
+                  "value": 1,
+                  "description": "Pixel is adjacent to cloud"
+                }
+              ],
+              "description": "Cloud adjacency"
+            },
+            {
+              "name": "snow",
+              "length": 1,
+              "offset": 4,
+              "classes": [
+                {
+                  "name": "not_snow",
+                  "value": 0,
+                  "description": "Pixel is not snow"
+                },
+                {
+                  "name": "shadow",
+                  "value": 1,
+                  "description": "Pixel is snow"
+                }
+              ],
+              "description": "Snow mask"
+            },
+            {
+              "name": "water",
+              "length": 1,
+              "offset": 5,
+              "classes": [
+                {
+                  "name": "not_water",
+                  "value": 0,
+                  "description": "Pixel is not water"
+                },
+                {
+                  "name": "water",
+                  "value": 1,
+                  "description": "Pixel is water"
+                }
+              ],
+              "description": "Water mask"
+            }
+          ]
+        },
+        "mtl.json": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100119_20200911_02_T1/LE07_L2SP_148047_20100119_20200911_02_T1_MTL.json",
+          "type": "application/json",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Product Metadata File (json)",
+          "description": "Collection 2 Level-2 Product Metadata File (json)"
+        },
+        "qa_pixel": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100119_20200911_02_T1/LE07_L2SP_148047_20100119_20200911_02_T1_QA_PIXEL.TIF",
+          "classification:bitfields": [
+            {
+              "name": "fill",
+              "length": 1,
+              "offset": 0,
+              "classes": [
+                {
+                  "name": "not_fill",
+                  "value": 0,
+                  "description": "Image data"
+                },
+                {
+                  "name": "fill",
+                  "value": 1,
+                  "description": "Fill data"
+                }
+              ],
+              "description": "Image or fill data"
+            },
+            {
+              "name": "dilated_cloud",
+              "length": 1,
+              "offset": 1,
+              "classes": [
+                {
+                  "name": "not_dilated",
+                  "value": 0,
+                  "description": "Cloud is not dilated or no cloud"
+                },
+                {
+                  "name": "dilated",
+                  "value": 1,
+                  "description": "Cloud dilation"
+                }
+              ],
+              "description": "Dilated cloud"
+            },
+            {
+              "name": "cloud",
+              "length": 1,
+              "offset": 3,
+              "classes": [
+                {
+                  "name": "not_cloud",
+                  "value": 0,
+                  "description": "Cloud confidence is not high"
+                },
+                {
+                  "name": "cloud",
+                  "value": 1,
+                  "description": "High confidence cloud"
+                }
+              ],
+              "description": "Cloud mask"
+            },
+            {
+              "name": "cloud_shadow",
+              "length": 1,
+              "offset": 4,
+              "classes": [
+                {
+                  "name": "not_shadow",
+                  "value": 0,
+                  "description": "Cloud shadow confidence is not high"
+                },
+                {
+                  "name": "shadow",
+                  "value": 1,
+                  "description": "High confidence cloud shadow"
+                }
+              ],
+              "description": "Cloud shadow mask"
+            },
+            {
+              "name": "snow",
+              "length": 1,
+              "offset": 5,
+              "classes": [
+                {
+                  "name": "not_snow",
+                  "value": 0,
+                  "description": "Snow/Ice confidence is not high"
+                },
+                {
+                  "name": "snow",
+                  "value": 1,
+                  "description": "High confidence snow cover"
+                }
+              ],
+              "description": "Snow/Ice mask"
+            },
+            {
+              "name": "clear",
+              "length": 1,
+              "offset": 6,
+              "classes": [
+                {
+                  "name": "not_clear",
+                  "value": 0,
+                  "description": "Cloud or dilated cloud bits are set"
+                },
+                {
+                  "name": "clear",
+                  "value": 1,
+                  "description": "Cloud and dilated cloud bits are not set"
+                }
+              ],
+              "description": "Clear mask"
+            },
+            {
+              "name": "water",
+              "length": 1,
+              "offset": 7,
+              "classes": [
+                {
+                  "name": "not_water",
+                  "value": 0,
+                  "description": "Land or cloud"
+                },
+                {
+                  "name": "water",
+                  "value": 1,
+                  "description": "Water"
+                }
+              ],
+              "description": "Water mask"
+            },
+            {
+              "name": "cloud_confidence",
+              "length": 2,
+              "offset": 8,
+              "classes": [
+                {
+                  "name": "not_set",
+                  "value": 0,
+                  "description": "No confidence level set"
+                },
+                {
+                  "name": "low",
+                  "value": 1,
+                  "description": "Low confidence cloud"
+                },
+                {
+                  "name": "medium",
+                  "value": 2,
+                  "description": "Medium confidence cloud"
+                },
+                {
+                  "name": "high",
+                  "value": 3,
+                  "description": "High confidence cloud"
+                }
+              ],
+              "description": "Cloud confidence levels"
+            },
+            {
+              "name": "cloud_shadow_confidence",
+              "length": 2,
+              "offset": 10,
+              "classes": [
+                {
+                  "name": "not_set",
+                  "value": 0,
+                  "description": "No confidence level set"
+                },
+                {
+                  "name": "low",
+                  "value": 1,
+                  "description": "Low confidence cloud shadow"
+                },
+                {
+                  "name": "reserved",
+                  "value": 2,
+                  "description": "Reserved - value not used"
+                },
+                {
+                  "name": "high",
+                  "value": 3,
+                  "description": "High confidence cloud shadow"
+                }
+              ],
+              "description": "Cloud shadow confidence levels"
+            },
+            {
+              "name": "snow_confidence",
+              "length": 2,
+              "offset": 12,
+              "classes": [
+                {
+                  "name": "not_set",
+                  "value": 0,
+                  "description": "No confidence level set"
+                },
+                {
+                  "name": "low",
+                  "value": 1,
+                  "description": "Low confidence snow/ice"
+                },
+                {
+                  "name": "reserved",
+                  "value": 2,
+                  "description": "Reserved - value not used"
+                },
+                {
+                  "name": "high",
+                  "value": 3,
+                  "description": "High confidence snow/ice"
+                }
+              ],
+              "description": "Snow/Ice confidence levels"
+            }
+          ],
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "cloud",
+            "cloud-shadow",
+            "snow-ice",
+            "water-mask"
+          ],
+          "title": "Pixel Quality Assessment Band",
+          "description": "Collection 2 Level-1 Pixel Quality Assessment Band (QA_PIXEL)",
+          "raster:bands": [
+            {
+              "unit": "bit index",
+              "nodata": 1,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "tilejson": {
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=landsat-c2-l2&item=LE07_L2SP_148047_20100119_02_T1&assets=red&assets=green&assets=blue&color_formula=gamma+RGB+2.7%2C+saturation+1.5%2C+sigmoidal+RGB+15+0.55",
+          "type": "application/json",
+          "roles": [
+            "tiles"
+          ],
+          "title": "TileJSON with default rendering"
+        },
+        "qa_radsat": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100119_20200911_02_T1/LE07_L2SP_148047_20100119_20200911_02_T1_QA_RADSAT.TIF",
+          "title": "Radiometric Saturation and Dropped Pixel Quality Assessment Band",
+          "description": "Collection 2 Level-1 Radiometric Saturation and Dropped Pixel Quality Assessment Band (QA_RADSAT)",
+          "classification:bitfields": [
+            {
+              "name": "band1",
+              "length": 1,
+              "offset": 0,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 1 not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 1 saturated"
+                }
+              ],
+              "description": "Band 1 radiometric saturation"
+            },
+            {
+              "name": "band2",
+              "length": 1,
+              "offset": 1,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 2 not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 2 saturated"
+                }
+              ],
+              "description": "Band 2 radiometric saturation"
+            },
+            {
+              "name": "band3",
+              "length": 1,
+              "offset": 2,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 3 not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 3 saturated"
+                }
+              ],
+              "description": "Band 3 radiometric saturation"
+            },
+            {
+              "name": "band4",
+              "length": 1,
+              "offset": 3,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 4 not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 4 saturated"
+                }
+              ],
+              "description": "Band 4 radiometric saturation"
+            },
+            {
+              "name": "band5",
+              "length": 1,
+              "offset": 4,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 5 not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 5 saturated"
+                }
+              ],
+              "description": "Band 5 radiometric saturation"
+            },
+            {
+              "name": "band6L",
+              "length": 1,
+              "offset": 5,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 6 low-gain not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 6 low-gain saturated"
+                }
+              ],
+              "description": "Band 6 low-gain radiometric saturation"
+            },
+            {
+              "name": "band7",
+              "length": 1,
+              "offset": 6,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 7 not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 7 saturated"
+                }
+              ],
+              "description": "Band 7 radiometric saturation"
+            },
+            {
+              "name": "band6H",
+              "length": 1,
+              "offset": 8,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 6 high-gain not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 6 high-gain saturated"
+                }
+              ],
+              "description": "Band 6 high-gain radiometric saturation"
+            },
+            {
+              "name": "dropped",
+              "length": 1,
+              "offset": 9,
+              "classes": [
+                {
+                  "name": "not_dropped",
+                  "value": 0,
+                  "description": "Detector has a value - pixel present"
+                },
+                {
+                  "name": "dropped",
+                  "value": 1,
+                  "description": "Detector does not have a value - no data"
+                }
+              ],
+              "description": "Dropped pixel"
+            }
+          ],
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "saturation"
+          ],
+          "raster:bands": [
+            {
+              "unit": "bit index",
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "atmos_opacity": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100119_20200911_02_T1/LE07_L2SP_148047_20100119_20200911_02_T1_SR_ATMOS_OPACITY.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Atmospheric Opacity Band",
+          "description": "Collection 2 Level-2 Atmospheric Opacity Band (SR_ATMOS_OPACITY) Surface Reflectance Product",
+          "raster:bands": [
+            {
+              "scale": 0.001,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "rendered_preview": {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=landsat-c2-l2&item=LE07_L2SP_148047_20100119_02_T1&assets=red&assets=green&assets=blue&color_formula=gamma+RGB+2.7%2C+saturation+1.5%2C+sigmoidal+RGB+15+0.55",
+          "type": "image/png",
+          "roles": [
+            "overview"
+          ],
+          "title": "Rendered preview"
+        }
+      },
+      "_msft:ts": "2026-11-01T07:02:40.859628Z",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.6337441,
+              19.7242157
+            ],
+            [
+              73.4331947,
+              19.4587262
+            ],
+            [
+              73.0563795,
+              17.8563571
+            ],
+            [
+              71.2726632,
+              18.1105957
+            ],
+            [
+              71.6337441,
+              19.7242157
+            ]
+          ]
+        ]
+      },
+      "_msft:etag": "44dbb57f-d4ba-4440-a639-0401847ae81a",
+      "collection": "landsat-c2-l2",
+      "properties": {
+        "gsd": 30,
+        "created": "2022-05-06T16:54:28.174904Z",
+        "sci:doi": "10.5066/P9C7I13B",
+        "datetime": "2010-01-19T05:25:34.396886Z",
+        "platform": "landsat-7",
+        "proj:epsg": 32643,
+        "proj:shape": [
+          7051,
+          8061
+        ],
+        "description": "Landsat Collection 2 Level-2",
+        "instruments": [
+          "etm+"
+        ],
+        "eo:cloud_cover": 0.0,
+        "proj:transform": [
+          30.0,
+          0.0,
+          98685.0,
+          0.0,
+          -30.0,
+          2185815.0
+        ],
+        "view:off_nadir": 0,
+        "landsat:wrs_row": "047",
+        "landsat:scene_id": "LE71480472010019SGS00",
+        "landsat:wrs_path": "148",
+        "landsat:wrs_type": "2",
+        "view:sun_azimuth": 142.62468452,
+        "landsat:correction": "L2SP",
+        "view:sun_elevation": 41.67886897,
+        "landsat:cloud_cover_land": 0.0,
+        "landsat:collection_number": "02",
+        "landsat:collection_category": "T1"
+      },
+      "stac_extensions": [
+        "https://stac-extensions.github.io/raster/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/view/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/projection/v1.0.0/schema.json",
+        "https://landsat.usgs.gov/stac/landsat-extension/v1.1.1/schema.json",
+        "https://stac-extensions.github.io/classification/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/scientific/v1.0.0/schema.json"
+      ],
+      "stac_version": "1.0.0"
+    },
+    {
+      "id": "LE07_L2SP_148047_20100308_02_T1",
+      "bbox": [
+        71.14938851,
+        17.81372452,
+        73.47228309,
+        19.76409548
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LE07_L2SP_148047_20100308_02_T1"
+        },
+        {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map?collection=landsat-c2-l2&item=LE07_L2SP_148047_20100308_02_T1",
+          "type": "text/html",
+          "title": "Map of item"
+        }
+      ],
+      "assets": {
+        "qa": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100308_20200911_02_T1/LE07_L2SP_148047_20100308_20200911_02_T1_ST_QA.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Surface Temperature Quality Assessment Band",
+          "description": "Collection 2 Level-2 Quality Assessment Band (ST_QA) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "unit": "kelvin",
+              "scale": 0.01,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "ang": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100308_20200911_02_T1/LE07_L2SP_148047_20100308_20200911_02_T1_ANG.txt",
+          "type": "text/plain",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Angle Coefficients File",
+          "description": "Collection 2 Level-1 Angle Coefficients File"
+        },
+        "red": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100308_20200911_02_T1/LE07_L2SP_148047_20100308_20200911_02_T1_SR_B3.TIF",
+          "eo:bands": [
+            {
+              "name": "ETM_B3",
+              "center_wavelength": 0.66,
+              "full_width_half_max": 0.06,
+              "common_name": "red",
+              "description": "Visible red"
+            }
+          ],
+          "description": "Collection 2 Level-2 Red Band (SR_B3) Surface Reflectance",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "reflectance"
+          ],
+          "title": "Red Band",
+          "raster:bands": [
+            {
+              "scale": 2.75e-05,
+              "nodata": 0,
+              "offset": -0.2,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "blue": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100308_20200911_02_T1/LE07_L2SP_148047_20100308_20200911_02_T1_SR_B1.TIF",
+          "eo:bands": [
+            {
+              "name": "ETM_B1",
+              "center_wavelength": 0.48,
+              "full_width_half_max": 0.07,
+              "common_name": "blue",
+              "description": "Visible blue"
+            }
+          ],
+          "description": "Collection 2 Level-2 Blue Band (SR_B1) Surface Reflectance",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "reflectance"
+          ],
+          "title": "Blue Band",
+          "raster:bands": [
+            {
+              "scale": 2.75e-05,
+              "nodata": 0,
+              "offset": -0.2,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "drad": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100308_20200911_02_T1/LE07_L2SP_148047_20100308_20200911_02_T1_ST_DRAD.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Downwelled Radiance Band",
+          "description": "Collection 2 Level-2 Downwelled Radiance Band (ST_DRAD) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "unit": "watt/steradian/square_meter/micrometer",
+              "scale": 0.001,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "emis": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100308_20200911_02_T1/LE07_L2SP_148047_20100308_20200911_02_T1_ST_EMIS.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Emissivity Band",
+          "description": "Collection 2 Level-2 Emissivity Band (ST_EMIS) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "unit": "emissivity coefficient",
+              "scale": 0.0001,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "emsd": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100308_20200911_02_T1/LE07_L2SP_148047_20100308_20200911_02_T1_ST_EMSD.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Emissivity Standard Deviation Band",
+          "description": "Collection 2 Level-2 Emissivity Standard Deviation Band (ST_EMSD) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "unit": "emissivity coefficient",
+              "scale": 0.0001,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "lwir": {
+          "gsd": 60,
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100308_20200911_02_T1/LE07_L2SP_148047_20100308_20200911_02_T1_ST_B6.TIF",
+          "eo:bands": [
+            {
+              "name": "ETM_B6",
+              "center_wavelength": 11.34,
+              "full_width_half_max": 2.05,
+              "common_name": "lwir",
+              "description": "Long-wave infrared"
+            }
+          ],
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "temperature"
+          ],
+          "title": "Surface Temperature Band",
+          "description": "Collection 2 Level-2 Thermal Infrared Band (ST_B6) Surface Temperature",
+          "raster:bands": [
+            {
+              "unit": "kelvin",
+              "scale": 0.00341802,
+              "nodata": 0,
+              "offset": 149,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "trad": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100308_20200911_02_T1/LE07_L2SP_148047_20100308_20200911_02_T1_ST_TRAD.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Thermal Radiance Band",
+          "description": "Collection 2 Level-2 Thermal Radiance Band (ST_TRAD) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "unit": "watt/steradian/square_meter/micrometer",
+              "scale": 0.001,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "urad": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100308_20200911_02_T1/LE07_L2SP_148047_20100308_20200911_02_T1_ST_URAD.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Upwelled Radiance Band",
+          "description": "Collection 2 Level-2 Upwelled Radiance Band (ST_URAD) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "unit": "watt/steradian/square_meter/micrometer",
+              "scale": 0.001,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "atran": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100308_20200911_02_T1/LE07_L2SP_148047_20100308_20200911_02_T1_ST_ATRAN.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Atmospheric Transmittance Band",
+          "description": "Collection 2 Level-2 Atmospheric Transmittance Band (ST_ATRAN) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "scale": 0.0001,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "cdist": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100308_20200911_02_T1/LE07_L2SP_148047_20100308_20200911_02_T1_ST_CDIST.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Cloud Distance Band",
+          "description": "Collection 2 Level-2 Cloud Distance Band (ST_CDIST) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "unit": "kilometer",
+              "scale": 0.01,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "green": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100308_20200911_02_T1/LE07_L2SP_148047_20100308_20200911_02_T1_SR_B2.TIF",
+          "eo:bands": [
+            {
+              "name": "ETM_B2",
+              "full_width_half_max": 0.08,
+              "common_name": "green",
+              "description": "Visible green",
+              "center_wavelength": 0.56
+            }
+          ],
+          "description": "Collection 2 Level-2 Green Band (SR_B2) Surface Reflectance",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "reflectance"
+          ],
+          "title": "Green Band",
+          "raster:bands": [
+            {
+              "scale": 2.75e-05,
+              "nodata": 0,
+              "offset": -0.2,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "nir08": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100308_20200911_02_T1/LE07_L2SP_148047_20100308_20200911_02_T1_SR_B4.TIF",
+          "eo:bands": [
+            {
+              "name": "ETM_B4",
+              "center_wavelength": 0.84,
+              "full_width_half_max": 0.13,
+              "common_name": "nir08",
+              "description": "Near infrared"
+            }
+          ],
+          "description": "Collection 2 Level-2 Near Infrared Band 0.8 (SR_B4) Surface Reflectance",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "reflectance"
+          ],
+          "title": "Near Infrared Band 0.8",
+          "raster:bands": [
+            {
+              "scale": 2.75e-05,
+              "nodata": 0,
+              "offset": -0.2,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "swir16": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100308_20200911_02_T1/LE07_L2SP_148047_20100308_20200911_02_T1_SR_B5.TIF",
+          "eo:bands": [
+            {
+              "name": "ETM_B5",
+              "center_wavelength": 1.65,
+              "full_width_half_max": 0.2,
+              "common_name": "swir16",
+              "description": "Short-wave infrared"
+            }
+          ],
+          "description": "Collection 2 Level-2 Short-wave Infrared Band 1.6 (SR_B5) Surface Reflectance",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "reflectance"
+          ],
+          "title": "Short-wave Infrared Band 1.6",
+          "raster:bands": [
+            {
+              "scale": 2.75e-05,
+              "nodata": 0,
+              "offset": -0.2,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "swir22": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100308_20200911_02_T1/LE07_L2SP_148047_20100308_20200911_02_T1_SR_B7.TIF",
+          "eo:bands": [
+            {
+              "name": "ETM_B7",
+              "center_wavelength": 2.2,
+              "full_width_half_max": 0.28,
+              "common_name": "swir22",
+              "description": "Short-wave infrared"
+            }
+          ],
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "reflectance"
+          ],
+          "title": "Short-wave Infrared Band 2.2",
+          "description": "Collection 2 Level-2 Short-wave Infrared Band 2.2 (SR_B7) Surface Reflectance",
+          "raster:bands": [
+            {
+              "scale": 2.75e-05,
+              "nodata": 0,
+              "offset": -0.2,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "mtl.txt": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100308_20200911_02_T1/LE07_L2SP_148047_20100308_20200911_02_T1_MTL.txt",
+          "type": "text/plain",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Product Metadata File (txt)",
+          "description": "Collection 2 Level-2 Product Metadata File (txt)"
+        },
+        "mtl.xml": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100308_20200911_02_T1/LE07_L2SP_148047_20100308_20200911_02_T1_MTL.xml",
+          "type": "application/xml",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Product Metadata File (xml)",
+          "description": "Collection 2 Level-2 Product Metadata File (xml)"
+        },
+        "cloud_qa": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100308_20200911_02_T1/LE07_L2SP_148047_20100308_20200911_02_T1_SR_CLOUD_QA.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "cloud",
+            "cloud-shadow",
+            "snow-ice",
+            "water-mask"
+          ],
+          "title": "Cloud Quality Assessment Band",
+          "description": "Collection 2 Level-2 Cloud Quality Assessment Band (SR_CLOUD_QA) Surface Reflectance Product",
+          "raster:bands": [
+            {
+              "unit": "bit index",
+              "data_type": "uint8",
+              "spatial_resolution": 30
+            }
+          ],
+          "classification:bitfields": [
+            {
+              "name": "ddv",
+              "length": 1,
+              "offset": 0,
+              "classes": [
+                {
+                  "name": "not_ddv",
+                  "value": 0,
+                  "description": "Pixel has no DDV"
+                },
+                {
+                  "name": "ddv",
+                  "value": 1,
+                  "description": "Pixel has DDV"
+                }
+              ],
+              "description": "Dense Dark Vegetation (DDV)"
+            },
+            {
+              "name": "cloud",
+              "length": 1,
+              "offset": 1,
+              "classes": [
+                {
+                  "name": "not_cloud",
+                  "value": 0,
+                  "description": "Pixel has no cloud"
+                },
+                {
+                  "name": "cloud",
+                  "value": 1,
+                  "description": "Pixel has cloud"
+                }
+              ],
+              "description": "Cloud mask"
+            },
+            {
+              "name": "cloud_shadow",
+              "length": 1,
+              "offset": 2,
+              "classes": [
+                {
+                  "name": "not_shadow",
+                  "value": 0,
+                  "description": "Pixel has no cloud shadow"
+                },
+                {
+                  "name": "shadow",
+                  "value": 1,
+                  "description": "Pixel has cloud shadow"
+                }
+              ],
+              "description": "Cloud shadow mask"
+            },
+            {
+              "name": "cloud_adjacent",
+              "length": 1,
+              "offset": 3,
+              "classes": [
+                {
+                  "name": "not_adjacent",
+                  "value": 0,
+                  "description": "Pixel is not adjacent to cloud"
+                },
+                {
+                  "name": "adjacent",
+                  "value": 1,
+                  "description": "Pixel is adjacent to cloud"
+                }
+              ],
+              "description": "Cloud adjacency"
+            },
+            {
+              "name": "snow",
+              "length": 1,
+              "offset": 4,
+              "classes": [
+                {
+                  "name": "not_snow",
+                  "value": 0,
+                  "description": "Pixel is not snow"
+                },
+                {
+                  "name": "shadow",
+                  "value": 1,
+                  "description": "Pixel is snow"
+                }
+              ],
+              "description": "Snow mask"
+            },
+            {
+              "name": "water",
+              "length": 1,
+              "offset": 5,
+              "classes": [
+                {
+                  "name": "not_water",
+                  "value": 0,
+                  "description": "Pixel is not water"
+                },
+                {
+                  "name": "water",
+                  "value": 1,
+                  "description": "Pixel is water"
+                }
+              ],
+              "description": "Water mask"
+            }
+          ]
+        },
+        "mtl.json": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100308_20200911_02_T1/LE07_L2SP_148047_20100308_20200911_02_T1_MTL.json",
+          "type": "application/json",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Product Metadata File (json)",
+          "description": "Collection 2 Level-2 Product Metadata File (json)"
+        },
+        "qa_pixel": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100308_20200911_02_T1/LE07_L2SP_148047_20100308_20200911_02_T1_QA_PIXEL.TIF",
+          "classification:bitfields": [
+            {
+              "name": "fill",
+              "length": 1,
+              "offset": 0,
+              "classes": [
+                {
+                  "name": "not_fill",
+                  "value": 0,
+                  "description": "Image data"
+                },
+                {
+                  "name": "fill",
+                  "value": 1,
+                  "description": "Fill data"
+                }
+              ],
+              "description": "Image or fill data"
+            },
+            {
+              "name": "dilated_cloud",
+              "length": 1,
+              "offset": 1,
+              "classes": [
+                {
+                  "name": "not_dilated",
+                  "value": 0,
+                  "description": "Cloud is not dilated or no cloud"
+                },
+                {
+                  "name": "dilated",
+                  "value": 1,
+                  "description": "Cloud dilation"
+                }
+              ],
+              "description": "Dilated cloud"
+            },
+            {
+              "name": "cloud",
+              "length": 1,
+              "offset": 3,
+              "classes": [
+                {
+                  "name": "not_cloud",
+                  "value": 0,
+                  "description": "Cloud confidence is not high"
+                },
+                {
+                  "name": "cloud",
+                  "value": 1,
+                  "description": "High confidence cloud"
+                }
+              ],
+              "description": "Cloud mask"
+            },
+            {
+              "name": "cloud_shadow",
+              "length": 1,
+              "offset": 4,
+              "classes": [
+                {
+                  "name": "not_shadow",
+                  "value": 0,
+                  "description": "Cloud shadow confidence is not high"
+                },
+                {
+                  "name": "shadow",
+                  "value": 1,
+                  "description": "High confidence cloud shadow"
+                }
+              ],
+              "description": "Cloud shadow mask"
+            },
+            {
+              "name": "snow",
+              "length": 1,
+              "offset": 5,
+              "classes": [
+                {
+                  "name": "not_snow",
+                  "value": 0,
+                  "description": "Snow/Ice confidence is not high"
+                },
+                {
+                  "name": "snow",
+                  "value": 1,
+                  "description": "High confidence snow cover"
+                }
+              ],
+              "description": "Snow/Ice mask"
+            },
+            {
+              "name": "clear",
+              "length": 1,
+              "offset": 6,
+              "classes": [
+                {
+                  "name": "not_clear",
+                  "value": 0,
+                  "description": "Cloud or dilated cloud bits are set"
+                },
+                {
+                  "name": "clear",
+                  "value": 1,
+                  "description": "Cloud and dilated cloud bits are not set"
+                }
+              ],
+              "description": "Clear mask"
+            },
+            {
+              "name": "water",
+              "length": 1,
+              "offset": 7,
+              "classes": [
+                {
+                  "name": "not_water",
+                  "value": 0,
+                  "description": "Land or cloud"
+                },
+                {
+                  "name": "water",
+                  "value": 1,
+                  "description": "Water"
+                }
+              ],
+              "description": "Water mask"
+            },
+            {
+              "name": "cloud_confidence",
+              "length": 2,
+              "offset": 8,
+              "classes": [
+                {
+                  "name": "not_set",
+                  "value": 0,
+                  "description": "No confidence level set"
+                },
+                {
+                  "name": "low",
+                  "value": 1,
+                  "description": "Low confidence cloud"
+                },
+                {
+                  "name": "medium",
+                  "value": 2,
+                  "description": "Medium confidence cloud"
+                },
+                {
+                  "name": "high",
+                  "value": 3,
+                  "description": "High confidence cloud"
+                }
+              ],
+              "description": "Cloud confidence levels"
+            },
+            {
+              "name": "cloud_shadow_confidence",
+              "length": 2,
+              "offset": 10,
+              "classes": [
+                {
+                  "name": "not_set",
+                  "value": 0,
+                  "description": "No confidence level set"
+                },
+                {
+                  "name": "low",
+                  "value": 1,
+                  "description": "Low confidence cloud shadow"
+                },
+                {
+                  "name": "reserved",
+                  "value": 2,
+                  "description": "Reserved - value not used"
+                },
+                {
+                  "name": "high",
+                  "value": 3,
+                  "description": "High confidence cloud shadow"
+                }
+              ],
+              "description": "Cloud shadow confidence levels"
+            },
+            {
+              "name": "snow_confidence",
+              "length": 2,
+              "offset": 12,
+              "classes": [
+                {
+                  "name": "not_set",
+                  "value": 0,
+                  "description": "No confidence level set"
+                },
+                {
+                  "name": "low",
+                  "value": 1,
+                  "description": "Low confidence snow/ice"
+                },
+                {
+                  "name": "reserved",
+                  "value": 2,
+                  "description": "Reserved - value not used"
+                },
+                {
+                  "name": "high",
+                  "value": 3,
+                  "description": "High confidence snow/ice"
+                }
+              ],
+              "description": "Snow/Ice confidence levels"
+            }
+          ],
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "cloud",
+            "cloud-shadow",
+            "snow-ice",
+            "water-mask"
+          ],
+          "title": "Pixel Quality Assessment Band",
+          "description": "Collection 2 Level-1 Pixel Quality Assessment Band (QA_PIXEL)",
+          "raster:bands": [
+            {
+              "unit": "bit index",
+              "nodata": 1,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "tilejson": {
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=landsat-c2-l2&item=LE07_L2SP_148047_20100308_02_T1&assets=red&assets=green&assets=blue&color_formula=gamma+RGB+2.7%2C+saturation+1.5%2C+sigmoidal+RGB+15+0.55",
+          "type": "application/json",
+          "roles": [
+            "tiles"
+          ],
+          "title": "TileJSON with default rendering"
+        },
+        "qa_radsat": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100308_20200911_02_T1/LE07_L2SP_148047_20100308_20200911_02_T1_QA_RADSAT.TIF",
+          "title": "Radiometric Saturation and Dropped Pixel Quality Assessment Band",
+          "description": "Collection 2 Level-1 Radiometric Saturation and Dropped Pixel Quality Assessment Band (QA_RADSAT)",
+          "classification:bitfields": [
+            {
+              "name": "band1",
+              "length": 1,
+              "offset": 0,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 1 not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 1 saturated"
+                }
+              ],
+              "description": "Band 1 radiometric saturation"
+            },
+            {
+              "name": "band2",
+              "length": 1,
+              "offset": 1,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 2 not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 2 saturated"
+                }
+              ],
+              "description": "Band 2 radiometric saturation"
+            },
+            {
+              "name": "band3",
+              "length": 1,
+              "offset": 2,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 3 not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 3 saturated"
+                }
+              ],
+              "description": "Band 3 radiometric saturation"
+            },
+            {
+              "name": "band4",
+              "length": 1,
+              "offset": 3,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 4 not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 4 saturated"
+                }
+              ],
+              "description": "Band 4 radiometric saturation"
+            },
+            {
+              "name": "band5",
+              "length": 1,
+              "offset": 4,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 5 not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 5 saturated"
+                }
+              ],
+              "description": "Band 5 radiometric saturation"
+            },
+            {
+              "name": "band6L",
+              "length": 1,
+              "offset": 5,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 6 low-gain not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 6 low-gain saturated"
+                }
+              ],
+              "description": "Band 6 low-gain radiometric saturation"
+            },
+            {
+              "name": "band7",
+              "length": 1,
+              "offset": 6,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 7 not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 7 saturated"
+                }
+              ],
+              "description": "Band 7 radiometric saturation"
+            },
+            {
+              "name": "band6H",
+              "length": 1,
+              "offset": 8,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 6 high-gain not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 6 high-gain saturated"
+                }
+              ],
+              "description": "Band 6 high-gain radiometric saturation"
+            },
+            {
+              "name": "dropped",
+              "length": 1,
+              "offset": 9,
+              "classes": [
+                {
+                  "name": "not_dropped",
+                  "value": 0,
+                  "description": "Detector has a value - pixel present"
+                },
+                {
+                  "name": "dropped",
+                  "value": 1,
+                  "description": "Detector does not have a value - no data"
+                }
+              ],
+              "description": "Dropped pixel"
+            }
+          ],
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "saturation"
+          ],
+          "raster:bands": [
+            {
+              "unit": "bit index",
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "atmos_opacity": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100308_20200911_02_T1/LE07_L2SP_148047_20100308_20200911_02_T1_SR_ATMOS_OPACITY.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Atmospheric Opacity Band",
+          "description": "Collection 2 Level-2 Atmospheric Opacity Band (SR_ATMOS_OPACITY) Surface Reflectance Product",
+          "raster:bands": [
+            {
+              "scale": 0.001,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "rendered_preview": {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=landsat-c2-l2&item=LE07_L2SP_148047_20100308_02_T1&assets=red&assets=green&assets=blue&color_formula=gamma+RGB+2.7%2C+saturation+1.5%2C+sigmoidal+RGB+15+0.55",
+          "type": "image/png",
+          "roles": [
+            "overview"
+          ],
+          "title": "Rendered preview"
+        }
+      },
+      "_msft:ts": "2026-11-01T07:02:40.873052Z",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.6096857,
+              19.7261984
+            ],
+            [
+              73.4020169,
+              19.4619775
+            ],
+            [
+              73.0244554,
+              17.8511578
+            ],
+            [
+              71.2419597,
+              18.1167657
+            ],
+            [
+              71.6096857,
+              19.7261984
+            ]
+          ]
+        ]
+      },
+      "_msft:etag": "d330e65e-5e63-40dc-966c-49329ab09ccd",
+      "collection": "landsat-c2-l2",
+      "properties": {
+        "gsd": 30,
+        "created": "2022-05-06T16:54:28.772466Z",
+        "sci:doi": "10.5066/P9C7I13B",
+        "datetime": "2010-03-08T05:26:05.390712Z",
+        "platform": "landsat-7",
+        "proj:epsg": 32643,
+        "proj:shape": [
+          7081,
+          8061
+        ],
+        "description": "Landsat Collection 2 Level-2",
+        "instruments": [
+          "etm+"
+        ],
+        "eo:cloud_cover": 0.0,
+        "proj:transform": [
+          30.0,
+          0.0,
+          96285.0,
+          0.0,
+          -30.0,
+          2186115.0
+        ],
+        "view:off_nadir": 0,
+        "landsat:wrs_row": "047",
+        "landsat:scene_id": "LE71480472010067SGS00",
+        "landsat:wrs_path": "148",
+        "landsat:wrs_type": "2",
+        "view:sun_azimuth": 126.97321585,
+        "landsat:correction": "L2SP",
+        "view:sun_elevation": 52.96858794,
+        "landsat:cloud_cover_land": 0.0,
+        "landsat:collection_number": "02",
+        "landsat:collection_category": "T1"
+      },
+      "stac_extensions": [
+        "https://stac-extensions.github.io/raster/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/view/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/projection/v1.0.0/schema.json",
+        "https://landsat.usgs.gov/stac/landsat-extension/v1.1.1/schema.json",
+        "https://stac-extensions.github.io/classification/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/scientific/v1.0.0/schema.json"
+      ],
+      "stac_version": "1.0.0"
+    },
+    {
+      "id": "LE07_L2SP_148047_20100204_02_T1",
+      "bbox": [
+        71.16645851,
+        17.81405452,
+        73.4892631,
+        19.76695548
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LE07_L2SP_148047_20100204_02_T1"
+        },
+        {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map?collection=landsat-c2-l2&item=LE07_L2SP_148047_20100204_02_T1",
+          "type": "text/html",
+          "title": "Map of item"
+        }
+      ],
+      "assets": {
+        "qa": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100204_20200911_02_T1/LE07_L2SP_148047_20100204_20200911_02_T1_ST_QA.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Surface Temperature Quality Assessment Band",
+          "description": "Collection 2 Level-2 Quality Assessment Band (ST_QA) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "unit": "kelvin",
+              "scale": 0.01,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "ang": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100204_20200911_02_T1/LE07_L2SP_148047_20100204_20200911_02_T1_ANG.txt",
+          "type": "text/plain",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Angle Coefficients File",
+          "description": "Collection 2 Level-1 Angle Coefficients File"
+        },
+        "red": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100204_20200911_02_T1/LE07_L2SP_148047_20100204_20200911_02_T1_SR_B3.TIF",
+          "eo:bands": [
+            {
+              "name": "ETM_B3",
+              "center_wavelength": 0.66,
+              "full_width_half_max": 0.06,
+              "common_name": "red",
+              "description": "Visible red"
+            }
+          ],
+          "description": "Collection 2 Level-2 Red Band (SR_B3) Surface Reflectance",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "reflectance"
+          ],
+          "title": "Red Band",
+          "raster:bands": [
+            {
+              "scale": 2.75e-05,
+              "nodata": 0,
+              "offset": -0.2,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "blue": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100204_20200911_02_T1/LE07_L2SP_148047_20100204_20200911_02_T1_SR_B1.TIF",
+          "eo:bands": [
+            {
+              "name": "ETM_B1",
+              "center_wavelength": 0.48,
+              "full_width_half_max": 0.07,
+              "common_name": "blue",
+              "description": "Visible blue"
+            }
+          ],
+          "description": "Collection 2 Level-2 Blue Band (SR_B1) Surface Reflectance",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "reflectance"
+          ],
+          "title": "Blue Band",
+          "raster:bands": [
+            {
+              "scale": 2.75e-05,
+              "nodata": 0,
+              "offset": -0.2,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "drad": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100204_20200911_02_T1/LE07_L2SP_148047_20100204_20200911_02_T1_ST_DRAD.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Downwelled Radiance Band",
+          "description": "Collection 2 Level-2 Downwelled Radiance Band (ST_DRAD) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "unit": "watt/steradian/square_meter/micrometer",
+              "scale": 0.001,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "emis": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100204_20200911_02_T1/LE07_L2SP_148047_20100204_20200911_02_T1_ST_EMIS.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Emissivity Band",
+          "description": "Collection 2 Level-2 Emissivity Band (ST_EMIS) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "unit": "emissivity coefficient",
+              "scale": 0.0001,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "emsd": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100204_20200911_02_T1/LE07_L2SP_148047_20100204_20200911_02_T1_ST_EMSD.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Emissivity Standard Deviation Band",
+          "description": "Collection 2 Level-2 Emissivity Standard Deviation Band (ST_EMSD) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "unit": "emissivity coefficient",
+              "scale": 0.0001,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "lwir": {
+          "gsd": 60,
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100204_20200911_02_T1/LE07_L2SP_148047_20100204_20200911_02_T1_ST_B6.TIF",
+          "eo:bands": [
+            {
+              "name": "ETM_B6",
+              "center_wavelength": 11.34,
+              "full_width_half_max": 2.05,
+              "common_name": "lwir",
+              "description": "Long-wave infrared"
+            }
+          ],
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "temperature"
+          ],
+          "title": "Surface Temperature Band",
+          "description": "Collection 2 Level-2 Thermal Infrared Band (ST_B6) Surface Temperature",
+          "raster:bands": [
+            {
+              "unit": "kelvin",
+              "scale": 0.00341802,
+              "nodata": 0,
+              "offset": 149,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "trad": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100204_20200911_02_T1/LE07_L2SP_148047_20100204_20200911_02_T1_ST_TRAD.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Thermal Radiance Band",
+          "description": "Collection 2 Level-2 Thermal Radiance Band (ST_TRAD) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "unit": "watt/steradian/square_meter/micrometer",
+              "scale": 0.001,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "urad": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100204_20200911_02_T1/LE07_L2SP_148047_20100204_20200911_02_T1_ST_URAD.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Upwelled Radiance Band",
+          "description": "Collection 2 Level-2 Upwelled Radiance Band (ST_URAD) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "unit": "watt/steradian/square_meter/micrometer",
+              "scale": 0.001,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "atran": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100204_20200911_02_T1/LE07_L2SP_148047_20100204_20200911_02_T1_ST_ATRAN.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Atmospheric Transmittance Band",
+          "description": "Collection 2 Level-2 Atmospheric Transmittance Band (ST_ATRAN) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "scale": 0.0001,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "cdist": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100204_20200911_02_T1/LE07_L2SP_148047_20100204_20200911_02_T1_ST_CDIST.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Cloud Distance Band",
+          "description": "Collection 2 Level-2 Cloud Distance Band (ST_CDIST) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "unit": "kilometer",
+              "scale": 0.01,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "green": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100204_20200911_02_T1/LE07_L2SP_148047_20100204_20200911_02_T1_SR_B2.TIF",
+          "eo:bands": [
+            {
+              "name": "ETM_B2",
+              "full_width_half_max": 0.08,
+              "common_name": "green",
+              "description": "Visible green",
+              "center_wavelength": 0.56
+            }
+          ],
+          "description": "Collection 2 Level-2 Green Band (SR_B2) Surface Reflectance",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "reflectance"
+          ],
+          "title": "Green Band",
+          "raster:bands": [
+            {
+              "scale": 2.75e-05,
+              "nodata": 0,
+              "offset": -0.2,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "nir08": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100204_20200911_02_T1/LE07_L2SP_148047_20100204_20200911_02_T1_SR_B4.TIF",
+          "eo:bands": [
+            {
+              "name": "ETM_B4",
+              "center_wavelength": 0.84,
+              "full_width_half_max": 0.13,
+              "common_name": "nir08",
+              "description": "Near infrared"
+            }
+          ],
+          "description": "Collection 2 Level-2 Near Infrared Band 0.8 (SR_B4) Surface Reflectance",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "reflectance"
+          ],
+          "title": "Near Infrared Band 0.8",
+          "raster:bands": [
+            {
+              "scale": 2.75e-05,
+              "nodata": 0,
+              "offset": -0.2,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "swir16": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100204_20200911_02_T1/LE07_L2SP_148047_20100204_20200911_02_T1_SR_B5.TIF",
+          "eo:bands": [
+            {
+              "name": "ETM_B5",
+              "center_wavelength": 1.65,
+              "full_width_half_max": 0.2,
+              "common_name": "swir16",
+              "description": "Short-wave infrared"
+            }
+          ],
+          "description": "Collection 2 Level-2 Short-wave Infrared Band 1.6 (SR_B5) Surface Reflectance",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "reflectance"
+          ],
+          "title": "Short-wave Infrared Band 1.6",
+          "raster:bands": [
+            {
+              "scale": 2.75e-05,
+              "nodata": 0,
+              "offset": -0.2,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "swir22": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100204_20200911_02_T1/LE07_L2SP_148047_20100204_20200911_02_T1_SR_B7.TIF",
+          "eo:bands": [
+            {
+              "name": "ETM_B7",
+              "center_wavelength": 2.2,
+              "full_width_half_max": 0.28,
+              "common_name": "swir22",
+              "description": "Short-wave infrared"
+            }
+          ],
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "reflectance"
+          ],
+          "title": "Short-wave Infrared Band 2.2",
+          "description": "Collection 2 Level-2 Short-wave Infrared Band 2.2 (SR_B7) Surface Reflectance",
+          "raster:bands": [
+            {
+              "scale": 2.75e-05,
+              "nodata": 0,
+              "offset": -0.2,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "mtl.txt": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100204_20200911_02_T1/LE07_L2SP_148047_20100204_20200911_02_T1_MTL.txt",
+          "type": "text/plain",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Product Metadata File (txt)",
+          "description": "Collection 2 Level-2 Product Metadata File (txt)"
+        },
+        "mtl.xml": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100204_20200911_02_T1/LE07_L2SP_148047_20100204_20200911_02_T1_MTL.xml",
+          "type": "application/xml",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Product Metadata File (xml)",
+          "description": "Collection 2 Level-2 Product Metadata File (xml)"
+        },
+        "cloud_qa": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100204_20200911_02_T1/LE07_L2SP_148047_20100204_20200911_02_T1_SR_CLOUD_QA.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "cloud",
+            "cloud-shadow",
+            "snow-ice",
+            "water-mask"
+          ],
+          "title": "Cloud Quality Assessment Band",
+          "description": "Collection 2 Level-2 Cloud Quality Assessment Band (SR_CLOUD_QA) Surface Reflectance Product",
+          "raster:bands": [
+            {
+              "unit": "bit index",
+              "data_type": "uint8",
+              "spatial_resolution": 30
+            }
+          ],
+          "classification:bitfields": [
+            {
+              "name": "ddv",
+              "length": 1,
+              "offset": 0,
+              "classes": [
+                {
+                  "name": "not_ddv",
+                  "value": 0,
+                  "description": "Pixel has no DDV"
+                },
+                {
+                  "name": "ddv",
+                  "value": 1,
+                  "description": "Pixel has DDV"
+                }
+              ],
+              "description": "Dense Dark Vegetation (DDV)"
+            },
+            {
+              "name": "cloud",
+              "length": 1,
+              "offset": 1,
+              "classes": [
+                {
+                  "name": "not_cloud",
+                  "value": 0,
+                  "description": "Pixel has no cloud"
+                },
+                {
+                  "name": "cloud",
+                  "value": 1,
+                  "description": "Pixel has cloud"
+                }
+              ],
+              "description": "Cloud mask"
+            },
+            {
+              "name": "cloud_shadow",
+              "length": 1,
+              "offset": 2,
+              "classes": [
+                {
+                  "name": "not_shadow",
+                  "value": 0,
+                  "description": "Pixel has no cloud shadow"
+                },
+                {
+                  "name": "shadow",
+                  "value": 1,
+                  "description": "Pixel has cloud shadow"
+                }
+              ],
+              "description": "Cloud shadow mask"
+            },
+            {
+              "name": "cloud_adjacent",
+              "length": 1,
+              "offset": 3,
+              "classes": [
+                {
+                  "name": "not_adjacent",
+                  "value": 0,
+                  "description": "Pixel is not adjacent to cloud"
+                },
+                {
+                  "name": "adjacent",
+                  "value": 1,
+                  "description": "Pixel is adjacent to cloud"
+                }
+              ],
+              "description": "Cloud adjacency"
+            },
+            {
+              "name": "snow",
+              "length": 1,
+              "offset": 4,
+              "classes": [
+                {
+                  "name": "not_snow",
+                  "value": 0,
+                  "description": "Pixel is not snow"
+                },
+                {
+                  "name": "shadow",
+                  "value": 1,
+                  "description": "Pixel is snow"
+                }
+              ],
+              "description": "Snow mask"
+            },
+            {
+              "name": "water",
+              "length": 1,
+              "offset": 5,
+              "classes": [
+                {
+                  "name": "not_water",
+                  "value": 0,
+                  "description": "Pixel is not water"
+                },
+                {
+                  "name": "water",
+                  "value": 1,
+                  "description": "Pixel is water"
+                }
+              ],
+              "description": "Water mask"
+            }
+          ]
+        },
+        "mtl.json": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100204_20200911_02_T1/LE07_L2SP_148047_20100204_20200911_02_T1_MTL.json",
+          "type": "application/json",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Product Metadata File (json)",
+          "description": "Collection 2 Level-2 Product Metadata File (json)"
+        },
+        "qa_pixel": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100204_20200911_02_T1/LE07_L2SP_148047_20100204_20200911_02_T1_QA_PIXEL.TIF",
+          "classification:bitfields": [
+            {
+              "name": "fill",
+              "length": 1,
+              "offset": 0,
+              "classes": [
+                {
+                  "name": "not_fill",
+                  "value": 0,
+                  "description": "Image data"
+                },
+                {
+                  "name": "fill",
+                  "value": 1,
+                  "description": "Fill data"
+                }
+              ],
+              "description": "Image or fill data"
+            },
+            {
+              "name": "dilated_cloud",
+              "length": 1,
+              "offset": 1,
+              "classes": [
+                {
+                  "name": "not_dilated",
+                  "value": 0,
+                  "description": "Cloud is not dilated or no cloud"
+                },
+                {
+                  "name": "dilated",
+                  "value": 1,
+                  "description": "Cloud dilation"
+                }
+              ],
+              "description": "Dilated cloud"
+            },
+            {
+              "name": "cloud",
+              "length": 1,
+              "offset": 3,
+              "classes": [
+                {
+                  "name": "not_cloud",
+                  "value": 0,
+                  "description": "Cloud confidence is not high"
+                },
+                {
+                  "name": "cloud",
+                  "value": 1,
+                  "description": "High confidence cloud"
+                }
+              ],
+              "description": "Cloud mask"
+            },
+            {
+              "name": "cloud_shadow",
+              "length": 1,
+              "offset": 4,
+              "classes": [
+                {
+                  "name": "not_shadow",
+                  "value": 0,
+                  "description": "Cloud shadow confidence is not high"
+                },
+                {
+                  "name": "shadow",
+                  "value": 1,
+                  "description": "High confidence cloud shadow"
+                }
+              ],
+              "description": "Cloud shadow mask"
+            },
+            {
+              "name": "snow",
+              "length": 1,
+              "offset": 5,
+              "classes": [
+                {
+                  "name": "not_snow",
+                  "value": 0,
+                  "description": "Snow/Ice confidence is not high"
+                },
+                {
+                  "name": "snow",
+                  "value": 1,
+                  "description": "High confidence snow cover"
+                }
+              ],
+              "description": "Snow/Ice mask"
+            },
+            {
+              "name": "clear",
+              "length": 1,
+              "offset": 6,
+              "classes": [
+                {
+                  "name": "not_clear",
+                  "value": 0,
+                  "description": "Cloud or dilated cloud bits are set"
+                },
+                {
+                  "name": "clear",
+                  "value": 1,
+                  "description": "Cloud and dilated cloud bits are not set"
+                }
+              ],
+              "description": "Clear mask"
+            },
+            {
+              "name": "water",
+              "length": 1,
+              "offset": 7,
+              "classes": [
+                {
+                  "name": "not_water",
+                  "value": 0,
+                  "description": "Land or cloud"
+                },
+                {
+                  "name": "water",
+                  "value": 1,
+                  "description": "Water"
+                }
+              ],
+              "description": "Water mask"
+            },
+            {
+              "name": "cloud_confidence",
+              "length": 2,
+              "offset": 8,
+              "classes": [
+                {
+                  "name": "not_set",
+                  "value": 0,
+                  "description": "No confidence level set"
+                },
+                {
+                  "name": "low",
+                  "value": 1,
+                  "description": "Low confidence cloud"
+                },
+                {
+                  "name": "medium",
+                  "value": 2,
+                  "description": "Medium confidence cloud"
+                },
+                {
+                  "name": "high",
+                  "value": 3,
+                  "description": "High confidence cloud"
+                }
+              ],
+              "description": "Cloud confidence levels"
+            },
+            {
+              "name": "cloud_shadow_confidence",
+              "length": 2,
+              "offset": 10,
+              "classes": [
+                {
+                  "name": "not_set",
+                  "value": 0,
+                  "description": "No confidence level set"
+                },
+                {
+                  "name": "low",
+                  "value": 1,
+                  "description": "Low confidence cloud shadow"
+                },
+                {
+                  "name": "reserved",
+                  "value": 2,
+                  "description": "Reserved - value not used"
+                },
+                {
+                  "name": "high",
+                  "value": 3,
+                  "description": "High confidence cloud shadow"
+                }
+              ],
+              "description": "Cloud shadow confidence levels"
+            },
+            {
+              "name": "snow_confidence",
+              "length": 2,
+              "offset": 12,
+              "classes": [
+                {
+                  "name": "not_set",
+                  "value": 0,
+                  "description": "No confidence level set"
+                },
+                {
+                  "name": "low",
+                  "value": 1,
+                  "description": "Low confidence snow/ice"
+                },
+                {
+                  "name": "reserved",
+                  "value": 2,
+                  "description": "Reserved - value not used"
+                },
+                {
+                  "name": "high",
+                  "value": 3,
+                  "description": "High confidence snow/ice"
+                }
+              ],
+              "description": "Snow/Ice confidence levels"
+            }
+          ],
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "cloud",
+            "cloud-shadow",
+            "snow-ice",
+            "water-mask"
+          ],
+          "title": "Pixel Quality Assessment Band",
+          "description": "Collection 2 Level-1 Pixel Quality Assessment Band (QA_PIXEL)",
+          "raster:bands": [
+            {
+              "unit": "bit index",
+              "nodata": 1,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "tilejson": {
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=landsat-c2-l2&item=LE07_L2SP_148047_20100204_02_T1&assets=red&assets=green&assets=blue&color_formula=gamma+RGB+2.7%2C+saturation+1.5%2C+sigmoidal+RGB+15+0.55",
+          "type": "application/json",
+          "roles": [
+            "tiles"
+          ],
+          "title": "TileJSON with default rendering"
+        },
+        "qa_radsat": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100204_20200911_02_T1/LE07_L2SP_148047_20100204_20200911_02_T1_QA_RADSAT.TIF",
+          "title": "Radiometric Saturation and Dropped Pixel Quality Assessment Band",
+          "description": "Collection 2 Level-1 Radiometric Saturation and Dropped Pixel Quality Assessment Band (QA_RADSAT)",
+          "classification:bitfields": [
+            {
+              "name": "band1",
+              "length": 1,
+              "offset": 0,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 1 not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 1 saturated"
+                }
+              ],
+              "description": "Band 1 radiometric saturation"
+            },
+            {
+              "name": "band2",
+              "length": 1,
+              "offset": 1,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 2 not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 2 saturated"
+                }
+              ],
+              "description": "Band 2 radiometric saturation"
+            },
+            {
+              "name": "band3",
+              "length": 1,
+              "offset": 2,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 3 not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 3 saturated"
+                }
+              ],
+              "description": "Band 3 radiometric saturation"
+            },
+            {
+              "name": "band4",
+              "length": 1,
+              "offset": 3,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 4 not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 4 saturated"
+                }
+              ],
+              "description": "Band 4 radiometric saturation"
+            },
+            {
+              "name": "band5",
+              "length": 1,
+              "offset": 4,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 5 not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 5 saturated"
+                }
+              ],
+              "description": "Band 5 radiometric saturation"
+            },
+            {
+              "name": "band6L",
+              "length": 1,
+              "offset": 5,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 6 low-gain not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 6 low-gain saturated"
+                }
+              ],
+              "description": "Band 6 low-gain radiometric saturation"
+            },
+            {
+              "name": "band7",
+              "length": 1,
+              "offset": 6,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 7 not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 7 saturated"
+                }
+              ],
+              "description": "Band 7 radiometric saturation"
+            },
+            {
+              "name": "band6H",
+              "length": 1,
+              "offset": 8,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 6 high-gain not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 6 high-gain saturated"
+                }
+              ],
+              "description": "Band 6 high-gain radiometric saturation"
+            },
+            {
+              "name": "dropped",
+              "length": 1,
+              "offset": 9,
+              "classes": [
+                {
+                  "name": "not_dropped",
+                  "value": 0,
+                  "description": "Detector has a value - pixel present"
+                },
+                {
+                  "name": "dropped",
+                  "value": 1,
+                  "description": "Detector does not have a value - no data"
+                }
+              ],
+              "description": "Dropped pixel"
+            }
+          ],
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "saturation"
+          ],
+          "raster:bands": [
+            {
+              "unit": "bit index",
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "atmos_opacity": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100204_20200911_02_T1/LE07_L2SP_148047_20100204_20200911_02_T1_SR_ATMOS_OPACITY.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Atmospheric Opacity Band",
+          "description": "Collection 2 Level-2 Atmospheric Opacity Band (SR_ATMOS_OPACITY) Surface Reflectance Product",
+          "raster:bands": [
+            {
+              "scale": 0.001,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "rendered_preview": {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=landsat-c2-l2&item=LE07_L2SP_148047_20100204_02_T1&assets=red&assets=green&assets=blue&color_formula=gamma+RGB+2.7%2C+saturation+1.5%2C+sigmoidal+RGB+15+0.55",
+          "type": "image/png",
+          "roles": [
+            "overview"
+          ],
+          "title": "Rendered preview"
+        }
+      },
+      "_msft:ts": "2026-11-01T07:02:40.806801Z",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.625645,
+              19.7286659
+            ],
+            [
+              73.4191445,
+              19.4637539
+            ],
+            [
+              73.0408505,
+              17.8529493
+            ],
+            [
+              71.2574766,
+              18.1192337
+            ],
+            [
+              71.625645,
+              19.7286659
+            ]
+          ]
+        ]
+      },
+      "_msft:etag": "d3177c96-fefa-4f07-87ed-a9145370c151",
+      "collection": "landsat-c2-l2",
+      "properties": {
+        "gsd": 30,
+        "created": "2022-05-06T16:54:28.380996Z",
+        "sci:doi": "10.5066/P9C7I13B",
+        "datetime": "2010-02-04T05:25:47.172594Z",
+        "platform": "landsat-7",
+        "proj:epsg": 32643,
+        "proj:shape": [
+          7091,
+          8061
+        ],
+        "description": "Landsat Collection 2 Level-2",
+        "instruments": [
+          "etm+"
+        ],
+        "eo:cloud_cover": 1.0,
+        "proj:transform": [
+          30.0,
+          0.0,
+          98085.0,
+          0.0,
+          -30.0,
+          2186415.0
+        ],
+        "view:off_nadir": 0,
+        "landsat:wrs_row": "047",
+        "landsat:scene_id": "LE71480472010035ASN00",
+        "landsat:wrs_path": "148",
+        "landsat:wrs_type": "2",
+        "view:sun_azimuth": 138.2907177,
+        "landsat:correction": "L2SP",
+        "view:sun_elevation": 44.38354549,
+        "landsat:cloud_cover_land": 0.0,
+        "landsat:collection_number": "02",
+        "landsat:collection_category": "T1"
+      },
+      "stac_extensions": [
+        "https://stac-extensions.github.io/raster/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/view/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/projection/v1.0.0/schema.json",
+        "https://landsat.usgs.gov/stac/landsat-extension/v1.1.1/schema.json",
+        "https://stac-extensions.github.io/classification/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/scientific/v1.0.0/schema.json"
+      ],
+      "stac_version": "1.0.0"
+    },
+    {
+      "id": "LT05_L2SP_148047_20100503_02_T1",
+      "bbox": [
+        71.22130852,
+        17.79885452,
+        73.51770308,
+        19.74280548
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LT05_L2SP_148047_20100503_02_T1"
+        },
+        {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map?collection=landsat-c2-l2&item=LT05_L2SP_148047_20100503_02_T1",
+          "type": "text/html",
+          "title": "Map of item"
+        }
+      ],
+      "assets": {
+        "qa": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/148/047/LT05_L2SP_148047_20100503_20200824_02_T1/LT05_L2SP_148047_20100503_20200824_02_T1_ST_QA.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Surface Temperature Quality Assessment Band",
+          "description": "Collection 2 Level-2 Quality Assessment Band (ST_QA) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "unit": "kelvin",
+              "scale": 0.01,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "ang": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/148/047/LT05_L2SP_148047_20100503_20200824_02_T1/LT05_L2SP_148047_20100503_20200824_02_T1_ANG.txt",
+          "type": "text/plain",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Angle Coefficients File",
+          "description": "Collection 2 Level-1 Angle Coefficients File"
+        },
+        "red": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/148/047/LT05_L2SP_148047_20100503_20200824_02_T1/LT05_L2SP_148047_20100503_20200824_02_T1_SR_B3.TIF",
+          "eo:bands": [
+            {
+              "name": "TM_B3",
+              "center_wavelength": 0.66,
+              "full_width_half_max": 0.06,
+              "common_name": "red",
+              "description": "Visible red"
+            }
+          ],
+          "description": "Collection 2 Level-2 Red Band (SR_B3) Surface Reflectance",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "reflectance"
+          ],
+          "title": "Red Band",
+          "raster:bands": [
+            {
+              "scale": 2.75e-05,
+              "nodata": 0,
+              "offset": -0.2,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "blue": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/148/047/LT05_L2SP_148047_20100503_20200824_02_T1/LT05_L2SP_148047_20100503_20200824_02_T1_SR_B1.TIF",
+          "eo:bands": [
+            {
+              "name": "TM_B1",
+              "center_wavelength": 0.49,
+              "full_width_half_max": 0.07,
+              "common_name": "blue",
+              "description": "Visible blue"
+            }
+          ],
+          "description": "Collection 2 Level-2 Blue Band (SR_B1) Surface Reflectance",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "reflectance"
+          ],
+          "title": "Blue Band",
+          "raster:bands": [
+            {
+              "scale": 2.75e-05,
+              "nodata": 0,
+              "offset": -0.2,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "drad": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/148/047/LT05_L2SP_148047_20100503_20200824_02_T1/LT05_L2SP_148047_20100503_20200824_02_T1_ST_DRAD.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Downwelled Radiance Band",
+          "description": "Collection 2 Level-2 Downwelled Radiance Band (ST_DRAD) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "unit": "watt/steradian/square_meter/micrometer",
+              "scale": 0.001,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "emis": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/148/047/LT05_L2SP_148047_20100503_20200824_02_T1/LT05_L2SP_148047_20100503_20200824_02_T1_ST_EMIS.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Emissivity Band",
+          "description": "Collection 2 Level-2 Emissivity Band (ST_EMIS) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "unit": "emissivity coefficient",
+              "scale": 0.0001,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "emsd": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/148/047/LT05_L2SP_148047_20100503_20200824_02_T1/LT05_L2SP_148047_20100503_20200824_02_T1_ST_EMSD.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Emissivity Standard Deviation Band",
+          "description": "Collection 2 Level-2 Emissivity Standard Deviation Band (ST_EMSD) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "unit": "emissivity coefficient",
+              "scale": 0.0001,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "lwir": {
+          "gsd": 120,
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/148/047/LT05_L2SP_148047_20100503_20200824_02_T1/LT05_L2SP_148047_20100503_20200824_02_T1_ST_B6.TIF",
+          "eo:bands": [
+            {
+              "name": "TM_B6",
+              "center_wavelength": 11.45,
+              "full_width_half_max": 2.1,
+              "common_name": "lwir",
+              "description": "Long-wave infrared"
+            }
+          ],
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "temperature"
+          ],
+          "title": "Surface Temperature Band",
+          "description": "Collection 2 Level-2 Thermal Infrared Band (ST_B6) Surface Temperature",
+          "raster:bands": [
+            {
+              "unit": "kelvin",
+              "scale": 0.00341802,
+              "nodata": 0,
+              "offset": 149,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "trad": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/148/047/LT05_L2SP_148047_20100503_20200824_02_T1/LT05_L2SP_148047_20100503_20200824_02_T1_ST_TRAD.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Thermal Radiance Band",
+          "description": "Collection 2 Level-2 Thermal Radiance Band (ST_TRAD) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "unit": "watt/steradian/square_meter/micrometer",
+              "scale": 0.001,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "urad": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/148/047/LT05_L2SP_148047_20100503_20200824_02_T1/LT05_L2SP_148047_20100503_20200824_02_T1_ST_URAD.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Upwelled Radiance Band",
+          "description": "Collection 2 Level-2 Upwelled Radiance Band (ST_URAD) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "unit": "watt/steradian/square_meter/micrometer",
+              "scale": 0.001,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "atran": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/148/047/LT05_L2SP_148047_20100503_20200824_02_T1/LT05_L2SP_148047_20100503_20200824_02_T1_ST_ATRAN.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Atmospheric Transmittance Band",
+          "description": "Collection 2 Level-2 Atmospheric Transmittance Band (ST_ATRAN) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "scale": 0.0001,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "cdist": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/148/047/LT05_L2SP_148047_20100503_20200824_02_T1/LT05_L2SP_148047_20100503_20200824_02_T1_ST_CDIST.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Cloud Distance Band",
+          "description": "Collection 2 Level-2 Cloud Distance Band (ST_CDIST) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "unit": "kilometer",
+              "scale": 0.01,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "green": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/148/047/LT05_L2SP_148047_20100503_20200824_02_T1/LT05_L2SP_148047_20100503_20200824_02_T1_SR_B2.TIF",
+          "eo:bands": [
+            {
+              "name": "TM_B2",
+              "full_width_half_max": 0.08,
+              "common_name": "green",
+              "description": "Visible green",
+              "center_wavelength": 0.56
+            }
+          ],
+          "description": "Collection 2 Level-2 Green Band (SR_B2) Surface Reflectance",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "reflectance"
+          ],
+          "title": "Green Band",
+          "raster:bands": [
+            {
+              "scale": 2.75e-05,
+              "nodata": 0,
+              "offset": -0.2,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "nir08": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/148/047/LT05_L2SP_148047_20100503_20200824_02_T1/LT05_L2SP_148047_20100503_20200824_02_T1_SR_B4.TIF",
+          "eo:bands": [
+            {
+              "name": "TM_B4",
+              "center_wavelength": 0.83,
+              "full_width_half_max": 0.14,
+              "common_name": "nir08",
+              "description": "Near infrared"
+            }
+          ],
+          "description": "Collection 2 Level-2 Near Infrared Band 0.8 (SR_B4) Surface Reflectance",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "reflectance"
+          ],
+          "title": "Near Infrared Band 0.8",
+          "raster:bands": [
+            {
+              "scale": 2.75e-05,
+              "nodata": 0,
+              "offset": -0.2,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "swir16": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/148/047/LT05_L2SP_148047_20100503_20200824_02_T1/LT05_L2SP_148047_20100503_20200824_02_T1_SR_B5.TIF",
+          "eo:bands": [
+            {
+              "name": "TM_B5",
+              "center_wavelength": 1.65,
+              "full_width_half_max": 0.2,
+              "common_name": "swir16",
+              "description": "Short-wave infrared"
+            }
+          ],
+          "description": "Collection 2 Level-2 Short-wave Infrared Band 1.6 (SR_B5) Surface Reflectance",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "reflectance"
+          ],
+          "title": "Short-wave Infrared Band 1.6",
+          "raster:bands": [
+            {
+              "scale": 2.75e-05,
+              "nodata": 0,
+              "offset": -0.2,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "swir22": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/148/047/LT05_L2SP_148047_20100503_20200824_02_T1/LT05_L2SP_148047_20100503_20200824_02_T1_SR_B7.TIF",
+          "eo:bands": [
+            {
+              "name": "TM_B7",
+              "center_wavelength": 2.22,
+              "full_width_half_max": 0.27,
+              "common_name": "swir22",
+              "description": "Short-wave infrared"
+            }
+          ],
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "reflectance"
+          ],
+          "title": "Short-wave Infrared Band 2.2",
+          "description": "Collection 2 Level-2 Short-wave Infrared Band 2.2 (SR_B7) Surface Reflectance",
+          "raster:bands": [
+            {
+              "scale": 2.75e-05,
+              "nodata": 0,
+              "offset": -0.2,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "mtl.txt": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/148/047/LT05_L2SP_148047_20100503_20200824_02_T1/LT05_L2SP_148047_20100503_20200824_02_T1_MTL.txt",
+          "type": "text/plain",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Product Metadata File (txt)",
+          "description": "Collection 2 Level-2 Product Metadata File (txt)"
+        },
+        "mtl.xml": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/148/047/LT05_L2SP_148047_20100503_20200824_02_T1/LT05_L2SP_148047_20100503_20200824_02_T1_MTL.xml",
+          "type": "application/xml",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Product Metadata File (xml)",
+          "description": "Collection 2 Level-2 Product Metadata File (xml)"
+        },
+        "cloud_qa": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/148/047/LT05_L2SP_148047_20100503_20200824_02_T1/LT05_L2SP_148047_20100503_20200824_02_T1_SR_CLOUD_QA.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "cloud",
+            "cloud-shadow",
+            "snow-ice",
+            "water-mask"
+          ],
+          "title": "Cloud Quality Assessment Band",
+          "description": "Collection 2 Level-2 Cloud Quality Assessment Band (SR_CLOUD_QA) Surface Reflectance Product",
+          "raster:bands": [
+            {
+              "unit": "bit index",
+              "data_type": "uint8",
+              "spatial_resolution": 30
+            }
+          ],
+          "classification:bitfields": [
+            {
+              "name": "ddv",
+              "length": 1,
+              "offset": 0,
+              "classes": [
+                {
+                  "name": "not_ddv",
+                  "value": 0,
+                  "description": "Pixel has no DDV"
+                },
+                {
+                  "name": "ddv",
+                  "value": 1,
+                  "description": "Pixel has DDV"
+                }
+              ],
+              "description": "Dense Dark Vegetation (DDV)"
+            },
+            {
+              "name": "cloud",
+              "length": 1,
+              "offset": 1,
+              "classes": [
+                {
+                  "name": "not_cloud",
+                  "value": 0,
+                  "description": "Pixel has no cloud"
+                },
+                {
+                  "name": "cloud",
+                  "value": 1,
+                  "description": "Pixel has cloud"
+                }
+              ],
+              "description": "Cloud mask"
+            },
+            {
+              "name": "cloud_shadow",
+              "length": 1,
+              "offset": 2,
+              "classes": [
+                {
+                  "name": "not_shadow",
+                  "value": 0,
+                  "description": "Pixel has no cloud shadow"
+                },
+                {
+                  "name": "shadow",
+                  "value": 1,
+                  "description": "Pixel has cloud shadow"
+                }
+              ],
+              "description": "Cloud shadow mask"
+            },
+            {
+              "name": "cloud_adjacent",
+              "length": 1,
+              "offset": 3,
+              "classes": [
+                {
+                  "name": "not_adjacent",
+                  "value": 0,
+                  "description": "Pixel is not adjacent to cloud"
+                },
+                {
+                  "name": "adjacent",
+                  "value": 1,
+                  "description": "Pixel is adjacent to cloud"
+                }
+              ],
+              "description": "Cloud adjacency"
+            },
+            {
+              "name": "snow",
+              "length": 1,
+              "offset": 4,
+              "classes": [
+                {
+                  "name": "not_snow",
+                  "value": 0,
+                  "description": "Pixel is not snow"
+                },
+                {
+                  "name": "shadow",
+                  "value": 1,
+                  "description": "Pixel is snow"
+                }
+              ],
+              "description": "Snow mask"
+            },
+            {
+              "name": "water",
+              "length": 1,
+              "offset": 5,
+              "classes": [
+                {
+                  "name": "not_water",
+                  "value": 0,
+                  "description": "Pixel is not water"
+                },
+                {
+                  "name": "water",
+                  "value": 1,
+                  "description": "Pixel is water"
+                }
+              ],
+              "description": "Water mask"
+            }
+          ]
+        },
+        "mtl.json": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/148/047/LT05_L2SP_148047_20100503_20200824_02_T1/LT05_L2SP_148047_20100503_20200824_02_T1_MTL.json",
+          "type": "application/json",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Product Metadata File (json)",
+          "description": "Collection 2 Level-2 Product Metadata File (json)"
+        },
+        "qa_pixel": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/148/047/LT05_L2SP_148047_20100503_20200824_02_T1/LT05_L2SP_148047_20100503_20200824_02_T1_QA_PIXEL.TIF",
+          "classification:bitfields": [
+            {
+              "name": "fill",
+              "length": 1,
+              "offset": 0,
+              "classes": [
+                {
+                  "name": "not_fill",
+                  "value": 0,
+                  "description": "Image data"
+                },
+                {
+                  "name": "fill",
+                  "value": 1,
+                  "description": "Fill data"
+                }
+              ],
+              "description": "Image or fill data"
+            },
+            {
+              "name": "dilated_cloud",
+              "length": 1,
+              "offset": 1,
+              "classes": [
+                {
+                  "name": "not_dilated",
+                  "value": 0,
+                  "description": "Cloud is not dilated or no cloud"
+                },
+                {
+                  "name": "dilated",
+                  "value": 1,
+                  "description": "Cloud dilation"
+                }
+              ],
+              "description": "Dilated cloud"
+            },
+            {
+              "name": "cloud",
+              "length": 1,
+              "offset": 3,
+              "classes": [
+                {
+                  "name": "not_cloud",
+                  "value": 0,
+                  "description": "Cloud confidence is not high"
+                },
+                {
+                  "name": "cloud",
+                  "value": 1,
+                  "description": "High confidence cloud"
+                }
+              ],
+              "description": "Cloud mask"
+            },
+            {
+              "name": "cloud_shadow",
+              "length": 1,
+              "offset": 4,
+              "classes": [
+                {
+                  "name": "not_shadow",
+                  "value": 0,
+                  "description": "Cloud shadow confidence is not high"
+                },
+                {
+                  "name": "shadow",
+                  "value": 1,
+                  "description": "High confidence cloud shadow"
+                }
+              ],
+              "description": "Cloud shadow mask"
+            },
+            {
+              "name": "snow",
+              "length": 1,
+              "offset": 5,
+              "classes": [
+                {
+                  "name": "not_snow",
+                  "value": 0,
+                  "description": "Snow/Ice confidence is not high"
+                },
+                {
+                  "name": "snow",
+                  "value": 1,
+                  "description": "High confidence snow cover"
+                }
+              ],
+              "description": "Snow/Ice mask"
+            },
+            {
+              "name": "clear",
+              "length": 1,
+              "offset": 6,
+              "classes": [
+                {
+                  "name": "not_clear",
+                  "value": 0,
+                  "description": "Cloud or dilated cloud bits are set"
+                },
+                {
+                  "name": "clear",
+                  "value": 1,
+                  "description": "Cloud and dilated cloud bits are not set"
+                }
+              ],
+              "description": "Clear mask"
+            },
+            {
+              "name": "water",
+              "length": 1,
+              "offset": 7,
+              "classes": [
+                {
+                  "name": "not_water",
+                  "value": 0,
+                  "description": "Land or cloud"
+                },
+                {
+                  "name": "water",
+                  "value": 1,
+                  "description": "Water"
+                }
+              ],
+              "description": "Water mask"
+            },
+            {
+              "name": "cloud_confidence",
+              "length": 2,
+              "offset": 8,
+              "classes": [
+                {
+                  "name": "not_set",
+                  "value": 0,
+                  "description": "No confidence level set"
+                },
+                {
+                  "name": "low",
+                  "value": 1,
+                  "description": "Low confidence cloud"
+                },
+                {
+                  "name": "medium",
+                  "value": 2,
+                  "description": "Medium confidence cloud"
+                },
+                {
+                  "name": "high",
+                  "value": 3,
+                  "description": "High confidence cloud"
+                }
+              ],
+              "description": "Cloud confidence levels"
+            },
+            {
+              "name": "cloud_shadow_confidence",
+              "length": 2,
+              "offset": 10,
+              "classes": [
+                {
+                  "name": "not_set",
+                  "value": 0,
+                  "description": "No confidence level set"
+                },
+                {
+                  "name": "low",
+                  "value": 1,
+                  "description": "Low confidence cloud shadow"
+                },
+                {
+                  "name": "reserved",
+                  "value": 2,
+                  "description": "Reserved - value not used"
+                },
+                {
+                  "name": "high",
+                  "value": 3,
+                  "description": "High confidence cloud shadow"
+                }
+              ],
+              "description": "Cloud shadow confidence levels"
+            },
+            {
+              "name": "snow_confidence",
+              "length": 2,
+              "offset": 12,
+              "classes": [
+                {
+                  "name": "not_set",
+                  "value": 0,
+                  "description": "No confidence level set"
+                },
+                {
+                  "name": "low",
+                  "value": 1,
+                  "description": "Low confidence snow/ice"
+                },
+                {
+                  "name": "reserved",
+                  "value": 2,
+                  "description": "Reserved - value not used"
+                },
+                {
+                  "name": "high",
+                  "value": 3,
+                  "description": "High confidence snow/ice"
+                }
+              ],
+              "description": "Snow/Ice confidence levels"
+            }
+          ],
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "cloud",
+            "cloud-shadow",
+            "snow-ice",
+            "water-mask"
+          ],
+          "title": "Pixel Quality Assessment Band",
+          "description": "Collection 2 Level-1 Pixel Quality Assessment Band (QA_PIXEL)",
+          "raster:bands": [
+            {
+              "unit": "bit index",
+              "nodata": 1,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "tilejson": {
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=landsat-c2-l2&item=LT05_L2SP_148047_20100503_02_T1&assets=red&assets=green&assets=blue&color_formula=gamma+RGB+2.7%2C+saturation+1.5%2C+sigmoidal+RGB+15+0.55",
+          "type": "application/json",
+          "roles": [
+            "tiles"
+          ],
+          "title": "TileJSON with default rendering"
+        },
+        "qa_radsat": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/148/047/LT05_L2SP_148047_20100503_20200824_02_T1/LT05_L2SP_148047_20100503_20200824_02_T1_QA_RADSAT.TIF",
+          "title": "Radiometric Saturation and Dropped Pixel Quality Assessment Band",
+          "description": "Collection 2 Level-1 Radiometric Saturation and Dropped Pixel Quality Assessment Band (QA_RADSAT)",
+          "classification:bitfields": [
+            {
+              "name": "band1",
+              "length": 1,
+              "offset": 0,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 1 not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 1 saturated"
+                }
+              ],
+              "description": "Band 1 radiometric saturation"
+            },
+            {
+              "name": "band2",
+              "length": 1,
+              "offset": 1,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 2 not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 2 saturated"
+                }
+              ],
+              "description": "Band 2 radiometric saturation"
+            },
+            {
+              "name": "band3",
+              "length": 1,
+              "offset": 2,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 3 not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 3 saturated"
+                }
+              ],
+              "description": "Band 3 radiometric saturation"
+            },
+            {
+              "name": "band4",
+              "length": 1,
+              "offset": 3,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 4 not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 4 saturated"
+                }
+              ],
+              "description": "Band 4 radiometric saturation"
+            },
+            {
+              "name": "band5",
+              "length": 1,
+              "offset": 4,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 5 not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 5 saturated"
+                }
+              ],
+              "description": "Band 5 radiometric saturation"
+            },
+            {
+              "name": "band6",
+              "length": 1,
+              "offset": 5,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 6 not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 6 saturated"
+                }
+              ],
+              "description": "Band 6 radiometric saturation"
+            },
+            {
+              "name": "band7",
+              "length": 1,
+              "offset": 6,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 7 not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 7 saturated"
+                }
+              ],
+              "description": "Band 7 radiometric saturation"
+            },
+            {
+              "name": "dropped",
+              "length": 1,
+              "offset": 9,
+              "classes": [
+                {
+                  "name": "not_dropped",
+                  "value": 0,
+                  "description": "Detector has a value - pixel present"
+                },
+                {
+                  "name": "dropped",
+                  "value": 1,
+                  "description": "Detector does not have a value - no data"
+                }
+              ],
+              "description": "Dropped pixel"
+            }
+          ],
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "saturation"
+          ],
+          "raster:bands": [
+            {
+              "unit": "bit index",
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "atmos_opacity": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/148/047/LT05_L2SP_148047_20100503_20200824_02_T1/LT05_L2SP_148047_20100503_20200824_02_T1_SR_ATMOS_OPACITY.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Atmospheric Opacity Band",
+          "description": "Collection 2 Level-2 Atmospheric Opacity Band (SR_ATMOS_OPACITY) Surface Reflectance Product",
+          "raster:bands": [
+            {
+              "scale": 0.001,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "rendered_preview": {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=landsat-c2-l2&item=LT05_L2SP_148047_20100503_02_T1&assets=red&assets=green&assets=blue&color_formula=gamma+RGB+2.7%2C+saturation+1.5%2C+sigmoidal+RGB+15+0.55",
+          "type": "image/png",
+          "roles": [
+            "overview"
+          ],
+          "title": "Rendered preview"
+        }
+      },
+      "_msft:ts": "2026-11-01T06:13:13.270412Z",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.653422,
+              19.7060381
+            ],
+            [
+              71.2972051,
+              18.1079564
+            ],
+            [
+              73.0900607,
+              17.8430023
+            ],
+            [
+              73.4635235,
+              19.4393353
+            ],
+            [
+              71.653422,
+              19.7060381
+            ]
+          ]
+        ]
+      },
+      "_msft:etag": "01d61776-83df-4d97-8706-6666eebc5e59",
+      "collection": "landsat-c2-l2",
+      "properties": {
+        "gsd": 30,
+        "created": "2022-05-06T17:33:29.423529Z",
+        "sci:doi": "10.5066/P9IAXOVV",
+        "datetime": "2010-05-03T05:24:49.288006Z",
+        "platform": "landsat-5",
+        "proj:epsg": 32643,
+        "proj:shape": [
+          7061,
+          7971
+        ],
+        "description": "Landsat Collection 2 Level-2",
+        "instruments": [
+          "tm"
+        ],
+        "eo:cloud_cover": 1.0,
+        "proj:transform": [
+          30.0,
+          0.0,
+          103785.0,
+          0.0,
+          -30.0,
+          2183715.0
+        ],
+        "view:off_nadir": 0,
+        "landsat:wrs_row": "047",
+        "landsat:scene_id": "LT51480472010123KHC00",
+        "landsat:wrs_path": "148",
+        "landsat:wrs_type": "2",
+        "view:sun_azimuth": 93.3146134,
+        "landsat:correction": "L2SP",
+        "view:sun_elevation": 65.32097832,
+        "landsat:cloud_cover_land": 1.0,
+        "landsat:collection_number": "02",
+        "landsat:collection_category": "T1"
+      },
+      "stac_extensions": [
+        "https://stac-extensions.github.io/raster/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/view/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/projection/v1.0.0/schema.json",
+        "https://landsat.usgs.gov/stac/landsat-extension/v1.1.1/schema.json",
+        "https://stac-extensions.github.io/classification/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/scientific/v1.0.0/schema.json"
+      ],
+      "stac_version": "1.0.0"
+    },
+    {
+      "id": "LE07_L2SP_148047_20100511_02_T1",
+      "bbox": [
+        71.19508851,
+        17.82001452,
+        73.5203531,
+        19.76451548
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LE07_L2SP_148047_20100511_02_T1"
+        },
+        {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map?collection=landsat-c2-l2&item=LE07_L2SP_148047_20100511_02_T1",
+          "type": "text/html",
+          "title": "Map of item"
+        }
+      ],
+      "assets": {
+        "qa": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100511_20200911_02_T1/LE07_L2SP_148047_20100511_20200911_02_T1_ST_QA.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Surface Temperature Quality Assessment Band",
+          "description": "Collection 2 Level-2 Quality Assessment Band (ST_QA) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "unit": "kelvin",
+              "scale": 0.01,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "ang": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100511_20200911_02_T1/LE07_L2SP_148047_20100511_20200911_02_T1_ANG.txt",
+          "type": "text/plain",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Angle Coefficients File",
+          "description": "Collection 2 Level-1 Angle Coefficients File"
+        },
+        "red": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100511_20200911_02_T1/LE07_L2SP_148047_20100511_20200911_02_T1_SR_B3.TIF",
+          "eo:bands": [
+            {
+              "name": "ETM_B3",
+              "center_wavelength": 0.66,
+              "full_width_half_max": 0.06,
+              "common_name": "red",
+              "description": "Visible red"
+            }
+          ],
+          "description": "Collection 2 Level-2 Red Band (SR_B3) Surface Reflectance",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "reflectance"
+          ],
+          "title": "Red Band",
+          "raster:bands": [
+            {
+              "scale": 2.75e-05,
+              "nodata": 0,
+              "offset": -0.2,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "blue": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100511_20200911_02_T1/LE07_L2SP_148047_20100511_20200911_02_T1_SR_B1.TIF",
+          "eo:bands": [
+            {
+              "name": "ETM_B1",
+              "center_wavelength": 0.48,
+              "full_width_half_max": 0.07,
+              "common_name": "blue",
+              "description": "Visible blue"
+            }
+          ],
+          "description": "Collection 2 Level-2 Blue Band (SR_B1) Surface Reflectance",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "reflectance"
+          ],
+          "title": "Blue Band",
+          "raster:bands": [
+            {
+              "scale": 2.75e-05,
+              "nodata": 0,
+              "offset": -0.2,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "drad": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100511_20200911_02_T1/LE07_L2SP_148047_20100511_20200911_02_T1_ST_DRAD.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Downwelled Radiance Band",
+          "description": "Collection 2 Level-2 Downwelled Radiance Band (ST_DRAD) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "unit": "watt/steradian/square_meter/micrometer",
+              "scale": 0.001,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "emis": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100511_20200911_02_T1/LE07_L2SP_148047_20100511_20200911_02_T1_ST_EMIS.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Emissivity Band",
+          "description": "Collection 2 Level-2 Emissivity Band (ST_EMIS) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "unit": "emissivity coefficient",
+              "scale": 0.0001,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "emsd": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100511_20200911_02_T1/LE07_L2SP_148047_20100511_20200911_02_T1_ST_EMSD.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Emissivity Standard Deviation Band",
+          "description": "Collection 2 Level-2 Emissivity Standard Deviation Band (ST_EMSD) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "unit": "emissivity coefficient",
+              "scale": 0.0001,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "lwir": {
+          "gsd": 60,
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100511_20200911_02_T1/LE07_L2SP_148047_20100511_20200911_02_T1_ST_B6.TIF",
+          "eo:bands": [
+            {
+              "name": "ETM_B6",
+              "center_wavelength": 11.34,
+              "full_width_half_max": 2.05,
+              "common_name": "lwir",
+              "description": "Long-wave infrared"
+            }
+          ],
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "temperature"
+          ],
+          "title": "Surface Temperature Band",
+          "description": "Collection 2 Level-2 Thermal Infrared Band (ST_B6) Surface Temperature",
+          "raster:bands": [
+            {
+              "unit": "kelvin",
+              "scale": 0.00341802,
+              "nodata": 0,
+              "offset": 149,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "trad": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100511_20200911_02_T1/LE07_L2SP_148047_20100511_20200911_02_T1_ST_TRAD.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Thermal Radiance Band",
+          "description": "Collection 2 Level-2 Thermal Radiance Band (ST_TRAD) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "unit": "watt/steradian/square_meter/micrometer",
+              "scale": 0.001,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "urad": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100511_20200911_02_T1/LE07_L2SP_148047_20100511_20200911_02_T1_ST_URAD.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Upwelled Radiance Band",
+          "description": "Collection 2 Level-2 Upwelled Radiance Band (ST_URAD) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "unit": "watt/steradian/square_meter/micrometer",
+              "scale": 0.001,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "atran": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100511_20200911_02_T1/LE07_L2SP_148047_20100511_20200911_02_T1_ST_ATRAN.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Atmospheric Transmittance Band",
+          "description": "Collection 2 Level-2 Atmospheric Transmittance Band (ST_ATRAN) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "scale": 0.0001,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "cdist": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100511_20200911_02_T1/LE07_L2SP_148047_20100511_20200911_02_T1_ST_CDIST.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Cloud Distance Band",
+          "description": "Collection 2 Level-2 Cloud Distance Band (ST_CDIST) Surface Temperature Product",
+          "raster:bands": [
+            {
+              "unit": "kilometer",
+              "scale": 0.01,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "green": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100511_20200911_02_T1/LE07_L2SP_148047_20100511_20200911_02_T1_SR_B2.TIF",
+          "eo:bands": [
+            {
+              "name": "ETM_B2",
+              "full_width_half_max": 0.08,
+              "common_name": "green",
+              "description": "Visible green",
+              "center_wavelength": 0.56
+            }
+          ],
+          "description": "Collection 2 Level-2 Green Band (SR_B2) Surface Reflectance",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "reflectance"
+          ],
+          "title": "Green Band",
+          "raster:bands": [
+            {
+              "scale": 2.75e-05,
+              "nodata": 0,
+              "offset": -0.2,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "nir08": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100511_20200911_02_T1/LE07_L2SP_148047_20100511_20200911_02_T1_SR_B4.TIF",
+          "eo:bands": [
+            {
+              "name": "ETM_B4",
+              "center_wavelength": 0.84,
+              "full_width_half_max": 0.13,
+              "common_name": "nir08",
+              "description": "Near infrared"
+            }
+          ],
+          "description": "Collection 2 Level-2 Near Infrared Band 0.8 (SR_B4) Surface Reflectance",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "reflectance"
+          ],
+          "title": "Near Infrared Band 0.8",
+          "raster:bands": [
+            {
+              "scale": 2.75e-05,
+              "nodata": 0,
+              "offset": -0.2,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "swir16": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100511_20200911_02_T1/LE07_L2SP_148047_20100511_20200911_02_T1_SR_B5.TIF",
+          "eo:bands": [
+            {
+              "name": "ETM_B5",
+              "center_wavelength": 1.65,
+              "full_width_half_max": 0.2,
+              "common_name": "swir16",
+              "description": "Short-wave infrared"
+            }
+          ],
+          "description": "Collection 2 Level-2 Short-wave Infrared Band 1.6 (SR_B5) Surface Reflectance",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "reflectance"
+          ],
+          "title": "Short-wave Infrared Band 1.6",
+          "raster:bands": [
+            {
+              "scale": 2.75e-05,
+              "nodata": 0,
+              "offset": -0.2,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "swir22": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100511_20200911_02_T1/LE07_L2SP_148047_20100511_20200911_02_T1_SR_B7.TIF",
+          "eo:bands": [
+            {
+              "name": "ETM_B7",
+              "center_wavelength": 2.2,
+              "full_width_half_max": 0.28,
+              "common_name": "swir22",
+              "description": "Short-wave infrared"
+            }
+          ],
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data",
+            "reflectance"
+          ],
+          "title": "Short-wave Infrared Band 2.2",
+          "description": "Collection 2 Level-2 Short-wave Infrared Band 2.2 (SR_B7) Surface Reflectance",
+          "raster:bands": [
+            {
+              "scale": 2.75e-05,
+              "nodata": 0,
+              "offset": -0.2,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "mtl.txt": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100511_20200911_02_T1/LE07_L2SP_148047_20100511_20200911_02_T1_MTL.txt",
+          "type": "text/plain",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Product Metadata File (txt)",
+          "description": "Collection 2 Level-2 Product Metadata File (txt)"
+        },
+        "mtl.xml": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100511_20200911_02_T1/LE07_L2SP_148047_20100511_20200911_02_T1_MTL.xml",
+          "type": "application/xml",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Product Metadata File (xml)",
+          "description": "Collection 2 Level-2 Product Metadata File (xml)"
+        },
+        "cloud_qa": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100511_20200911_02_T1/LE07_L2SP_148047_20100511_20200911_02_T1_SR_CLOUD_QA.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "cloud",
+            "cloud-shadow",
+            "snow-ice",
+            "water-mask"
+          ],
+          "title": "Cloud Quality Assessment Band",
+          "description": "Collection 2 Level-2 Cloud Quality Assessment Band (SR_CLOUD_QA) Surface Reflectance Product",
+          "raster:bands": [
+            {
+              "unit": "bit index",
+              "data_type": "uint8",
+              "spatial_resolution": 30
+            }
+          ],
+          "classification:bitfields": [
+            {
+              "name": "ddv",
+              "length": 1,
+              "offset": 0,
+              "classes": [
+                {
+                  "name": "not_ddv",
+                  "value": 0,
+                  "description": "Pixel has no DDV"
+                },
+                {
+                  "name": "ddv",
+                  "value": 1,
+                  "description": "Pixel has DDV"
+                }
+              ],
+              "description": "Dense Dark Vegetation (DDV)"
+            },
+            {
+              "name": "cloud",
+              "length": 1,
+              "offset": 1,
+              "classes": [
+                {
+                  "name": "not_cloud",
+                  "value": 0,
+                  "description": "Pixel has no cloud"
+                },
+                {
+                  "name": "cloud",
+                  "value": 1,
+                  "description": "Pixel has cloud"
+                }
+              ],
+              "description": "Cloud mask"
+            },
+            {
+              "name": "cloud_shadow",
+              "length": 1,
+              "offset": 2,
+              "classes": [
+                {
+                  "name": "not_shadow",
+                  "value": 0,
+                  "description": "Pixel has no cloud shadow"
+                },
+                {
+                  "name": "shadow",
+                  "value": 1,
+                  "description": "Pixel has cloud shadow"
+                }
+              ],
+              "description": "Cloud shadow mask"
+            },
+            {
+              "name": "cloud_adjacent",
+              "length": 1,
+              "offset": 3,
+              "classes": [
+                {
+                  "name": "not_adjacent",
+                  "value": 0,
+                  "description": "Pixel is not adjacent to cloud"
+                },
+                {
+                  "name": "adjacent",
+                  "value": 1,
+                  "description": "Pixel is adjacent to cloud"
+                }
+              ],
+              "description": "Cloud adjacency"
+            },
+            {
+              "name": "snow",
+              "length": 1,
+              "offset": 4,
+              "classes": [
+                {
+                  "name": "not_snow",
+                  "value": 0,
+                  "description": "Pixel is not snow"
+                },
+                {
+                  "name": "shadow",
+                  "value": 1,
+                  "description": "Pixel is snow"
+                }
+              ],
+              "description": "Snow mask"
+            },
+            {
+              "name": "water",
+              "length": 1,
+              "offset": 5,
+              "classes": [
+                {
+                  "name": "not_water",
+                  "value": 0,
+                  "description": "Pixel is not water"
+                },
+                {
+                  "name": "water",
+                  "value": 1,
+                  "description": "Pixel is water"
+                }
+              ],
+              "description": "Water mask"
+            }
+          ]
+        },
+        "mtl.json": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100511_20200911_02_T1/LE07_L2SP_148047_20100511_20200911_02_T1_MTL.json",
+          "type": "application/json",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Product Metadata File (json)",
+          "description": "Collection 2 Level-2 Product Metadata File (json)"
+        },
+        "qa_pixel": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100511_20200911_02_T1/LE07_L2SP_148047_20100511_20200911_02_T1_QA_PIXEL.TIF",
+          "classification:bitfields": [
+            {
+              "name": "fill",
+              "length": 1,
+              "offset": 0,
+              "classes": [
+                {
+                  "name": "not_fill",
+                  "value": 0,
+                  "description": "Image data"
+                },
+                {
+                  "name": "fill",
+                  "value": 1,
+                  "description": "Fill data"
+                }
+              ],
+              "description": "Image or fill data"
+            },
+            {
+              "name": "dilated_cloud",
+              "length": 1,
+              "offset": 1,
+              "classes": [
+                {
+                  "name": "not_dilated",
+                  "value": 0,
+                  "description": "Cloud is not dilated or no cloud"
+                },
+                {
+                  "name": "dilated",
+                  "value": 1,
+                  "description": "Cloud dilation"
+                }
+              ],
+              "description": "Dilated cloud"
+            },
+            {
+              "name": "cloud",
+              "length": 1,
+              "offset": 3,
+              "classes": [
+                {
+                  "name": "not_cloud",
+                  "value": 0,
+                  "description": "Cloud confidence is not high"
+                },
+                {
+                  "name": "cloud",
+                  "value": 1,
+                  "description": "High confidence cloud"
+                }
+              ],
+              "description": "Cloud mask"
+            },
+            {
+              "name": "cloud_shadow",
+              "length": 1,
+              "offset": 4,
+              "classes": [
+                {
+                  "name": "not_shadow",
+                  "value": 0,
+                  "description": "Cloud shadow confidence is not high"
+                },
+                {
+                  "name": "shadow",
+                  "value": 1,
+                  "description": "High confidence cloud shadow"
+                }
+              ],
+              "description": "Cloud shadow mask"
+            },
+            {
+              "name": "snow",
+              "length": 1,
+              "offset": 5,
+              "classes": [
+                {
+                  "name": "not_snow",
+                  "value": 0,
+                  "description": "Snow/Ice confidence is not high"
+                },
+                {
+                  "name": "snow",
+                  "value": 1,
+                  "description": "High confidence snow cover"
+                }
+              ],
+              "description": "Snow/Ice mask"
+            },
+            {
+              "name": "clear",
+              "length": 1,
+              "offset": 6,
+              "classes": [
+                {
+                  "name": "not_clear",
+                  "value": 0,
+                  "description": "Cloud or dilated cloud bits are set"
+                },
+                {
+                  "name": "clear",
+                  "value": 1,
+                  "description": "Cloud and dilated cloud bits are not set"
+                }
+              ],
+              "description": "Clear mask"
+            },
+            {
+              "name": "water",
+              "length": 1,
+              "offset": 7,
+              "classes": [
+                {
+                  "name": "not_water",
+                  "value": 0,
+                  "description": "Land or cloud"
+                },
+                {
+                  "name": "water",
+                  "value": 1,
+                  "description": "Water"
+                }
+              ],
+              "description": "Water mask"
+            },
+            {
+              "name": "cloud_confidence",
+              "length": 2,
+              "offset": 8,
+              "classes": [
+                {
+                  "name": "not_set",
+                  "value": 0,
+                  "description": "No confidence level set"
+                },
+                {
+                  "name": "low",
+                  "value": 1,
+                  "description": "Low confidence cloud"
+                },
+                {
+                  "name": "medium",
+                  "value": 2,
+                  "description": "Medium confidence cloud"
+                },
+                {
+                  "name": "high",
+                  "value": 3,
+                  "description": "High confidence cloud"
+                }
+              ],
+              "description": "Cloud confidence levels"
+            },
+            {
+              "name": "cloud_shadow_confidence",
+              "length": 2,
+              "offset": 10,
+              "classes": [
+                {
+                  "name": "not_set",
+                  "value": 0,
+                  "description": "No confidence level set"
+                },
+                {
+                  "name": "low",
+                  "value": 1,
+                  "description": "Low confidence cloud shadow"
+                },
+                {
+                  "name": "reserved",
+                  "value": 2,
+                  "description": "Reserved - value not used"
+                },
+                {
+                  "name": "high",
+                  "value": 3,
+                  "description": "High confidence cloud shadow"
+                }
+              ],
+              "description": "Cloud shadow confidence levels"
+            },
+            {
+              "name": "snow_confidence",
+              "length": 2,
+              "offset": 12,
+              "classes": [
+                {
+                  "name": "not_set",
+                  "value": 0,
+                  "description": "No confidence level set"
+                },
+                {
+                  "name": "low",
+                  "value": 1,
+                  "description": "Low confidence snow/ice"
+                },
+                {
+                  "name": "reserved",
+                  "value": 2,
+                  "description": "Reserved - value not used"
+                },
+                {
+                  "name": "high",
+                  "value": 3,
+                  "description": "High confidence snow/ice"
+                }
+              ],
+              "description": "Snow/Ice confidence levels"
+            }
+          ],
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "cloud",
+            "cloud-shadow",
+            "snow-ice",
+            "water-mask"
+          ],
+          "title": "Pixel Quality Assessment Band",
+          "description": "Collection 2 Level-1 Pixel Quality Assessment Band (QA_PIXEL)",
+          "raster:bands": [
+            {
+              "unit": "bit index",
+              "nodata": 1,
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "tilejson": {
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=landsat-c2-l2&item=LE07_L2SP_148047_20100511_02_T1&assets=red&assets=green&assets=blue&color_formula=gamma+RGB+2.7%2C+saturation+1.5%2C+sigmoidal+RGB+15+0.55",
+          "type": "application/json",
+          "roles": [
+            "tiles"
+          ],
+          "title": "TileJSON with default rendering"
+        },
+        "qa_radsat": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100511_20200911_02_T1/LE07_L2SP_148047_20100511_20200911_02_T1_QA_RADSAT.TIF",
+          "title": "Radiometric Saturation and Dropped Pixel Quality Assessment Band",
+          "description": "Collection 2 Level-1 Radiometric Saturation and Dropped Pixel Quality Assessment Band (QA_RADSAT)",
+          "classification:bitfields": [
+            {
+              "name": "band1",
+              "length": 1,
+              "offset": 0,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 1 not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 1 saturated"
+                }
+              ],
+              "description": "Band 1 radiometric saturation"
+            },
+            {
+              "name": "band2",
+              "length": 1,
+              "offset": 1,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 2 not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 2 saturated"
+                }
+              ],
+              "description": "Band 2 radiometric saturation"
+            },
+            {
+              "name": "band3",
+              "length": 1,
+              "offset": 2,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 3 not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 3 saturated"
+                }
+              ],
+              "description": "Band 3 radiometric saturation"
+            },
+            {
+              "name": "band4",
+              "length": 1,
+              "offset": 3,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 4 not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 4 saturated"
+                }
+              ],
+              "description": "Band 4 radiometric saturation"
+            },
+            {
+              "name": "band5",
+              "length": 1,
+              "offset": 4,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 5 not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 5 saturated"
+                }
+              ],
+              "description": "Band 5 radiometric saturation"
+            },
+            {
+              "name": "band6L",
+              "length": 1,
+              "offset": 5,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 6 low-gain not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 6 low-gain saturated"
+                }
+              ],
+              "description": "Band 6 low-gain radiometric saturation"
+            },
+            {
+              "name": "band7",
+              "length": 1,
+              "offset": 6,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 7 not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 7 saturated"
+                }
+              ],
+              "description": "Band 7 radiometric saturation"
+            },
+            {
+              "name": "band6H",
+              "length": 1,
+              "offset": 8,
+              "classes": [
+                {
+                  "name": "not_saturated",
+                  "value": 0,
+                  "description": "Band 6 high-gain not saturated"
+                },
+                {
+                  "name": "saturated",
+                  "value": 1,
+                  "description": "Band 6 high-gain saturated"
+                }
+              ],
+              "description": "Band 6 high-gain radiometric saturation"
+            },
+            {
+              "name": "dropped",
+              "length": 1,
+              "offset": 9,
+              "classes": [
+                {
+                  "name": "not_dropped",
+                  "value": 0,
+                  "description": "Detector has a value - pixel present"
+                },
+                {
+                  "name": "dropped",
+                  "value": 1,
+                  "description": "Detector does not have a value - no data"
+                }
+              ],
+              "description": "Dropped pixel"
+            }
+          ],
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "saturation"
+          ],
+          "raster:bands": [
+            {
+              "unit": "bit index",
+              "data_type": "uint16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "atmos_opacity": {
+          "href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2010/148/047/LE07_L2SP_148047_20100511_20200911_02_T1/LE07_L2SP_148047_20100511_20200911_02_T1_SR_ATMOS_OPACITY.TIF",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Atmospheric Opacity Band",
+          "description": "Collection 2 Level-2 Atmospheric Opacity Band (SR_ATMOS_OPACITY) Surface Reflectance Product",
+          "raster:bands": [
+            {
+              "scale": 0.001,
+              "nodata": -9999,
+              "data_type": "int16",
+              "spatial_resolution": 30
+            }
+          ]
+        },
+        "rendered_preview": {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=landsat-c2-l2&item=LE07_L2SP_148047_20100511_02_T1&assets=red&assets=green&assets=blue&color_formula=gamma+RGB+2.7%2C+saturation+1.5%2C+sigmoidal+RGB+15+0.55",
+          "type": "image/png",
+          "roles": [
+            "overview"
+          ],
+          "title": "Rendered preview"
+        }
+      },
+      "_msft:ts": "2026-11-01T07:02:40.905526Z",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.6580037,
+              19.7262946
+            ],
+            [
+              73.4577412,
+              19.4616471
+            ],
+            [
+              73.0818259,
+              17.8587773
+            ],
+            [
+              71.2963924,
+              18.1129486
+            ],
+            [
+              71.6580037,
+              19.7262946
+            ]
+          ]
+        ]
+      },
+      "_msft:etag": "736c8d76-b05b-4c7d-8c24-feec9a3a12c5",
+      "collection": "landsat-c2-l2",
+      "properties": {
+        "gsd": 30,
+        "created": "2022-05-06T16:54:29.123132Z",
+        "sci:doi": "10.5066/P9C7I13B",
+        "datetime": "2010-05-11T05:26:08.429584Z",
+        "platform": "landsat-7",
+        "proj:epsg": 32643,
+        "proj:shape": [
+          7061,
+          8071
+        ],
+        "description": "Landsat Collection 2 Level-2",
+        "instruments": [
+          "etm+"
+        ],
+        "eo:cloud_cover": 3.0,
+        "proj:transform": [
+          30.0,
+          0.0,
+          101085.0,
+          0.0,
+          -30.0,
+          2186115.0
+        ],
+        "view:off_nadir": 0,
+        "landsat:wrs_row": "047",
+        "landsat:scene_id": "LE71480472010131PFS00",
+        "landsat:wrs_path": "148",
+        "landsat:wrs_type": "2",
+        "view:sun_azimuth": 88.17517734,
+        "landsat:correction": "L2SP",
+        "view:sun_elevation": 66.089673,
+        "landsat:cloud_cover_land": 0.0,
+        "landsat:collection_number": "02",
+        "landsat:collection_category": "T1"
+      },
+      "stac_extensions": [
+        "https://stac-extensions.github.io/raster/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/view/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/projection/v1.0.0/schema.json",
+        "https://landsat.usgs.gov/stac/landsat-extension/v1.1.1/schema.json",
+        "https://stac-extensions.github.io/classification/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/scientific/v1.0.0/schema.json"
+      ],
+      "stac_version": "1.0.0"
+    }
+  ],
+  "screened": [
+    {
+      "id": "LE07_L2SP_148046_20100119_02_T1",
+      "valid_coarse_pixels": 38694,
+      "new_needed_pixels": 38694
+    },
+    {
+      "id": "LE07_L2SP_148047_20100119_02_T1",
+      "valid_coarse_pixels": 185392,
+      "new_needed_pixels": 148768
+    },
+    {
+      "id": "LE07_L2SP_148046_20100204_02_T1",
+      "valid_coarse_pixels": 38320,
+      "new_needed_pixels": 38320
+    },
+    {
+      "id": "LT05_L2SP_147047_20100205_02_T1",
+      "valid_coarse_pixels": 63261,
+      "new_needed_pixels": 63261
+    },
+    {
+      "id": "LE07_L2SP_148046_20100308_02_T1",
+      "valid_coarse_pixels": 39099,
+      "new_needed_pixels": 37024
+    },
+    {
+      "id": "LE07_L2SP_148047_20100308_02_T1",
+      "valid_coarse_pixels": 184830,
+      "new_needed_pixels": 148593
+    },
+    {
+      "id": "LE07_L2SP_147047_20100317_02_T1",
+      "valid_coarse_pixels": 54193,
+      "new_needed_pixels": 31388
+    },
+    {
+      "id": "LT05_L2SP_147047_20100325_02_T1",
+      "valid_coarse_pixels": 67555,
+      "new_needed_pixels": 23754
+    },
+    {
+      "id": "LE07_L2SP_147047_20100402_02_T1",
+      "valid_coarse_pixels": 52719,
+      "new_needed_pixels": 7076
+    },
+    {
+      "id": "LE07_L2SP_148046_20100425_02_T1",
+      "valid_coarse_pixels": 38782,
+      "new_needed_pixels": 10596
+    },
+    {
+      "id": "LT05_L2SP_147047_20100426_02_T1",
+      "valid_coarse_pixels": 64795,
+      "new_needed_pixels": 4980
+    },
+    {
+      "id": "LE07_L2SP_148046_20100511_02_T1",
+      "valid_coarse_pixels": 37598,
+      "new_needed_pixels": 7127
+    },
+    {
+      "id": "LE07_L2SP_148047_20100204_02_T1",
+      "valid_coarse_pixels": 186822,
+      "new_needed_pixels": 106698
+    },
+    {
+      "id": "LT05_L2SP_148046_20100417_02_T1",
+      "valid_coarse_pixels": 47921,
+      "new_needed_pixels": 3646
+    },
+    {
+      "id": "LT05_L2SP_148047_20100503_02_T1",
+      "valid_coarse_pixels": 246615,
+      "new_needed_pixels": 72381
+    },
+    {
+      "id": "LT05_L2SP_147047_20100512_02_T1",
+      "valid_coarse_pixels": 62467,
+      "new_needed_pixels": 0
+    },
+    {
+      "id": "LT05_L2SP_147047_20100120_02_T1",
+      "valid_coarse_pixels": 30844,
+      "new_needed_pixels": 0
+    },
+    {
+      "id": "LT05_L2SP_148046_20100212_02_T1",
+      "valid_coarse_pixels": 27200,
+      "new_needed_pixels": 0
+    },
+    {
+      "id": "LT05_L2SP_148046_20100503_02_T1",
+      "valid_coarse_pixels": 46517,
+      "new_needed_pixels": 0
+    },
+    {
+      "id": "LE07_L2SP_148047_20100511_02_T1",
+      "valid_coarse_pixels": 190950,
+      "new_needed_pixels": 22598
+    }
+  ],
+  "coarse_coverage_pct": 99.3409827340607,
+  "selection": "Metadata-cloud-ranked scenes, retained when contributing pixels with fewer than three clear dates; stop after 98% coarse coverage and >=95% actual composite coverage",
+  "before_pruning_source_ids": [
+    "LE07_L2SP_148046_20100119_02_T1",
+    "LE07_L2SP_148047_20100119_02_T1",
+    "LE07_L2SP_148046_20100204_02_T1",
+    "LT05_L2SP_147047_20100205_02_T1",
+    "LE07_L2SP_148046_20100308_02_T1",
+    "LE07_L2SP_148047_20100308_02_T1",
+    "LE07_L2SP_147047_20100317_02_T1",
+    "LT05_L2SP_147047_20100325_02_T1",
+    "LE07_L2SP_147047_20100402_02_T1",
+    "LE07_L2SP_148046_20100425_02_T1",
+    "LT05_L2SP_147047_20100426_02_T1",
+    "LE07_L2SP_148046_20100511_02_T1",
+    "LE07_L2SP_148047_20100204_02_T1",
+    "LT05_L2SP_148046_20100417_02_T1",
+    "LT05_L2SP_148047_20100503_02_T1",
+    "LE07_L2SP_148047_20100511_02_T1"
+  ],
+  "pruning": "Remove scenes while preserving >=3-date coarse coverage to within 0.02 percentage points, or 98% when more is available"
+}

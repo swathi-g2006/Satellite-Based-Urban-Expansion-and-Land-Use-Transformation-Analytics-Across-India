@@ -1,0 +1,53 @@
+{
+  "city": "mumbai",
+  "year": 2015,
+  "status": "provisional_seasonal_composite",
+  "coverage_pct": 75.08073333617364,
+  "coverage_gate_pass": false,
+  "scene_count": 17,
+  "observations": 10,
+  "observation_dates": [
+    "2015-01-09",
+    "2015-02-10",
+    "2015-02-26",
+    "2015-03-07",
+    "2015-03-14",
+    "2015-03-30",
+    "2015-04-15",
+    "2015-04-24",
+    "2015-05-01",
+    "2015-05-17"
+  ],
+  "source": "USGS/NASA Landsat Collection 2 Level 2 via Microsoft Planetary Computer",
+  "method": "January-May representative QA-screened scene subset; same-date first-valid mosaics then per-band median; >=3 independent dates; exact 30m nearest grid alignment",
+  "mask": "QA fill/cloud/dilated cloud/shadow/snow/cirrus excluded; saturation excluded; L8/9 high aerosol excluded; L5/7 opacity <=500; >300 retained only for provisional demo and explicitly haze-flagged; no filling of missing pixels",
+  "haze_affected_valid_pixel_fraction": 0.9384488053428437,
+  "aerosol_policy_note": "L5/7 opacity threshold raised from 300 to 500 after the strict policy left Delhi 2010 at about 78% coarse coverage. This is a disclosed demo concession, not validated atmospheric acceptance; per-pixel haze flags retained. L8/9 moderate aerosol also flagged.",
+  "independent_validation": false,
+  "aoi_sha256": "1034b40ee60c5b6b9457b52025e218c9520288446211035472f92d2678c577c4",
+  "source_ids": [
+    "LC08_L2SP_148046_20150109_02_T1",
+    "LC08_L2SP_147047_20150307_02_T1",
+    "LC08_L2SP_148046_20150517_02_T1",
+    "LC08_L2SP_148047_20150109_02_T1",
+    "LC08_L2SP_148047_20150210_02_T1",
+    "LC08_L2SP_148046_20150226_02_T1",
+    "LC08_L2SP_147047_20150424_02_T1",
+    "LC08_L2SP_148046_20150210_02_T1",
+    "LC08_L2SP_148046_20150330_02_T1",
+    "LC08_L2SP_148046_20150415_02_T1",
+    "LC08_L2SP_148047_20150517_02_T1",
+    "LC08_L2SP_148047_20150415_02_T1",
+    "LC08_L2SP_148047_20150314_02_T1",
+    "LC08_L2SP_148047_20150226_02_T1",
+    "LC08_L2SP_148046_20150501_02_T1",
+    "LC08_L2SP_148047_20150330_02_T1",
+    "LC08_L2SP_148047_20150501_02_T1"
+  ],
+  "output_sha256": {
+    "surface_reflectance.tif": "0d781d9db2f45c54c14dd4da5e8f10304ea08aaa95c86fe413c4b4486868eaa6",
+    "spectral_indices.tif": "b215f1f44c34ef3e1382c0ca271a8759ce28a5c9b17a86e80a7cd30a72a40ca9",
+    "valid_observation_count.tif": "0df46cdd86a4e11a58af1832c2066e8035bf4928d03e0fb58fc6f5c5ae2b8abe",
+    "haze_affected.tif": "822f2ef18f796d86257de4773432e951d7a69c02201769e31968ff5fbca99379"
+  }
+}

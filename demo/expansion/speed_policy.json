@@ -1,0 +1,7 @@
+{
+  "authorization": "User requested completion fast",
+  "local_city_workers": 2,
+  "paid_processing": false,
+  "scientific_deployment_policy_changed": false,
+  "memory_strategy": "Two city workers; geodesic values reused exactly per grid"
+}

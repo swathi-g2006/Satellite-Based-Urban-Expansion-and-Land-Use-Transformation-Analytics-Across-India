@@ -1,0 +1,17 @@
+{
+  "approved_for_provisional_demo": true,
+  "provisional": true,
+  "approved_for_change_analysis": false,
+  "authorization_basis": "User requested four-city provisional demonstration expansion",
+  "before_epoch_date": "2020-04-21",
+  "after_epoch_date": "2026-03-12",
+  "epoch_date_method": "Median acquisition calendar date; even-count midpoint rounded down",
+  "before_sha256": "0da3a3a341b0b82a859d808afd7500b951c93f1997042fca8cfd0d4de3a20f71",
+  "after_sha256": "ee48c0d8b4eb8826be99aeda0dcdc5551a97c10557e8325f020952b488f980f7",
+  "aoi_sha256": "1034b40ee60c5b6b9457b52025e218c9520288446211035472f92d2678c577c4",
+  "taxonomy_sha256": "16195a1f653de85e3019645da85dd81d3106bc9ab142a947ca4e9f716c24f728",
+  "seasonal_compatibility_reviewed": false,
+  "sensor_consistency_reviewed": false,
+  "independent_validation": false,
+  "model_sha256": "2c95c747262afbe23070391321245074f9af4debd4436655e809861da74048b4"
+}

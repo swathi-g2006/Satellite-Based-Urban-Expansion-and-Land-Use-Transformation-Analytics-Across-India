@@ -1,5 +1,5 @@
 {
-  "scope": "Five-city pilot only; national rollout requires a separate sponsor decision",
+  "scope": "Current provisional demo: Bengaluru, Delhi and Mumbai; other prepared cities are outside current scope",
   "cities": [
     {
       "city_id": "bengaluru",
@@ -33,7 +33,8 @@
       "dependencies": [],
       "paid_processing_authorized": false,
       "spend_limit_inr": 0,
-      "enabled_for_deployment": false
+      "enabled_for_deployment": false,
+      "in_current_demo_scope": true
     },
     {
       "city_id": "delhi",
@@ -68,7 +69,15 @@
       ],
       "paid_processing_authorized": false,
       "spend_limit_inr": 0,
-      "enabled_for_deployment": false
+      "enabled_for_deployment": false,
+      "in_current_demo_scope": true,
+      "provisional_demo": {
+        "complete": true,
+        "classification_root": "demo/expansion/delhi/classifications",
+        "change_root": "demo/expansion/delhi/changes",
+        "verification": "demo/expansion/delhi/verification_report.json",
+        "scientific_release_approved": false
+      }
     },
     {
       "city_id": "mumbai",
@@ -103,7 +112,15 @@
       ],
       "paid_processing_authorized": false,
       "spend_limit_inr": 0,
-      "enabled_for_deployment": false
+      "enabled_for_deployment": false,
+      "in_current_demo_scope": true,
+      "provisional_demo": {
+        "complete": true,
+        "classification_root": "demo/expansion/mumbai/classifications",
+        "change_root": "demo/expansion/mumbai/changes",
+        "verification": "demo/expansion/mumbai/verification_report.json",
+        "scientific_release_approved": false
+      }
     },
     {
       "city_id": "hyderabad",
@@ -138,7 +155,9 @@
       ],
       "paid_processing_authorized": false,
       "spend_limit_inr": 0,
-      "enabled_for_deployment": false
+      "enabled_for_deployment": false,
+      "in_current_demo_scope": false,
+      "current_demo_status": "excluded_by_user"
     },
     {
       "city_id": "pune",
@@ -173,7 +192,9 @@
       ],
       "paid_processing_authorized": false,
       "spend_limit_inr": 0,
-      "enabled_for_deployment": false
+      "enabled_for_deployment": false,
+      "in_current_demo_scope": false,
+      "current_demo_status": "excluded_by_user"
     }
   ],
   "execution_policy": {
@@ -181,5 +202,10 @@
     "external_requests_in_default_assessment": false,
     "max_simultaneous_city_jobs": 1,
     "default_paid_spend_inr": 0
-  }
+  },
+  "active_provisional_cities": [
+    "bengaluru",
+    "delhi",
+    "mumbai"
+  ]
 }

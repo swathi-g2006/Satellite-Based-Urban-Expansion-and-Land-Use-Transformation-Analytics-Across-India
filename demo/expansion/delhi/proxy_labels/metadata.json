@@ -1,0 +1,17 @@
+{
+  "source": "ESA WorldCover 2020 v100 and 2021 v200 machine-generated maps",
+  "license": "CC-BY-4.0",
+  "attribution": "ESA WorldCover project 2020/2021; contains modified Copernicus Sentinel data",
+  "url": "https://esa-worldcover.org/en/data-access",
+  "resampling": "Nearest categorical resampling of 10m maps to exact 30m tiles; no >2048px crop resizing",
+  "interpretation": "Agreement after six-class crosswalk; neither independent truth nor proof of unchanged cover",
+  "class_counts": {
+    "1": 1339854,
+    "2": 1578550,
+    "3": 495358,
+    "4": 14265,
+    "5": 26449,
+    "6": 52074
+  },
+  "proxy_sha256": "296ac7531b193ffce1d954942cb95fb6868fe15929d9caf63e4d3a6539c9c29d"
+}

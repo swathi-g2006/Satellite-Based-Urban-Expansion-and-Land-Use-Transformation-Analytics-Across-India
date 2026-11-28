@@ -1,0 +1,145 @@
+{
+  "city": "mumbai",
+  "status": "provisional_outputs_verified_with_low_pair_coverage",
+  "epochs": [
+    {
+      "year": 2010,
+      "coverage_pct": 98.70312317537362,
+      "checks_passed": true,
+      "coverage_gate_pass": true
+    },
+    {
+      "year": 2015,
+      "coverage_pct": 75.08073333617364,
+      "checks_passed": true,
+      "coverage_gate_pass": false
+    },
+    {
+      "year": 2020,
+      "coverage_pct": 34.05674169990223,
+      "checks_passed": true,
+      "coverage_gate_pass": false
+    },
+    {
+      "year": 2025,
+      "coverage_pct": 81.36887182157673,
+      "checks_passed": true,
+      "coverage_gate_pass": false
+    },
+    {
+      "year": 2026,
+      "coverage_pct": 76.18204884419266,
+      "checks_passed": true,
+      "coverage_gate_pass": false
+    }
+  ],
+  "comparisons": [
+    {
+      "pair": [
+        2010,
+        2015
+      ],
+      "common_coverage_pct": 73.92026982821446,
+      "coverage_gate_pass": false,
+      "exact_transition_pixels_verified": true,
+      "area_accounting_pass": true
+    },
+    {
+      "pair": [
+        2010,
+        2020
+      ],
+      "common_coverage_pct": 33.54490369114364,
+      "coverage_gate_pass": false,
+      "exact_transition_pixels_verified": true,
+      "area_accounting_pass": true
+    },
+    {
+      "pair": [
+        2010,
+        2025
+      ],
+      "common_coverage_pct": 80.10701442189763,
+      "coverage_gate_pass": false,
+      "exact_transition_pixels_verified": true,
+      "area_accounting_pass": true
+    },
+    {
+      "pair": [
+        2010,
+        2026
+      ],
+      "common_coverage_pct": 74.93695345697436,
+      "coverage_gate_pass": false,
+      "exact_transition_pixels_verified": true,
+      "area_accounting_pass": true
+    },
+    {
+      "pair": [
+        2015,
+        2020
+      ],
+      "common_coverage_pct": 33.55151257077761,
+      "coverage_gate_pass": false,
+      "exact_transition_pixels_verified": true,
+      "area_accounting_pass": true
+    },
+    {
+      "pair": [
+        2015,
+        2025
+      ],
+      "common_coverage_pct": 72.8260143520469,
+      "coverage_gate_pass": false,
+      "exact_transition_pixels_verified": true,
+      "area_accounting_pass": true
+    },
+    {
+      "pair": [
+        2015,
+        2026
+      ],
+      "common_coverage_pct": 70.15995295158503,
+      "coverage_gate_pass": false,
+      "exact_transition_pixels_verified": true,
+      "area_accounting_pass": true
+    },
+    {
+      "pair": [
+        2020,
+        2025
+      ],
+      "common_coverage_pct": 33.90310302884265,
+      "coverage_gate_pass": false,
+      "exact_transition_pixels_verified": true,
+      "area_accounting_pass": true
+    },
+    {
+      "pair": [
+        2020,
+        2026
+      ],
+      "common_coverage_pct": 33.31270768212471,
+      "coverage_gate_pass": false,
+      "exact_transition_pixels_verified": true,
+      "area_accounting_pass": true
+    },
+    {
+      "pair": [
+        2025,
+        2026
+      ],
+      "common_coverage_pct": 74.93571806700471,
+      "coverage_gate_pass": false,
+      "exact_transition_pixels_verified": true,
+      "area_accounting_pass": true
+    }
+  ],
+  "spatial_proxy_split_buffer_pass": true,
+  "sample_proxy_agreement": 0.6674444444444444,
+  "stratum_weighted_proxy_agreement": 0.6441949733034531,
+  "independent_ground_truth_accuracy_established": false,
+  "scientific_release_approved": false,
+  "expected_epoch_count": 5,
+  "complete_city": true
+}

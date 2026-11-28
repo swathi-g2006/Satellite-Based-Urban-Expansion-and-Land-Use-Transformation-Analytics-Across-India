@@ -1,0 +1,180 @@
+{
+  "status": "three_city_provisional_demonstrations_complete",
+  "cities": [
+    "bengaluru",
+    "delhi",
+    "mumbai"
+  ],
+  "classified_epochs": 15,
+  "change_comparisons": 30,
+  "rapid_demo": true,
+  "full_season_acceptance": false,
+  "rapid_policy": "demo/expansion/rapid_policy.json",
+  "coverage_failures": [
+    {
+      "city": "delhi",
+      "pair": [
+        2010,
+        2015
+      ],
+      "common_coverage_pct": 83.62793611146529
+    },
+    {
+      "city": "delhi",
+      "pair": [
+        2010,
+        2020
+      ],
+      "common_coverage_pct": 84.2415473341681
+    },
+    {
+      "city": "delhi",
+      "pair": [
+        2010,
+        2025
+      ],
+      "common_coverage_pct": 88.93981454190298
+    },
+    {
+      "city": "delhi",
+      "pair": [
+        2010,
+        2026
+      ],
+      "common_coverage_pct": 83.99342802057784
+    },
+    {
+      "city": "delhi",
+      "pair": [
+        2015,
+        2020
+      ],
+      "common_coverage_pct": 77.19825184234209
+    },
+    {
+      "city": "delhi",
+      "pair": [
+        2015,
+        2025
+      ],
+      "common_coverage_pct": 79.74548953898147
+    },
+    {
+      "city": "delhi",
+      "pair": [
+        2015,
+        2026
+      ],
+      "common_coverage_pct": 76.52157996871864
+    },
+    {
+      "city": "delhi",
+      "pair": [
+        2020,
+        2025
+      ],
+      "common_coverage_pct": 81.85812859582398
+    },
+    {
+      "city": "delhi",
+      "pair": [
+        2020,
+        2026
+      ],
+      "common_coverage_pct": 78.98525227660807
+    },
+    {
+      "city": "delhi",
+      "pair": [
+        2025,
+        2026
+      ],
+      "common_coverage_pct": 82.65870578979133
+    },
+    {
+      "city": "mumbai",
+      "pair": [
+        2010,
+        2015
+      ],
+      "common_coverage_pct": 73.92026982821446
+    },
+    {
+      "city": "mumbai",
+      "pair": [
+        2010,
+        2020
+      ],
+      "common_coverage_pct": 33.54490369114364
+    },
+    {
+      "city": "mumbai",
+      "pair": [
+        2010,
+        2025
+      ],
+      "common_coverage_pct": 80.10701442189763
+    },
+    {
+      "city": "mumbai",
+      "pair": [
+        2010,
+        2026
+      ],
+      "common_coverage_pct": 74.93695345697436
+    },
+    {
+      "city": "mumbai",
+      "pair": [
+        2015,
+        2020
+      ],
+      "common_coverage_pct": 33.55151257077761
+    },
+    {
+      "city": "mumbai",
+      "pair": [
+        2015,
+        2025
+      ],
+      "common_coverage_pct": 72.8260143520469
+    },
+    {
+      "city": "mumbai",
+      "pair": [
+        2015,
+        2026
+      ],
+      "common_coverage_pct": 70.15995295158503
+    },
+    {
+      "city": "mumbai",
+      "pair": [
+        2020,
+        2025
+      ],
+      "common_coverage_pct": 33.90310302884265
+    },
+    {
+      "city": "mumbai",
+      "pair": [
+        2020,
+        2026
+      ],
+      "common_coverage_pct": 33.31270768212471
+    },
+    {
+      "city": "mumbai",
+      "pair": [
+        2025,
+        2026
+      ],
+      "common_coverage_pct": 74.93571806700471
+    }
+  ],
+  "independent_validation": false,
+  "scientific_release_approved": false,
+  "season": "January-May for all five epochs of each expansion city",
+  "haze_policy": "L5/7 opacity <=500; >300 explicitly flagged; L8/9 moderate aerosol flagged",
+  "coverage_gate_policy": "90% remains required; any failures retained as flagged limited-footprint demo outputs, not accepted full-coverage results"
+}
