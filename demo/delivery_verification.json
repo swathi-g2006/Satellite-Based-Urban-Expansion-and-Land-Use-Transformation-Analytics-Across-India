@@ -11,8 +11,8 @@
   "downloaded_csv_matches_source_matrix": true,
   "failed_common_coverage_gates": 20,
   "minimum_epoch_coverage_pct": 34.05674169990223,
-  "bundle_bytes": 369360092,
-  "bundle_sha256": "27368d209652abbcc87f39d46abf7f53fabc279439d069f3007307a3f98d6134",
+  "bundle_bytes": 369360262,
+  "bundle_sha256": "7961dd032827db7e6fae6f94e95a968cc17e17f563a11407a5971179c239aedd",
   "independent_ground_truth_validation": false,
   "scientific_release_approved": false,
   "three_city_default_navigation_verified": true,
@@ -35,5 +35,6 @@
     "review_notes_and_checklist"
   ],
   "ui_redesign_verified": true,
-  "responsive_layout_checks": 30
+  "responsive_layout_checks": 36,
+  "new_ui_mobile_verified": true
 }
