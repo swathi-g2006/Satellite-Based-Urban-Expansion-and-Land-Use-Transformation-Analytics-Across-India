@@ -9,9 +9,9 @@
   document.body.classList.toggle('view-timeline',timeline);
   document.body.classList.toggle('view-explore',explore);
   document.body.classList.toggle('view-compare',!explore&&!timeline);
-  document.querySelector('header h1').textContent=explore?'Bengaluru, clearly explained.':(window.PROJECT_DATA?.provisionalDemo?'Compare Bengaluru, Delhi and Mumbai.':'Compare satellite images across years.');
-  document.querySelector('header .muted').textContent=explore?'2025 imagery · four linked maps · one area at a time':(window.PROJECT_DATA?.provisionalDemo?'Choose Bengaluru, Delhi or Mumbai below. Maps and change estimates are provisional; independently measured accuracy is unavailable.':'Choose two years below. These controls change the comparison only.');
-  document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('active',timeline?a.hash==='#timeline':explore?a.hash==='#bengaluru-inspector':cityComparison?a.hash==='#compare':a.hash===hash));
+  document.querySelector('header h1').textContent=explore?'Bengaluru, clearly explained.':(window.PROJECT_DATA?.provisionalDemo?'See how your city changes.':'Compare satellite images across years.');
+  document.querySelector('header .muted').textContent=explore?'2025 imagery · four linked maps · one area at a time':(window.PROJECT_DATA?.provisionalDemo?'Explore satellite imagery and predicted land-cover change across five benchmark years.':'Choose two years below. These controls change the comparison only.');
+  document.querySelectorAll('nav a').forEach(a=>{const selected=timeline?a.hash==='#timeline':explore?a.hash==='#bengaluru-inspector':cityComparison?a.hash==='#compare':a.hash===hash;a.classList.toggle('active',selected);if(selected)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
   requestAnimationFrame(()=>{
    window.dispatchEvent(new Event('resize'));
    if(['#quality','#transitions','#review'].includes(hash))document.querySelector(hash)?.scrollIntoView({block:'start'});

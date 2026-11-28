@@ -1,0 +1,187 @@
+{
+  "status": "passed",
+  "layoutChecks": [
+    {
+      "route": "#compare",
+      "fits": true,
+      "smallControls": [],
+      "width": 320
+    },
+    {
+      "route": "#timeline",
+      "fits": true,
+      "smallControls": [],
+      "width": 320
+    },
+    {
+      "route": "#bengaluru-inspector",
+      "fits": true,
+      "smallControls": [],
+      "width": 320
+    },
+    {
+      "route": "#quality",
+      "fits": true,
+      "smallControls": [],
+      "width": 320
+    },
+    {
+      "route": "#transitions",
+      "fits": true,
+      "smallControls": [],
+      "width": 320
+    },
+    {
+      "route": "#review",
+      "fits": true,
+      "smallControls": [],
+      "width": 320
+    },
+    {
+      "route": "#compare",
+      "fits": true,
+      "smallControls": [],
+      "width": 390
+    },
+    {
+      "route": "#timeline",
+      "fits": true,
+      "smallControls": [],
+      "width": 390
+    },
+    {
+      "route": "#bengaluru-inspector",
+      "fits": true,
+      "smallControls": [],
+      "width": 390
+    },
+    {
+      "route": "#quality",
+      "fits": true,
+      "smallControls": [],
+      "width": 390
+    },
+    {
+      "route": "#transitions",
+      "fits": true,
+      "smallControls": [],
+      "width": 390
+    },
+    {
+      "route": "#review",
+      "fits": true,
+      "smallControls": [],
+      "width": 390
+    },
+    {
+      "route": "#compare",
+      "fits": true,
+      "smallControls": [],
+      "width": 768
+    },
+    {
+      "route": "#timeline",
+      "fits": true,
+      "smallControls": [],
+      "width": 768
+    },
+    {
+      "route": "#bengaluru-inspector",
+      "fits": true,
+      "smallControls": [],
+      "width": 768
+    },
+    {
+      "route": "#quality",
+      "fits": true,
+      "smallControls": [],
+      "width": 768
+    },
+    {
+      "route": "#transitions",
+      "fits": true,
+      "smallControls": [],
+      "width": 768
+    },
+    {
+      "route": "#review",
+      "fits": true,
+      "smallControls": [],
+      "width": 768
+    },
+    {
+      "route": "#compare",
+      "fits": true,
+      "smallControls": [],
+      "width": 1024
+    },
+    {
+      "route": "#timeline",
+      "fits": true,
+      "smallControls": [],
+      "width": 1024
+    },
+    {
+      "route": "#bengaluru-inspector",
+      "fits": true,
+      "smallControls": [],
+      "width": 1024
+    },
+    {
+      "route": "#quality",
+      "fits": true,
+      "smallControls": [],
+      "width": 1024
+    },
+    {
+      "route": "#transitions",
+      "fits": true,
+      "smallControls": [],
+      "width": 1024
+    },
+    {
+      "route": "#review",
+      "fits": true,
+      "smallControls": [],
+      "width": 1024
+    },
+    {
+      "route": "#compare",
+      "fits": true,
+      "smallControls": [],
+      "width": 1440
+    },
+    {
+      "route": "#timeline",
+      "fits": true,
+      "smallControls": [],
+      "width": 1440
+    },
+    {
+      "route": "#bengaluru-inspector",
+      "fits": true,
+      "smallControls": [],
+      "width": 1440
+    },
+    {
+      "route": "#quality",
+      "fits": true,
+      "smallControls": [],
+      "width": 1440
+    },
+    {
+      "route": "#transitions",
+      "fits": true,
+      "smallControls": [],
+      "width": 1440
+    },
+    {
+      "route": "#review",
+      "fits": true,
+      "smallControls": [],
+      "width": 1440
+    }
+  ],
+  "headerPdfDownloadVerified": true,
+  "cityAndLayerSwitchingVerified": true
+}
