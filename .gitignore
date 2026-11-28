@@ -27,3 +27,6 @@ phase_03/sen2cor_staged/
 qa/BRD/
 qa/PRD/
 qa/phase_01/
+
+# Publish the small, provisional class maps linked by the dashboard.
+!phase_06/dist/downloads/*provisional_land_cover_*.tif

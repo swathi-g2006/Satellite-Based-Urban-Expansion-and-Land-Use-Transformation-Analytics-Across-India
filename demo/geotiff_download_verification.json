@@ -1,0 +1,110 @@
+{
+  "status": "passed",
+  "maps": [
+    {
+      "city": "bengaluru",
+      "year": 2010,
+      "file": "phase_06\\dist\\downloads\\provisional_land_cover_2010.tif",
+      "bytes": 1151434,
+      "source_pixels_verified": true
+    },
+    {
+      "city": "bengaluru",
+      "year": 2015,
+      "file": "phase_06\\dist\\downloads\\provisional_land_cover_2015.tif",
+      "bytes": 1160358,
+      "source_pixels_verified": true
+    },
+    {
+      "city": "bengaluru",
+      "year": 2020,
+      "file": "phase_06\\dist\\downloads\\provisional_land_cover_2020.tif",
+      "bytes": 1209714,
+      "source_pixels_verified": true
+    },
+    {
+      "city": "bengaluru",
+      "year": 2025,
+      "file": "phase_06\\dist\\downloads\\provisional_land_cover_2025.tif",
+      "bytes": 1374312,
+      "source_pixels_verified": true
+    },
+    {
+      "city": "bengaluru",
+      "year": 2026,
+      "file": "phase_06\\dist\\downloads\\provisional_land_cover_2026.tif",
+      "bytes": 1381796,
+      "source_pixels_verified": true
+    },
+    {
+      "city": "delhi",
+      "year": 2010,
+      "file": "phase_06\\dist\\downloads\\delhi_provisional_land_cover_2010.tif",
+      "bytes": 979281,
+      "source_pixels_verified": true
+    },
+    {
+      "city": "delhi",
+      "year": 2015,
+      "file": "phase_06\\dist\\downloads\\delhi_provisional_land_cover_2015.tif",
+      "bytes": 854445,
+      "source_pixels_verified": true
+    },
+    {
+      "city": "delhi",
+      "year": 2020,
+      "file": "phase_06\\dist\\downloads\\delhi_provisional_land_cover_2020.tif",
+      "bytes": 977687,
+      "source_pixels_verified": true
+    },
+    {
+      "city": "delhi",
+      "year": 2025,
+      "file": "phase_06\\dist\\downloads\\delhi_provisional_land_cover_2025.tif",
+      "bytes": 1021463,
+      "source_pixels_verified": true
+    },
+    {
+      "city": "delhi",
+      "year": 2026,
+      "file": "phase_06\\dist\\downloads\\delhi_provisional_land_cover_2026.tif",
+      "bytes": 952393,
+      "source_pixels_verified": true
+    },
+    {
+      "city": "mumbai",
+      "year": 2010,
+      "file": "phase_06\\dist\\downloads\\mumbai_provisional_land_cover_2010.tif",
+      "bytes": 736972,
+      "source_pixels_verified": true
+    },
+    {
+      "city": "mumbai",
+      "year": 2015,
+      "file": "phase_06\\dist\\downloads\\mumbai_provisional_land_cover_2015.tif",
+      "bytes": 722796,
+      "source_pixels_verified": true
+    },
+    {
+      "city": "mumbai",
+      "year": 2020,
+      "file": "phase_06\\dist\\downloads\\mumbai_provisional_land_cover_2020.tif",
+      "bytes": 441286,
+      "source_pixels_verified": true
+    },
+    {
+      "city": "mumbai",
+      "year": 2025,
+      "file": "phase_06\\dist\\downloads\\mumbai_provisional_land_cover_2025.tif",
+      "bytes": 729872,
+      "source_pixels_verified": true
+    },
+    {
+      "city": "mumbai",
+      "year": 2026,
+      "file": "phase_06\\dist\\downloads\\mumbai_provisional_land_cover_2026.tif",
+      "bytes": 712868,
+      "source_pixels_verified": true
+    }
+  ]
+}

@@ -6,6 +6,7 @@ on:
     paths:
       - 'phase_06/dist/**'
       - '.github/workflows/deploy-pages.yml'
+      - 'qa/check_dashboard_downloads.py'
   workflow_dispatch:
 
 permissions:
@@ -23,6 +24,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      - name: Verify dashboard map downloads
+        run: python qa/check_dashboard_downloads.py
       - uses: actions/upload-pages-artifact@v4
         with:
           path: phase_06/dist
